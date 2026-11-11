@@ -502,9 +502,23 @@ def get_parameterdata(xmltree: XMLLike,
             tag_name='xcFunctional',
         )
         if exco_dict['xctyp'] == 'LibXC':
-           exchName = root.attribute('exchange', tag_name='LibXCName')
-           corrName = root.attribute('correlation', tag_name='LibXCName')
-           exco_dict['xctyp'] = 'LibXC: Exch: ' + exchName + ', Cor: ' + corrName
+            # The LibXC functional is given either by name (LibXCName) or by its numeric ID (LibXCID).
+            # Meta-GGAs (e.g. r2SCAN) additionally specify an auxiliary GGA (AuxGGA, by ID, inp.xml >= 0.39)
+            if root.number_nodes('LibXCName') > 0:
+                exch = root.attribute('exchange', tag_name='LibXCName')
+                corr = root.attribute('correlation', tag_name='LibXCName')
+                xctyp = f'LibXC: Exch: {exch}, Cor: {corr}'
+            elif root.number_nodes('LibXCID') > 0:
+                exch = root.attribute('exchange', tag_name='LibXCID')
+                corr = root.attribute('correlation', tag_name='LibXCID')
+                xctyp = f'LibXC: ExchID: {exch}, CorID: {corr}'
+            else:
+                raise ValueError('The xcFunctional is LibXC, but neither LibXCName nor LibXCID is specified')
+            if schema_dict.inp_version >= (0, 39) and root.number_nodes('AuxGGA') > 0:
+                aux_exch = root.attribute('exchange', tag_name='AuxGGA')
+                aux_corr = root.attribute('correlation', tag_name='AuxGGA')
+                xctyp += f', AuxExchID: {aux_exch}, AuxCorID: {aux_corr}'
+            exco_dict['xctyp'] = xctyp
         parameters['exco'] = filter_out_empty_dict_entries(exco_dict)
     # &film
     # TODO
