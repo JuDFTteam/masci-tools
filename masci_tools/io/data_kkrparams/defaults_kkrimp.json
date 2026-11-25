@@ -35,6 +35,24 @@
     false,
     "Self-consistency control: Factor for increased linear mixing of magnetic part of potential compared to non-magnetic part. KKRimp default: 2.0."
   ],
+  "G0ANDERSON": [
+    null,
+    "%i",
+    false,
+    "Self-consistency control: start Anderson mixing from the G0FILE inverse Jacobian (1, KKRimp default) or from MIXFAC*P (0)."
+  ],
+  "G0FILE": [
+    null,
+    "%s",
+    false,
+    "Self-consistency control: file with a low-rank starting inverse Jacobian G0 = MIXFAC*P + sum_k d_k e_k^T for the mixer (KKRimp G0FILE format, version 1). Off unless set."
+  ],
+  "G0STRAIGHT": [
+    null,
+    "%i",
+    false,
+    "Self-consistency control: apply the G0FILE inverse Jacobian in straight-mixing iterations (1, KKRimp default) or not (0)."
+  ],
   "HFIELD": [
     null,
     "%f %i",
