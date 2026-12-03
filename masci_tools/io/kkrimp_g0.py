@@ -38,7 +38,8 @@ Contents:
 - :class:`G0Basis`: the compact basis, its mixer layout and its conversion to and from flat arrays.
 - :func:`g0_vectors`: :math:`d_k, e_k` for a given ``MIXFAC`` and ``FCM``.
 - :func:`lookup_response`: a response matrix interpolated in atomic number from measured neighbours.
-- :func:`check_response`, :func:`check_layout`: the guards to run before KKRimp sees a file.
+- :func:`check_response`, :func:`check_layout`: the guards to run before KKRimp sees a file;
+  :func:`read_potential_layout` reads the mesh sizes they compare from a KKR potential file.
 - :func:`read_g0proj`: KKRimp's per-iteration projections onto the operator's basis (``out_g0proj``).
 """
 from __future__ import annotations
@@ -55,7 +56,7 @@ CHARGE, MAGNETISATION = 0, 1
 
 __all__ = [
     'G0_VERSION', 'G0PROJ_VERSION', 'G0Basis', 'write_g0file', 'read_g0file', 'g0_vectors', 'lookup_response',
-    'check_response', 'check_layout', 'read_g0proj', 'secant_pairs'
+    'check_response', 'check_layout', 'read_potential_layout', 'read_g0proj', 'secant_pairs'
 ]
 
 
@@ -98,7 +99,16 @@ def read_g0file(path):
     return x[:, 0].copy(), x[:, 1].copy()
 
 
-def read_g0proj(path):
+def _read_bytes(source):
+    """The bytes of ``source``: bytes as they are, a binary file handle read, otherwise a file name."""
+    if isinstance(source, (bytes, bytearray)):
+        return bytes(source)
+    if hasattr(source, 'read'):
+        return source.read()
+    return Path(source).read_bytes()
+
+
+def read_g0proj(source):
     """Read ``out_g0proj``, KKRimp's per-iteration projections onto the ``G0FILE`` vectors.
 
     Format (version 1, little-endian stream, written by rank 0 when ``G0FILE`` is set; JuKKR issue 163): header
@@ -108,10 +118,11 @@ def read_g0proj(path):
     mixer layout. With :math:`e_k = W b_k` these are the basis coordinates of the iteration's input potential and
     residual in the metric :math:`W`.
 
+    :param source: file name, binary file handle or the file's bytes
     :returns: dict with ``iteration`` and ``imix`` (``int`` arrays of length n), ``rms`` (shape ``(n, 2)``), ``ev``
         and ``er`` (shape ``(n, nvec)``)
     """
-    raw = Path(path).read_bytes()
+    raw = _read_bytes(source)
     version, nvec = struct.unpack('<2i', raw[:8])
     if version != G0PROJ_VERSION:
         raise ValueError(f'out_g0proj version {version}, expected {G0PROJ_VERSION}')
@@ -376,6 +387,41 @@ def check_layout(basis, *, imap=None, n_sites=None, nspin=None, mesh_sizes=None,
     if ins is not None and int(ins) <= 0:
         problems.append(f'INS: run {ins}, the basis needs non-spherical potentials')
     return problems
+
+
+def read_potential_layout(lines, nspin):
+    """Per site ``(mesh_size, ns_size)`` of a KKR potential file, the sizes :func:`check_layout` compares.
+
+    Each block (one per site and spin, spin inner) starts on the line holding ``exc:``; its fifth line holds the mesh
+    size ``IRWS``, its seventh ``NCORE``, and the line after the ``NCORE`` core-state lines ``IRWS IRNS LMPOT ISAVE``,
+    where ``IRNS`` is the number of mesh points carrying non-spherical channels.
+
+    :param lines: the file's lines (or its text)
+    :param nspin: the run's ``NSPIN``; the spin blocks of a site must agree
+    :returns: ``(mesh_sizes, ns_sizes)``, one entry per site
+    """
+    # ponytail: reads only the three sizes the guard needs; a full potential-file parser, KkrPotentialFile in
+    # https://iffgit.fz-juelich.de/phd-project-wasmer/projects/vimp-prediction/-/blob/main/vimp_prediction/potential/potential.py,
+    # is to move into masci-tools, and this function then becomes a call into it
+    if isinstance(lines, str):
+        lines = lines.splitlines()
+    starts = [i for i, line in enumerate(lines) if 'exc:' in line]
+    blocks = []
+    for i in starts:
+        irws = int(lines[i + 4].split()[0])
+        ncore = int(lines[i + 6].split()[0])
+        tokens = lines[i + 7 + ncore].split()
+        if int(tokens[0]) != irws:
+            raise ValueError(
+                f'potential block at line {i + 1}: IRWS {irws} in the header, {tokens[0]} after the core states')
+        blocks.append((irws, int(tokens[1])))
+    if not blocks or len(blocks) % nspin:
+        raise ValueError(f'{len(blocks)} potential blocks do not split into NSPIN={nspin} per site')
+    sites = [blocks[k:k + nspin] for k in range(0, len(blocks), nspin)]
+    for a, spins in enumerate(sites):
+        if len(set(spins)) != 1:
+            raise ValueError(f'site {a}: the spin blocks disagree in mesh size, {spins}')
+    return [s[0][0] for s in sites], [s[0][1] for s in sites]
 
 
 def lookup_response(z, measured, magnetic, n_charge, max_distance=2):

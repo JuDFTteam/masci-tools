@@ -8,7 +8,7 @@ import pytest
 
 from masci_tools.io.kkr_params import kkrparams
 from masci_tools.io.kkrimp_g0 import (G0Basis, check_layout, check_response, g0_vectors, lookup_response, read_g0file,
-                                      read_g0proj, secant_pairs, write_g0file)
+                                      read_g0proj, read_potential_layout, secant_pairs, write_g0file)
 
 N_MESH, K_NS = 12, 7  # 12 radial points, non-spherical channels from index 7 on
 
@@ -226,6 +226,10 @@ def test_read_g0proj_and_secant_pairs():
                 handle.write(struct.pack('<2d', 1e-3 / (it + 1), 2e-4 / (it + 1)))
                 handle.write(ev[it].astype('<f8').tobytes() + er[it].astype('<f8').tobytes())
         proj = read_g0proj(path)
+        raw = path.read_bytes()
+        with open(path, 'rb') as handle:
+            for other in (read_g0proj(raw), read_g0proj(handle)):
+                np.testing.assert_array_equal(other['er'], proj['er'])
         path.write_bytes(path.read_bytes()[:-1])
         with pytest.raises(ValueError, match='multiple'):
             read_g0proj(path)
@@ -235,6 +239,27 @@ def test_read_g0proj_and_secant_pairs():
     dv, dr = secant_pairs(proj)
     np.testing.assert_allclose(dv, np.diff(ev, axis=0))
     np.testing.assert_allclose(dr, np.diff(er, axis=0))
+
+
+def _potential_block(irws, irns, ncore):
+    """One site's and spin's header in a KKR potential file, as KKRhost and KKRimp write it."""
+    core = [f'  {l}  -1.0' for l in range(ncore)]
+    return [
+        '  Cu  POTENTIAL             exc: Vosko,Wilk,Nusair', '  0.0  1.0  6.8', '  29.0', '  2.6  0.7  0.0',
+        f'  {irws}', '  0.025  1.0e-4', f'  {ncore}  1'
+    ] + core + [f'  {irws}  {irns}  25  1', '  1.0  2.0']
+
+
+def test_read_potential_layout():
+    lines = []
+    for irws, irns, ncore in ((484, 199, 7), (484, 199, 7), (450, 180, 5), (450, 180, 5)):
+        lines += _potential_block(irws, irns, ncore)
+    assert read_potential_layout(lines, nspin=2) == ([484, 450], [199, 180])
+    assert read_potential_layout('\n'.join(lines), nspin=1) == ([484, 484, 450, 450], [199, 199, 180, 180])
+    with pytest.raises(ValueError, match='NSPIN'):
+        read_potential_layout(lines[:-len(_potential_block(450, 180, 5))], nspin=2)
+    with pytest.raises(ValueError, match='disagree'):
+        read_potential_layout(_potential_block(484, 199, 7) + _potential_block(484, 198, 7), nspin=2)
 
 
 def test_kkrimp_g0_keys():
