@@ -107,6 +107,11 @@
 ```
 
 ```{eval-rst}
+.. automodule:: masci_tools.io.kkrimp_g0
+   :members:
+```
+
+```{eval-rst}
 .. automodule:: masci_tools.io.parsers.kkrparser_functions
    :members:
 ```
