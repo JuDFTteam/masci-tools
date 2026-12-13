@@ -40,7 +40,8 @@ Contents:
 - :func:`lookup_response`: a response matrix interpolated in atomic number from measured neighbours.
 - :func:`check_response`, :func:`check_layout`: the guards to run before KKRimp sees a file;
   :func:`read_potential_layout` reads the mesh sizes they compare from a KKR potential file.
-- :func:`read_g0proj`: KKRimp's per-iteration projections onto the operator's basis (``out_g0proj``).
+- :func:`read_g0proj`: KKRimp's per-iteration projections onto the operator's basis (``out_g0proj``);
+  :func:`secant_pairs`: the secant pairs of consecutive iterations from them.
 """
 from __future__ import annotations
 
@@ -88,11 +89,18 @@ def _write_g0(handle, d, e, imap, nvec):
 
 
 def read_g0file(path):
-    """Read a ``G0FILE``. Returns ``(d, e)``, each of shape ``(nvec, imap)``."""
-    raw = Path(path).read_bytes()
+    """Read a ``G0FILE``. Returns ``(d, e)``, each of shape ``(nvec, imap)``.
+
+    :param path: file name, binary file handle or the file's bytes
+    """
+    raw = _read_bytes(path)
+    if len(raw) < 12:
+        raise ValueError(f'G0FILE holds {len(raw)} bytes, shorter than its 12-byte header')
     version, imap, nvec = struct.unpack('<3i', raw[:12])
     if version != G0_VERSION:
         raise ValueError(f'G0FILE version {version}, expected {G0_VERSION}')
+    if imap < 0 or nvec < 0:
+        raise ValueError(f'G0FILE header has imap {imap}, nvec {nvec}')
     if len(raw) != 12 + 16 * imap * nvec:
         raise ValueError(f'G0FILE holds {len(raw)} bytes, the header implies {12 + 16 * imap * nvec}')
     x = np.frombuffer(raw[12:], '<f8').reshape(nvec, 2, imap)
@@ -123,9 +131,13 @@ def read_g0proj(source):
         and ``er`` (shape ``(n, nvec)``)
     """
     raw = _read_bytes(source)
+    if len(raw) < 8:
+        raise ValueError(f'out_g0proj holds {len(raw)} bytes, shorter than its 8-byte header')
     version, nvec = struct.unpack('<2i', raw[:8])
     if version != G0PROJ_VERSION:
         raise ValueError(f'out_g0proj version {version}, expected {G0PROJ_VERSION}')
+    if nvec < 0:
+        raise ValueError(f'out_g0proj header has nvec {nvec}')
     rec = 24 + 16 * nvec
     body = raw[8:]
     if len(body) % rec:
@@ -148,7 +160,7 @@ def _lm_list(lmax):
     return [(l, m) for l in range(2 * lmax + 1) for m in range(-l, l + 1)]
 
 
-@dataclass
+@dataclass(eq=False)
 class G0Basis:
     """A compact basis of potential shapes on one impurity cluster, and KKRimp's mixer layout on that cluster.
 
@@ -172,6 +184,8 @@ class G0Basis:
     ``blocks`` fixes the column order: for each channel in ``channels``, for each ``(role, l)`` in ``blocks``, for
     each combination, for each radial function. ``nspin`` and ``lmax`` describe the run's mixer vector (``INS`` > 0
     is assumed; ``lmax`` is the potential's :math:`l_\\mathrm{max}`, whose channels reach :math:`2 l_\\mathrm{max}`).
+    Only ``nspin = 2`` is supported: the charge and magnetisation mapping and the dual's factor 1/2 sum two spin
+    segments.
     """
     roles: list
     weights: list
@@ -191,6 +205,12 @@ class G0Basis:
         self.r_max = [float(r) for r in self.r_max]
         self.blocks = [tuple(b) for b in self.blocks]
         self.channels = tuple(int(c) for c in self.channels)
+        if int(self.nspin) != 2:
+            raise ValueError(f'nspin {self.nspin}: only NSPIN=2 is supported')
+        l_top = 2 * self.lmax if self.lmax > 1 else 0  # KKRimp mixes non-spherical channels only for LMAX > 1
+        wrong = [b for b in self.blocks if not 0 <= b[1] <= l_top]
+        if wrong:
+            raise ValueError(f'blocks {wrong} do not fit lmax {self.lmax}: the mixer has l from 0 to {l_top}')
         nrad = {u.shape[1] for u in self.radial.values()}
         if len(nrad) != 1:
             raise ValueError(f'every block needs the same number of radial functions, found {sorted(nrad)}')
@@ -400,9 +420,8 @@ def read_potential_layout(lines, nspin):
     :param nspin: the run's ``NSPIN``; the spin blocks of a site must agree
     :returns: ``(mesh_sizes, ns_sizes)``, one entry per site
     """
-    # ponytail: reads only the three sizes the guard needs; a full potential-file parser, KkrPotentialFile in
-    # https://iffgit.fz-juelich.de/phd-project-wasmer/projects/vimp-prediction/-/blob/main/vimp_prediction/potential/potential.py,
-    # is to move into masci-tools, and this function then becomes a call into it
+    # ponytail: reads only the sizes the guard needs; once masci-tools has a full KKR potential-file parser,
+    # this function becomes a call into it
     if isinstance(lines, str):
         lines = lines.splitlines()
     starts = [i for i, line in enumerate(lines) if 'exc:' in line]
@@ -411,6 +430,9 @@ def read_potential_layout(lines, nspin):
         irws = int(lines[i + 4].split()[0])
         ncore = int(lines[i + 6].split()[0])
         tokens = lines[i + 7 + ncore].split()
+        if len(tokens) != 4 or not all(t.lstrip('-').isdigit() for t in tokens):
+            raise ValueError(f'potential block at line {i + 1}: no IRWS IRNS LMPOT ISAVE line after the core states, '
+                             'a spherical potential file (INS=0)? The basis needs non-spherical potentials')
         if int(tokens[0]) != irws:
             raise ValueError(
                 f'potential block at line {i + 1}: IRWS {irws} in the header, {tokens[0]} after the core states')
@@ -441,7 +463,11 @@ def lookup_response(z, measured, magnetic, n_charge, max_distance=2):
     :param n_charge: number of charge-channel basis vectors
     :returns: ``(response, channels, info)``; ``response`` is ``None`` when no neighbour is in range
     """
-    pool = {int(m['z']): m for m in measured if int(m['z']) != int(z) and m.get('valid', True)}
+    used = [m for m in measured if int(m['z']) != int(z) and m.get('valid', True)]
+    pool = {int(m['z']): m for m in used}
+    if len(pool) != len(used):
+        dup = sorted({int(m['z']) for m in used if sum(int(o['z']) == int(m['z']) for o in used) > 1})
+        raise ValueError(f'more than one valid measured response for Z={dup}')
     lo = max((k for k in pool if z - max_distance <= k < z), default=None)
     hi = min((k for k in pool if z < k <= z + max_distance), default=None)
     if lo is not None and hi is not None:

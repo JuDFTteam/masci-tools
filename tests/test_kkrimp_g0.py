@@ -94,6 +94,44 @@ def test_g0file_empty_and_bad_version():
             read_g0file(path)
 
 
+def test_g0file_from_handle_and_bytes_and_short():
+    d, e = np.ones((2, 3)), np.zeros((2, 3))
+    with tempfile.TemporaryDirectory() as td:
+        path = Path(td) / 'G0FILE'
+        write_g0file(path, d, e)
+        with open(path, 'rb') as handle:
+            d2, _ = read_g0file(handle)
+        np.testing.assert_array_equal(read_g0file(path.read_bytes())[0], d2)
+    np.testing.assert_array_equal(d2, d)
+    for raw in (b'', b'\x01\x00\x00\x00'):
+        with pytest.raises(ValueError, match='header'):
+            read_g0file(raw)
+    with pytest.raises(ValueError, match='header'):
+        read_g0file(struct.pack('<3i', 1, 5, -1))
+    with pytest.raises(ValueError, match='header'):
+        read_g0proj(b'\x01\x00')
+
+
+def test_basis_refuses_nspin_other_than_two(basis):
+    arrays, attributes = basis.to_arrays()
+    with pytest.raises(ValueError, match='NSPIN=2'):
+        G0Basis.from_arrays(arrays, {**attributes, 'nspin': 1})
+
+
+def test_basis_refuses_blocks_outside_lmax(basis):
+    arrays, attributes = basis.to_arrays()
+    with pytest.raises(ValueError, match='do not fit lmax'):
+        G0Basis.from_arrays(arrays, {**attributes, 'lmax': 1})  # l = 1 block, no non-spherical mixing at LMAX 1
+    blocks = attributes['blocks'] + [['sh1', 5]]
+    with pytest.raises(ValueError, match='do not fit lmax'):
+        G0Basis.from_arrays(arrays, {**attributes, 'blocks': blocks})  # 5 > 2 * lmax
+
+
+def test_basis_equality_is_identity(basis):
+    again = G0Basis.from_arrays(*basis.to_arrays())
+    assert basis == basis and again != basis  # no array-truth ValueError
+
+
 def test_layout_size(basis):
     # per spin and site: the spherical channel on 12 points, 24 non-spherical channels on 12 - 7 + 1 points
     assert basis.imap == 2 * 3 * (N_MESH + 24 * (N_MESH - K_NS + 1))
@@ -202,6 +240,14 @@ def test_lookup_skips_failed_measurements():
     assert [z for z, _ in info['neighbours']] == [24, 27]
 
 
+def test_lookup_refuses_duplicate_z():
+    measured = [_measured(24, False), _measured(26, False), _measured(26, False, value=1.0)]
+    with pytest.raises(ValueError, match=r'Z=\[26\]'):
+        lookup_response(25, measured, magnetic=False, n_charge=2)
+    measured[2]['valid'] = False  # a failed duplicate is skipped, not counted
+    lookup_response(25, measured, magnetic=False, n_charge=2)
+
+
 def test_lookup_magnetic_blocks_from_magnetic_neighbours_only():
     measured = [_measured(25, True, value=1.0), _measured(27, False, value=3.0)]
     response, channels, info = lookup_response(26, measured, magnetic=True, n_charge=2)
@@ -260,6 +306,10 @@ def test_read_potential_layout():
         read_potential_layout(lines[:-len(_potential_block(450, 180, 5))], nspin=2)
     with pytest.raises(ValueError, match='disagree'):
         read_potential_layout(_potential_block(484, 199, 7) + _potential_block(484, 198, 7), nspin=2)
+    spherical = _potential_block(484, 199, 7)
+    spherical[-2] = '  -0.1234567890123D+02  -0.1234567890123D+02  -0.1234567890123D+02  -0.1234567890123D+02'
+    with pytest.raises(ValueError, match='spherical potential file'):
+        read_potential_layout(spherical, nspin=1)
 
 
 def test_kkrimp_g0_keys():
