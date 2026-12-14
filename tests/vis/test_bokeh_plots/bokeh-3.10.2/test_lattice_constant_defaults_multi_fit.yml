@@ -1,0 +1,2563 @@
+attributes:
+  below:
+  - attributes:
+      axis_label: Relative Volume
+      axis_label_text_font_size: 18pt
+      axis_line_width: 2
+      formatter:
+        name: BasicTickFormatter
+        type: object
+      major_label_policy:
+        name: AllLabels
+        type: object
+      major_label_text_font_size: 16pt
+      ticker:
+        attributes:
+          mantissas:
+          - 1
+          - 2
+          - 5
+        name: BasicTicker
+        type: object
+    name: LinearAxis
+    type: object
+  center:
+  - name: Grid
+    type: object
+  - attributes:
+      dimension: 1
+    name: Grid
+    type: object
+  - attributes:
+      click_policy: hide
+      items:
+      - attributes:
+          label:
+            type: value
+            value: simulation data
+        name: LegendItem
+        type: object
+      - attributes:
+          label:
+            type: value
+            value: fit results
+        name: LegendItem
+        type: object
+      label_text_font_size: 14pt
+    name: Legend
+    type: object
+  left:
+  - attributes:
+      axis_label: Total energy norm[0] [eV]
+      axis_label_text_font_size: 18pt
+      axis_line_width: 2
+      formatter:
+        name: BasicTickFormatter
+        type: object
+      major_label_policy:
+        name: AllLabels
+        type: object
+      major_label_text_font_size: 16pt
+      ticker:
+        attributes:
+          mantissas:
+          - 1
+          - 2
+          - 5
+        name: BasicTicker
+        type: object
+    name: LinearAxis
+    type: object
+  renderers:
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_0
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_0
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//j+TyH9Izf8D2I0VkWDR/wNc07zhFNH/AS+oENJE0f8CBBMWPsTR/wEJD/wSXNH/AIk+Srpk0f8DvycNCLTR/wGQ730+NM3/AbD6uDRUzf8C7S6BQUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_0
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//qWqCqPszf8A9D+7OWjR/wEoH6/+cNH/AWwhyUMI0f8DmXIqryjR/wOoENBG2NH/ALVvri4Q0f8CvX7AbNjR/wG8Sg8DKM3/AqBjnb0Izf8BHBZZeUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_color: '#1f77b4'
+          line_width: 2.0
+          x:
+            field: scaling_0
+            type: field
+          y:
+            field: energy_0
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_color: '#1f77b4'
+          line_width: 2.0
+          x:
+            field: scaling_0
+            type: field
+          y:
+            field: energy_0
+            type: field
+        name: Line
+        type: object
+      name: energy_0
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_color: '#1f77b4'
+          line_width: 2.0
+          x:
+            field: scaling_0
+            type: field
+          y:
+            field: energy_0
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_0
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_0
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//j+TyH9Izf8D2I0VkWDR/wNc07zhFNH/AS+oENJE0f8CBBMWPsTR/wEJD/wSXNH/AIk+Srpk0f8DvycNCLTR/wGQ730+NM3/AbD6uDRUzf8C7S6BQUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_0
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//qWqCqPszf8A9D+7OWjR/wEoH6/+cNH/AWwhyUMI0f8DmXIqryjR/wOoENBG2NH/ALVvri4Q0f8CvX7AbNjR/wG8Sg8DKM3/AqBjnb0Izf8BHBZZeUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          fill_color:
+            type: value
+            value: '#1f77b4'
+          hatch_color:
+            type: value
+            value: '#1f77b4'
+          line_color:
+            type: value
+            value: '#1f77b4'
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_0
+            type: field
+          y:
+            field: energy_0
+            type: field
+        name: Scatter
+        type: object
+      muted_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.2
+          fill_color:
+            type: value
+            value: '#1f77b4'
+          hatch_alpha:
+            type: value
+            value: 0.2
+          hatch_color:
+            type: value
+            value: '#1f77b4'
+          line_alpha:
+            type: value
+            value: 0.2
+          line_color:
+            type: value
+            value: '#1f77b4'
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_0
+            type: field
+          y:
+            field: energy_0
+            type: field
+        name: Scatter
+        type: object
+      name: energy_0
+      nonselection_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.1
+          fill_color:
+            type: value
+            value: '#1f77b4'
+          hatch_alpha:
+            type: value
+            value: 0.1
+          hatch_color:
+            type: value
+            value: '#1f77b4'
+          line_alpha:
+            type: value
+            value: 0.1
+          line_color:
+            type: value
+            value: '#1f77b4'
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_0
+            type: field
+          y:
+            field: energy_0
+            type: field
+        name: Scatter
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_1
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_1
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK///YLdsO0zf8Ch+DHmLjR/wBrAWyBBNH/ALgQ5KGE0f8DvrN12ITR/wCnLEMc6NH/AkdCWcyk0f8BDBBxClTN/wGrZWl8kNH/AntLB+r8zf8Ctv9PoUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_1
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//+8vuycMzf8Avo1hu6TN/wNrmxvQENH/AcuFASBY0f8CASL99HTR/wHtmSYAaNH/A7fDXZA00f8BNMnIW9jN/wCLgEKrUM3/AqZ83Fakzf8C8tbs+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_color: '#ff7f0e'
+          line_width: 2.0
+          x:
+            field: scaling_1
+            type: field
+          y:
+            field: energy_1
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_color: '#ff7f0e'
+          line_width: 2.0
+          x:
+            field: scaling_1
+            type: field
+          y:
+            field: energy_1
+            type: field
+        name: Line
+        type: object
+      name: energy_1
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_color: '#ff7f0e'
+          line_width: 2.0
+          x:
+            field: scaling_1
+            type: field
+          y:
+            field: energy_1
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_1
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_1
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK///YLdsO0zf8Ch+DHmLjR/wBrAWyBBNH/ALgQ5KGE0f8DvrN12ITR/wCnLEMc6NH/AkdCWcyk0f8BDBBxClTN/wGrZWl8kNH/AntLB+r8zf8Ctv9PoUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_1
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//+8vuycMzf8Avo1hu6TN/wNrmxvQENH/AcuFASBY0f8CASL99HTR/wHtmSYAaNH/A7fDXZA00f8BNMnIW9jN/wCLgEKrUM3/AqZ83Fakzf8C8tbs+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          fill_color:
+            type: value
+            value: '#ff7f0e'
+          hatch_color:
+            type: value
+            value: '#ff7f0e'
+          line_color:
+            type: value
+            value: '#ff7f0e'
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_1
+            type: field
+          y:
+            field: energy_1
+            type: field
+        name: Scatter
+        type: object
+      muted_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.2
+          fill_color:
+            type: value
+            value: '#ff7f0e'
+          hatch_alpha:
+            type: value
+            value: 0.2
+          hatch_color:
+            type: value
+            value: '#ff7f0e'
+          line_alpha:
+            type: value
+            value: 0.2
+          line_color:
+            type: value
+            value: '#ff7f0e'
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_1
+            type: field
+          y:
+            field: energy_1
+            type: field
+        name: Scatter
+        type: object
+      name: energy_1
+      nonselection_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.1
+          fill_color:
+            type: value
+            value: '#ff7f0e'
+          hatch_alpha:
+            type: value
+            value: 0.1
+          hatch_color:
+            type: value
+            value: '#ff7f0e'
+          line_alpha:
+            type: value
+            value: 0.1
+          line_color:
+            type: value
+            value: '#ff7f0e'
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_1
+            type: field
+          y:
+            field: energy_1
+            type: field
+        name: Scatter
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_2
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_2
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//dVlMbL4zf8DAJmvUwzN/wIVf6udNNH/ABoGVQ4s0f8CDNGPRdDR/wKiMf5/xNH/AnDOitLc0f8CCHJQwUzR/wEax3NLqNH/Ah/nyAmw0f8BTf+aDUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_2
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//CmgibPgzf8DKVMGoJDR/wA+XHHdKNH/AU3k7wmk0f8AcsRafgjR/wKjjMQOVNH/A9RCN7qA0f8DJk6RrpjR/wJq2f2WlNH/ALNSa5p00f8Dl9hJIUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_color: '#2ca02c'
+          line_width: 2.0
+          x:
+            field: scaling_2
+            type: field
+          y:
+            field: energy_2
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_color: '#2ca02c'
+          line_width: 2.0
+          x:
+            field: scaling_2
+            type: field
+          y:
+            field: energy_2
+            type: field
+        name: Line
+        type: object
+      name: energy_2
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_color: '#2ca02c'
+          line_width: 2.0
+          x:
+            field: scaling_2
+            type: field
+          y:
+            field: energy_2
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_2
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_2
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//dVlMbL4zf8DAJmvUwzN/wIVf6udNNH/ABoGVQ4s0f8CDNGPRdDR/wKiMf5/xNH/AnDOitLc0f8CCHJQwUzR/wEax3NLqNH/Ah/nyAmw0f8BTf+aDUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_2
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//CmgibPgzf8DKVMGoJDR/wA+XHHdKNH/AU3k7wmk0f8AcsRafgjR/wKjjMQOVNH/A9RCN7qA0f8DJk6RrpjR/wJq2f2WlNH/ALNSa5p00f8Dl9hJIUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          fill_color:
+            type: value
+            value: '#2ca02c'
+          hatch_color:
+            type: value
+            value: '#2ca02c'
+          line_color:
+            type: value
+            value: '#2ca02c'
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_2
+            type: field
+          y:
+            field: energy_2
+            type: field
+        name: Scatter
+        type: object
+      muted_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.2
+          fill_color:
+            type: value
+            value: '#2ca02c'
+          hatch_alpha:
+            type: value
+            value: 0.2
+          hatch_color:
+            type: value
+            value: '#2ca02c'
+          line_alpha:
+            type: value
+            value: 0.2
+          line_color:
+            type: value
+            value: '#2ca02c'
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_2
+            type: field
+          y:
+            field: energy_2
+            type: field
+        name: Scatter
+        type: object
+      name: energy_2
+      nonselection_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.1
+          fill_color:
+            type: value
+            value: '#2ca02c'
+          hatch_alpha:
+            type: value
+            value: 0.1
+          hatch_color:
+            type: value
+            value: '#2ca02c'
+          line_alpha:
+            type: value
+            value: 0.1
+          line_color:
+            type: value
+            value: '#2ca02c'
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_2
+            type: field
+          y:
+            field: energy_2
+            type: field
+        name: Scatter
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_3
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_3
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//Ub01sNU0f8Dn49pQsTV/wOSghJm2NX/ALnO6LKY2f8BxyXGndDZ/wCQLmMCtNn/ApfeNrz03f8BBguLHmDZ/wHGPpQ9dNn/A27+y0qQ2f8AeZMyyUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_3
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//nYU97fA0f8BkO99PjTV/wI51cRsNNn/A3o5wWnA2f8CRLGACtzZ/wKVOQBPhNn/A30+Nl+42f8B81cqE3zZ/wHrf+NqzNn/An8iTpGs2f8C4BzxBUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_color: '#d62728'
+          line_width: 2.0
+          x:
+            field: scaling_3
+            type: field
+          y:
+            field: energy_3
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_color: '#d62728'
+          line_width: 2.0
+          x:
+            field: scaling_3
+            type: field
+          y:
+            field: energy_3
+            type: field
+        name: Line
+        type: object
+      name: energy_3
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_color: '#d62728'
+          line_width: 2.0
+          x:
+            field: scaling_3
+            type: field
+          y:
+            field: energy_3
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_3
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_3
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//Ub01sNU0f8Dn49pQsTV/wOSghJm2NX/ALnO6LKY2f8BxyXGndDZ/wCQLmMCtNn/ApfeNrz03f8BBguLHmDZ/wHGPpQ9dNn/A27+y0qQ2f8AeZMyyUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_3
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//nYU97fA0f8BkO99PjTV/wI51cRsNNn/A3o5wWnA2f8CRLGACtzZ/wKVOQBPhNn/A30+Nl+42f8B81cqE3zZ/wHrf+NqzNn/An8iTpGs2f8C4BzxBUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          fill_color:
+            type: value
+            value: '#d62728'
+          hatch_color:
+            type: value
+            value: '#d62728'
+          line_color:
+            type: value
+            value: '#d62728'
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_3
+            type: field
+          y:
+            field: energy_3
+            type: field
+        name: Scatter
+        type: object
+      muted_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.2
+          fill_color:
+            type: value
+            value: '#d62728'
+          hatch_alpha:
+            type: value
+            value: 0.2
+          hatch_color:
+            type: value
+            value: '#d62728'
+          line_alpha:
+            type: value
+            value: 0.2
+          line_color:
+            type: value
+            value: '#d62728'
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_3
+            type: field
+          y:
+            field: energy_3
+            type: field
+        name: Scatter
+        type: object
+      name: energy_3
+      nonselection_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.1
+          fill_color:
+            type: value
+            value: '#d62728'
+          hatch_alpha:
+            type: value
+            value: 0.1
+          hatch_color:
+            type: value
+            value: '#d62728'
+          line_alpha:
+            type: value
+            value: 0.1
+          line_color:
+            type: value
+            value: '#d62728'
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_3
+            type: field
+          y:
+            field: energy_3
+            type: field
+        name: Scatter
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_4
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_4
+              - array:
+                  data: H4sIAAEAAAAA/xNReiCwSq/+AIti5IEW/foDqU903rzUrz/gfMp/Va1B/YEPxnoyHQb1B5bHPIzVM6g/8LBKZJ27Qf2B857vpe+D1DMK7yjVrz9wp+E8v7J+/QEAg1o99FAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_4
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//asGLvgIvf8DPoKF/gi9/wLU3+MLkL3/AVisTfikwf8A8MevFUDB/wKLuA5BaMH/AiGNd3EYwf8Dvj/eqFTB/wNZz0vvGL3/AAWpq2Vovf8Dohq+EUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_color: '#9467bd'
+          line_width: 2.0
+          x:
+            field: scaling_4
+            type: field
+          y:
+            field: energy_4
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_color: '#9467bd'
+          line_width: 2.0
+          x:
+            field: scaling_4
+            type: field
+          y:
+            field: energy_4
+            type: field
+        name: Line
+        type: object
+      name: energy_4
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_color: '#9467bd'
+          line_width: 2.0
+          x:
+            field: scaling_4
+            type: field
+          y:
+            field: energy_4
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_4
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_4
+              - array:
+                  data: H4sIAAEAAAAA/xNReiCwSq/+AIti5IEW/foDqU903rzUrz/gfMp/Va1B/YEPxnoyHQb1B5bHPIzVM6g/8LBKZJ27Qf2B857vpe+D1DMK7yjVrz9wp+E8v7J+/QEAg1o99FAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_4
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//asGLvgIvf8DPoKF/gi9/wLU3+MLkL3/AVisTfikwf8A8MevFUDB/wKLuA5BaMH/AiGNd3EYwf8Dvj/eqFTB/wNZz0vvGL3/AAWpq2Vovf8Dohq+EUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          fill_color:
+            type: value
+            value: '#9467bd'
+          hatch_color:
+            type: value
+            value: '#9467bd'
+          line_color:
+            type: value
+            value: '#9467bd'
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_4
+            type: field
+          y:
+            field: energy_4
+            type: field
+        name: Scatter
+        type: object
+      muted_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.2
+          fill_color:
+            type: value
+            value: '#9467bd'
+          hatch_alpha:
+            type: value
+            value: 0.2
+          hatch_color:
+            type: value
+            value: '#9467bd'
+          line_alpha:
+            type: value
+            value: 0.2
+          line_color:
+            type: value
+            value: '#9467bd'
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_4
+            type: field
+          y:
+            field: energy_4
+            type: field
+        name: Scatter
+        type: object
+      name: energy_4
+      nonselection_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.1
+          fill_color:
+            type: value
+            value: '#9467bd'
+          hatch_alpha:
+            type: value
+            value: 0.1
+          hatch_color:
+            type: value
+            value: '#9467bd'
+          line_alpha:
+            type: value
+            value: 0.1
+          line_color:
+            type: value
+            value: '#9467bd'
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_4
+            type: field
+          y:
+            field: energy_4
+            type: field
+        name: Scatter
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_0
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_0
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//j+TyH9Izf8D2I0VkWDR/wNc07zhFNH/AS+oENJE0f8CBBMWPsTR/wEJD/wSXNH/AIk+Srpk0f8DvycNCLTR/wGQ730+NM3/AbD6uDRUzf8C7S6BQUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_0
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//qWqCqPszf8A9D+7OWjR/wEoH6/+cNH/AWwhyUMI0f8DmXIqryjR/wOoENBG2NH/ALVvri4Q0f8CvX7AbNjR/wG8Sg8DKM3/AqBjnb0Izf8BHBZZeUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_color: '#1f77b4'
+          line_width: 2.0
+          x:
+            field: scaling_0
+            type: field
+          y:
+            field: fit_0
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_color: '#1f77b4'
+          line_width: 2.0
+          x:
+            field: scaling_0
+            type: field
+          y:
+            field: fit_0
+            type: field
+        name: Line
+        type: object
+      name: fit_0
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_color: '#1f77b4'
+          line_width: 2.0
+          x:
+            field: scaling_0
+            type: field
+          y:
+            field: fit_0
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_0
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_0
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//j+TyH9Izf8D2I0VkWDR/wNc07zhFNH/AS+oENJE0f8CBBMWPsTR/wEJD/wSXNH/AIk+Srpk0f8DvycNCLTR/wGQ730+NM3/AbD6uDRUzf8C7S6BQUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_0
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//qWqCqPszf8A9D+7OWjR/wEoH6/+cNH/AWwhyUMI0f8DmXIqryjR/wOoENBG2NH/ALVvri4Q0f8CvX7AbNjR/wG8Sg8DKM3/AqBjnb0Izf8BHBZZeUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          fill_color:
+            type: value
+            value: '#1f77b4'
+          hatch_color:
+            type: value
+            value: '#1f77b4'
+          line_color:
+            type: value
+            value: '#1f77b4'
+          marker:
+            type: value
+            value: square
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_0
+            type: field
+          y:
+            field: fit_0
+            type: field
+        name: Scatter
+        type: object
+      muted_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.2
+          fill_color:
+            type: value
+            value: '#1f77b4'
+          hatch_alpha:
+            type: value
+            value: 0.2
+          hatch_color:
+            type: value
+            value: '#1f77b4'
+          line_alpha:
+            type: value
+            value: 0.2
+          line_color:
+            type: value
+            value: '#1f77b4'
+          marker:
+            type: value
+            value: square
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_0
+            type: field
+          y:
+            field: fit_0
+            type: field
+        name: Scatter
+        type: object
+      name: fit_0
+      nonselection_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.1
+          fill_color:
+            type: value
+            value: '#1f77b4'
+          hatch_alpha:
+            type: value
+            value: 0.1
+          hatch_color:
+            type: value
+            value: '#1f77b4'
+          line_alpha:
+            type: value
+            value: 0.1
+          line_color:
+            type: value
+            value: '#1f77b4'
+          marker:
+            type: value
+            value: square
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_0
+            type: field
+          y:
+            field: fit_0
+            type: field
+        name: Scatter
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_1
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_1
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK///YLdsO0zf8Ch+DHmLjR/wBrAWyBBNH/ALgQ5KGE0f8DvrN12ITR/wCnLEMc6NH/AkdCWcyk0f8BDBBxClTN/wGrZWl8kNH/AntLB+r8zf8Ctv9PoUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_1
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//+8vuycMzf8Avo1hu6TN/wNrmxvQENH/AcuFASBY0f8CASL99HTR/wHtmSYAaNH/A7fDXZA00f8BNMnIW9jN/wCLgEKrUM3/AqZ83Fakzf8C8tbs+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_color: '#ff7f0e'
+          line_width: 2.0
+          x:
+            field: scaling_1
+            type: field
+          y:
+            field: fit_1
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_color: '#ff7f0e'
+          line_width: 2.0
+          x:
+            field: scaling_1
+            type: field
+          y:
+            field: fit_1
+            type: field
+        name: Line
+        type: object
+      name: fit_1
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_color: '#ff7f0e'
+          line_width: 2.0
+          x:
+            field: scaling_1
+            type: field
+          y:
+            field: fit_1
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_1
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_1
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK///YLdsO0zf8Ch+DHmLjR/wBrAWyBBNH/ALgQ5KGE0f8DvrN12ITR/wCnLEMc6NH/AkdCWcyk0f8BDBBxClTN/wGrZWl8kNH/AntLB+r8zf8Ctv9PoUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_1
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//+8vuycMzf8Avo1hu6TN/wNrmxvQENH/AcuFASBY0f8CASL99HTR/wHtmSYAaNH/A7fDXZA00f8BNMnIW9jN/wCLgEKrUM3/AqZ83Fakzf8C8tbs+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          fill_color:
+            type: value
+            value: '#ff7f0e'
+          hatch_color:
+            type: value
+            value: '#ff7f0e'
+          line_color:
+            type: value
+            value: '#ff7f0e'
+          marker:
+            type: value
+            value: square
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_1
+            type: field
+          y:
+            field: fit_1
+            type: field
+        name: Scatter
+        type: object
+      muted_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.2
+          fill_color:
+            type: value
+            value: '#ff7f0e'
+          hatch_alpha:
+            type: value
+            value: 0.2
+          hatch_color:
+            type: value
+            value: '#ff7f0e'
+          line_alpha:
+            type: value
+            value: 0.2
+          line_color:
+            type: value
+            value: '#ff7f0e'
+          marker:
+            type: value
+            value: square
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_1
+            type: field
+          y:
+            field: fit_1
+            type: field
+        name: Scatter
+        type: object
+      name: fit_1
+      nonselection_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.1
+          fill_color:
+            type: value
+            value: '#ff7f0e'
+          hatch_alpha:
+            type: value
+            value: 0.1
+          hatch_color:
+            type: value
+            value: '#ff7f0e'
+          line_alpha:
+            type: value
+            value: 0.1
+          line_color:
+            type: value
+            value: '#ff7f0e'
+          marker:
+            type: value
+            value: square
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_1
+            type: field
+          y:
+            field: fit_1
+            type: field
+        name: Scatter
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_2
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_2
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//dVlMbL4zf8DAJmvUwzN/wIVf6udNNH/ABoGVQ4s0f8CDNGPRdDR/wKiMf5/xNH/AnDOitLc0f8CCHJQwUzR/wEax3NLqNH/Ah/nyAmw0f8BTf+aDUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_2
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//CmgibPgzf8DKVMGoJDR/wA+XHHdKNH/AU3k7wmk0f8AcsRafgjR/wKjjMQOVNH/A9RCN7qA0f8DJk6RrpjR/wJq2f2WlNH/ALNSa5p00f8Dl9hJIUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_color: '#2ca02c'
+          line_width: 2.0
+          x:
+            field: scaling_2
+            type: field
+          y:
+            field: fit_2
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_color: '#2ca02c'
+          line_width: 2.0
+          x:
+            field: scaling_2
+            type: field
+          y:
+            field: fit_2
+            type: field
+        name: Line
+        type: object
+      name: fit_2
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_color: '#2ca02c'
+          line_width: 2.0
+          x:
+            field: scaling_2
+            type: field
+          y:
+            field: fit_2
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_2
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_2
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//dVlMbL4zf8DAJmvUwzN/wIVf6udNNH/ABoGVQ4s0f8CDNGPRdDR/wKiMf5/xNH/AnDOitLc0f8CCHJQwUzR/wEax3NLqNH/Ah/nyAmw0f8BTf+aDUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_2
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//CmgibPgzf8DKVMGoJDR/wA+XHHdKNH/AU3k7wmk0f8AcsRafgjR/wKjjMQOVNH/A9RCN7qA0f8DJk6RrpjR/wJq2f2WlNH/ALNSa5p00f8Dl9hJIUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          fill_color:
+            type: value
+            value: '#2ca02c'
+          hatch_color:
+            type: value
+            value: '#2ca02c'
+          line_color:
+            type: value
+            value: '#2ca02c'
+          marker:
+            type: value
+            value: square
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_2
+            type: field
+          y:
+            field: fit_2
+            type: field
+        name: Scatter
+        type: object
+      muted_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.2
+          fill_color:
+            type: value
+            value: '#2ca02c'
+          hatch_alpha:
+            type: value
+            value: 0.2
+          hatch_color:
+            type: value
+            value: '#2ca02c'
+          line_alpha:
+            type: value
+            value: 0.2
+          line_color:
+            type: value
+            value: '#2ca02c'
+          marker:
+            type: value
+            value: square
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_2
+            type: field
+          y:
+            field: fit_2
+            type: field
+        name: Scatter
+        type: object
+      name: fit_2
+      nonselection_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.1
+          fill_color:
+            type: value
+            value: '#2ca02c'
+          hatch_alpha:
+            type: value
+            value: 0.1
+          hatch_color:
+            type: value
+            value: '#2ca02c'
+          line_alpha:
+            type: value
+            value: 0.1
+          line_color:
+            type: value
+            value: '#2ca02c'
+          marker:
+            type: value
+            value: square
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_2
+            type: field
+          y:
+            field: fit_2
+            type: field
+        name: Scatter
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_3
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_3
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//Ub01sNU0f8Dn49pQsTV/wOSghJm2NX/ALnO6LKY2f8BxyXGndDZ/wCQLmMCtNn/ApfeNrz03f8BBguLHmDZ/wHGPpQ9dNn/A27+y0qQ2f8AeZMyyUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_3
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//nYU97fA0f8BkO99PjTV/wI51cRsNNn/A3o5wWnA2f8CRLGACtzZ/wKVOQBPhNn/A30+Nl+42f8B81cqE3zZ/wHrf+NqzNn/An8iTpGs2f8C4BzxBUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_color: '#d62728'
+          line_width: 2.0
+          x:
+            field: scaling_3
+            type: field
+          y:
+            field: fit_3
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_color: '#d62728'
+          line_width: 2.0
+          x:
+            field: scaling_3
+            type: field
+          y:
+            field: fit_3
+            type: field
+        name: Line
+        type: object
+      name: fit_3
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_color: '#d62728'
+          line_width: 2.0
+          x:
+            field: scaling_3
+            type: field
+          y:
+            field: fit_3
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_3
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_3
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//Ub01sNU0f8Dn49pQsTV/wOSghJm2NX/ALnO6LKY2f8BxyXGndDZ/wCQLmMCtNn/ApfeNrz03f8BBguLHmDZ/wHGPpQ9dNn/A27+y0qQ2f8AeZMyyUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_3
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//nYU97fA0f8BkO99PjTV/wI51cRsNNn/A3o5wWnA2f8CRLGACtzZ/wKVOQBPhNn/A30+Nl+42f8B81cqE3zZ/wHrf+NqzNn/An8iTpGs2f8C4BzxBUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          fill_color:
+            type: value
+            value: '#d62728'
+          hatch_color:
+            type: value
+            value: '#d62728'
+          line_color:
+            type: value
+            value: '#d62728'
+          marker:
+            type: value
+            value: square
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_3
+            type: field
+          y:
+            field: fit_3
+            type: field
+        name: Scatter
+        type: object
+      muted_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.2
+          fill_color:
+            type: value
+            value: '#d62728'
+          hatch_alpha:
+            type: value
+            value: 0.2
+          hatch_color:
+            type: value
+            value: '#d62728'
+          line_alpha:
+            type: value
+            value: 0.2
+          line_color:
+            type: value
+            value: '#d62728'
+          marker:
+            type: value
+            value: square
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_3
+            type: field
+          y:
+            field: fit_3
+            type: field
+        name: Scatter
+        type: object
+      name: fit_3
+      nonselection_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.1
+          fill_color:
+            type: value
+            value: '#d62728'
+          hatch_alpha:
+            type: value
+            value: 0.1
+          hatch_color:
+            type: value
+            value: '#d62728'
+          line_alpha:
+            type: value
+            value: 0.1
+          line_color:
+            type: value
+            value: '#d62728'
+          marker:
+            type: value
+            value: square
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_3
+            type: field
+          y:
+            field: fit_3
+            type: field
+        name: Scatter
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_4
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_4
+              - array:
+                  data: H4sIAAEAAAAA/xNReiCwSq/+AIti5IEW/foDqU903rzUrz/gfMp/Va1B/YEPxnoyHQb1B5bHPIzVM6g/8LBKZJ27Qf2B857vpe+D1DMK7yjVrz9wp+E8v7J+/QEAg1o99FAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_4
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//asGLvgIvf8DPoKF/gi9/wLU3+MLkL3/AVisTfikwf8A8MevFUDB/wKLuA5BaMH/AiGNd3EYwf8Dvj/eqFTB/wNZz0vvGL3/AAWpq2Vovf8Dohq+EUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_color: '#9467bd'
+          line_width: 2.0
+          x:
+            field: scaling_4
+            type: field
+          y:
+            field: fit_4
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_color: '#9467bd'
+          line_width: 2.0
+          x:
+            field: scaling_4
+            type: field
+          y:
+            field: fit_4
+            type: field
+        name: Line
+        type: object
+      name: fit_4
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_color: '#9467bd'
+          line_width: 2.0
+          x:
+            field: scaling_4
+            type: field
+          y:
+            field: fit_4
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - scaling_4
+              - array:
+                  data: H4sIAAEAAAAA/0tLA4F39jvkWl8H7nhnz3V9cYEt13v7mP5DXzVi3tuvc39YJbLuvT0DGHyw1wRLfLAPAmv4YF8tAlLxwX5JgS3X9cUf7AHQ2cd+UAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - energy_4
+              - array:
+                  data: H4sIAAEAAAAA/xNReiCwSq/+AIti5IEW/foDqU903rzUrz/gfMp/Va1B/YEPxnoyHQb1B5bHPIzVM6g/8LBKZJ27Qf2B857vpe+D1DMK7yjVrz9wp+E8v7J+/QEAg1o99FAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            - - fit_4
+              - array:
+                  data: H4sIAAEAAAAA/wFQAK//asGLvgIvf8DPoKF/gi9/wLU3+MLkL3/AVisTfikwf8A8MevFUDB/wKLuA5BaMH/AiGNd3EYwf8Dvj/eqFTB/wNZz0vvGL3/AAWpq2Vovf8Dohq+EUAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 10
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          fill_color:
+            type: value
+            value: '#9467bd'
+          hatch_color:
+            type: value
+            value: '#9467bd'
+          line_color:
+            type: value
+            value: '#9467bd'
+          marker:
+            type: value
+            value: square
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_4
+            type: field
+          y:
+            field: fit_4
+            type: field
+        name: Scatter
+        type: object
+      muted_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.2
+          fill_color:
+            type: value
+            value: '#9467bd'
+          hatch_alpha:
+            type: value
+            value: 0.2
+          hatch_color:
+            type: value
+            value: '#9467bd'
+          line_alpha:
+            type: value
+            value: 0.2
+          line_color:
+            type: value
+            value: '#9467bd'
+          marker:
+            type: value
+            value: square
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_4
+            type: field
+          y:
+            field: fit_4
+            type: field
+        name: Scatter
+        type: object
+      name: fit_4
+      nonselection_glyph:
+        attributes:
+          fill_alpha:
+            type: value
+            value: 0.1
+          fill_color:
+            type: value
+            value: '#9467bd'
+          hatch_alpha:
+            type: value
+            value: 0.1
+          hatch_color:
+            type: value
+            value: '#9467bd'
+          line_alpha:
+            type: value
+            value: 0.1
+          line_color:
+            type: value
+            value: '#9467bd'
+          marker:
+            type: value
+            value: square
+          size:
+            type: value
+            value: 6
+          x:
+            field: scaling_4
+            type: field
+          y:
+            field: fit_4
+            type: field
+        name: Scatter
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  title:
+    attributes:
+      text: Equation of states
+    name: Title
+    type: object
+  toolbar:
+    attributes:
+      tools:
+      - name: PanTool
+        type: object
+      - attributes:
+          overlay:
+            attributes:
+              editable: true
+              fill_alpha: 0.5
+              fill_color: lightgrey
+              level: overlay
+              line_alpha: 1.0
+              line_color: black
+              line_dash:
+              - 4
+              - 4
+              line_width: 2
+              syncable: false
+              visible: false
+            name: PolyAnnotation
+            type: object
+          renderers: auto
+        name: PolySelectTool
+        type: object
+      - attributes:
+          renderers: auto
+        name: TapTool
+        type: object
+      - attributes:
+          renderers: auto
+        name: WheelZoomTool
+        type: object
+      - attributes:
+          dimensions: both
+          overlay:
+            attributes:
+              bottom:
+                type: number
+                value: nan
+              bottom_units: canvas
+              fill_alpha: 0.5
+              fill_color: lightgrey
+              handles:
+                attributes:
+                  all:
+                    attributes:
+                      fill_color: white
+                      hover_fill_color: lightgray
+                    name: AreaVisuals
+                    type: object
+                name: BoxInteractionHandles
+                type: object
+              left:
+                type: number
+                value: nan
+              left_units: canvas
+              level: overlay
+              line_alpha: 1.0
+              line_color: black
+              line_dash:
+              - 4
+              - 4
+              line_width: 2
+              right:
+                type: number
+                value: nan
+              right_units: canvas
+              syncable: false
+              top:
+                type: number
+                value: nan
+              top_units: canvas
+              visible: false
+            name: BoxAnnotation
+            type: object
+        name: BoxZoomTool
+        type: object
+      - name: RedoTool
+        type: object
+      - name: UndoTool
+        type: object
+      - name: ResetTool
+        type: object
+      - name: SaveTool
+        type: object
+      - name: CrosshairTool
+        type: object
+      - attributes:
+          renderers: auto
+        name: ZoomOutTool
+        type: object
+      - attributes:
+          renderers: auto
+        name: ZoomInTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@scaling_0'
+          - - Y
+            - '@energy_0'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@scaling_1'
+          - - Y
+            - '@energy_1'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@scaling_2'
+          - - Y
+            - '@energy_2'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@scaling_3'
+          - - Y
+            - '@energy_3'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@scaling_4'
+          - - Y
+            - '@energy_4'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@scaling_0'
+          - - Y
+            - '@fit_0'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@scaling_1'
+          - - Y
+            - '@fit_1'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@scaling_2'
+          - - Y
+            - '@fit_2'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@scaling_3'
+          - - Y
+            - '@fit_3'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@scaling_4'
+          - - Y
+            - '@fit_4'
+          visible: false
+        name: HoverTool
+        type: object
+    name: Toolbar
+    type: object
+  x_range:
+    name: DataRange1d
+    type: object
+  x_scale:
+    name: LinearScale
+    type: object
+  y_range:
+    name: DataRange1d
+    type: object
+  y_scale:
+    name: LinearScale
+    type: object
+name: Figure
+type: object

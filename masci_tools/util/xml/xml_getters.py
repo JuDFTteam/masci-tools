@@ -1093,7 +1093,7 @@ def get_symmetry_information(xmltree: XMLLike,
             row2 = symop.text('row-2')
             row3 = symop.text('row-3')
 
-            rot = np.array([row1[:3], row2[:3], row3[:3]]).astype(int)
+            rot: np.ndarray = np.array([row1[:3], row2[:3], row3[:3]]).astype(int)
             shift = np.array([row1[3], row2[3], row3[3]])
 
             rotations.append(rot)

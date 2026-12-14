@@ -41,6 +41,7 @@ except ImportError:  #scipy < 1.15
         """Fallback with the argument order of scipy.special.sph_harm_y (theta: polar, phi: azimuthal)"""
         return _sph_harm(m, n, phi, theta)
 
+
 try:
     from numpy import trapezoid  #pylint: disable=no-name-in-module
 except ImportError:  #numpy < 2.0

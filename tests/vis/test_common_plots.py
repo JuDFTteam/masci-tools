@@ -196,6 +196,7 @@ def test_convergence_bokeh(check_bokeh_plot):
     Test of the convergence_plot function with bokeh backend
     """
     from masci_tools.vis.common import convergence_plot
+    from masci_tools.vis.bokeh_plots import _gridplot_toolbar_options
     from bokeh.layouts import gridplot
 
     p1, p2 = convergence_plot(CONVERGENCE_ITERATIONS,
@@ -204,6 +205,6 @@ def test_convergence_bokeh(check_bokeh_plot):
                               backend='bokeh',
                               show=False)
 
-    p = gridplot([p1, p2], ncols=1)
+    p = gridplot([p1, p2], ncols=1, toolbar_options=_gridplot_toolbar_options())
 
     check_bokeh_plot(p)

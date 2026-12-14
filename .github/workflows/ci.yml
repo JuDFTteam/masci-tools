@@ -83,14 +83,15 @@ jobs:
         restore-keys: |
           pip-pre-commit-
 
-    - name: Set up Python 3.8
+    - name: Set up Python 3.10
       uses: actions/setup-python@v5
       with:
-        python-version: 3.8
+        python-version: '3.10'
 
     - name: Install python dependencies
       run: |
-        pip install .[pre-commit,bokeh-plots]
+        #mypy 0.991 does not understand the type hints of numpy 2
+        pip install ".[pre-commit,bokeh-plots]" "numpy<2"
         pip freeze
 
     - name: Run pre-commit
@@ -105,26 +106,22 @@ jobs:
 
     strategy:
       matrix:
-        python-version: ['3.11','3.10','3.9', '3.8']
+        python-version: ['3.11','3.10']
         experimental: [false]
         extra-dependencies: ['testing,bokeh-plots,cmdline-extras']
         pytest-cmdline: [""]
         bokeh-version: ['bokeh==3.0.3']
         mpl-version: ['matplotlib==3.6.3']
+        #The pinned bokeh/matplotlib versions do not work with numpy 2
+        constraints: ['"numpy<2"']
         add-name: ['']
         include:
-          - python-version: '3.7'
-            experimental: false
-            extra-dependencies: 'testing,bokeh-plots'
-            pytest-cmdline: '-o addopts="--cov=masci_tools --cov=tests --cov-report xml"'
-            bokeh-version: 'bokeh==2.4.3'
-            mpl-version: 'matplotlib==3.5.3'
-            add-name: ''
           - python-version: '3.10'
             experimental: true
             extra-dependencies: 'testing,bokeh-plots,cmdline-extras'
             bokeh-version: 'bokeh'
             mpl-version: 'matplotlib'
+            constraints: ''
             add-name: '-latest-bokeh-mpl'
 
       fail-fast: false
@@ -160,10 +157,7 @@ jobs:
 
     - name: Install python dependencies
       run: |
-        pip install -e .[${{ matrix.extra-dependencies }}]
-        pip install pyhull
-        pip install ${{ matrix.bokeh-version }}
-        pip install ${{ matrix.mpl-version }}
+        pip install -e ".[${{ matrix.extra-dependencies }}]" pyhull ${{ matrix.bokeh-version }} ${{ matrix.mpl-version }} ${{ matrix.constraints }}
 
     - name: Run pytest
       run: pytest ${{ matrix.pytest-cmdline }}

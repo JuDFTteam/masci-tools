@@ -96,7 +96,7 @@ def write_nmmpmat(orbital: int,
     :returns: list of str formatted in lines for the n_mmp_mat file
     """
 
-    denmat_padded = np.zeros((7, 7), dtype=complex)
+    denmat_padded: np.ndarray = np.zeros((7, 7), dtype=complex)
     denmat_padded[3 - orbital:4 + orbital, 3 - orbital:4 + orbital] = denmat
 
     if theta is not None or phi is not None:
@@ -122,7 +122,7 @@ def write_nmmpmat_from_states(orbital: int,
     """
 
     #diagonal density matrix
-    denmat = np.zeros((2 * orbital + 1, 2 * orbital + 1), dtype=complex)
+    denmat: np.ndarray = np.zeros((2 * orbital + 1, 2 * orbital + 1), dtype=complex)
 
     for i, occ in enumerate(state_occupations):
         denmat[i, i] = occ
@@ -156,7 +156,7 @@ def write_nmmpmat_from_orbitals(orbital: int,
     :returns: list of str formatted in lines for the `n_mmp_mat` file
     """
 
-    denmat = np.zeros((2 * orbital + 1, 2 * orbital + 1), dtype=complex)
+    denmat: np.ndarray = np.zeros((2 * orbital + 1, 2 * orbital + 1), dtype=complex)
 
     for index, occ in enumerate(orbital_occupations):
 
@@ -187,7 +187,7 @@ def read_nmmpmat_block(nmmp_lines: list[str], block_index: int) -> np.ndarray:
 
     :returns: 7x7 complex numpy array of the numbers in the given block
     """
-    denmat = np.zeros((7, 7), dtype=complex)
+    denmat: np.ndarray = np.zeros((7, 7), dtype=complex)
 
     LINES_PER_BLOCK = 14
 

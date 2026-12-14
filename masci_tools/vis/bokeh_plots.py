@@ -29,6 +29,21 @@ from pprint import pprint
 plot_params = BokehPlotter()
 
 
+def _gridplot_toolbar_options() -> dict:
+    """
+    toolbar_options to pass to :py:func:`bokeh.layouts.gridplot` for figures produced in this module
+
+    The figures set ``toolbar.active_inspect`` to a list of HoverTools, which newer bokeh 3 versions
+    cannot combine in gridplot (``TypeError: unhashable type: 'list'``). Setting it explicitly to
+    ``'auto'`` keeps the behaviour of earlier bokeh versions, where the merged toolbar always used ``'auto'``.
+    Bokeh 2 does not accept this option (and does not need it)
+    """
+    import bokeh
+    if int(bokeh.__version__.split('.')[0]) >= 3:
+        return {'active_inspect': 'auto'}
+    return {}
+
+
 def set_bokeh_plot_defaults(**kwargs):
     """
     Set defaults for bokeh backend
@@ -1111,7 +1126,7 @@ def periodic_table_plot(
     from matplotlib.cm import plasma  #pylint: disable=no-name-in-module
 
     from bokeh.transform import dodge, linear_cmap, log_cmap
-    from bokeh.sampledata.periodic_table import elements
+    from bokeh.sampledata.periodic_table import elements  #pylint: disable=no-name-in-module
     from bokeh.models import Label, ColorBar, OpenHead, Arrow, BasicTicker
 
     from bokeh.models import ColumnDataSource
@@ -1642,7 +1657,7 @@ def plot_convergence_results(iteration, distance, total_energy, *, saveas='conve
     with NestedPlotParameters(plot_params):
         p1, p2 = plot_convergence(iteration, distance, total_energy, save_plots=False, show=False, **kwargs)
 
-    grid = gridplot([p1, p2], ncols=1)
+    grid = gridplot([p1, p2], ncols=1, toolbar_options=_gridplot_toolbar_options())
 
     plot_params.save_plot(grid, saveas)
 
@@ -1702,7 +1717,7 @@ def plot_convergence_results_m(iterations,
                                   drop_last_iteration=any(mode == 'force' for mode in modes),
                                   **kwargs)
 
-    grid = gridplot([p1, p2], ncols=1)
+    grid = gridplot([p1, p2], ncols=1, toolbar_options=_gridplot_toolbar_options())
 
     plot_params.save_plot(grid, saveas)
 

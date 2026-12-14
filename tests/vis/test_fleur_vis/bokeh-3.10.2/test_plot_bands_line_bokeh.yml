@@ -1,0 +1,4191 @@
+attributes:
+  below:
+  - attributes:
+      axis_label: ''
+      axis_label_text_font_size: 18pt
+      axis_line_width: 2
+      formatter:
+        name: BasicTickFormatter
+        type: object
+      major_label_overrides:
+        entries:
+        - - 0
+          - great
+        - - 0.63895
+          - path
+        type: map
+      major_label_policy:
+        name: AllLabels
+        type: object
+      major_label_text_font_size: 16pt
+      ticker:
+        attributes:
+          ticks:
+          - 0.0
+          - 0.63895
+        name: FixedTicker
+        type: object
+    name: LinearAxis
+    type: object
+  center:
+  - name: Grid
+    type: object
+  - attributes:
+      dimension: 1
+    name: Grid
+    type: object
+  - attributes:
+      click_policy: hide
+      items:
+      - attributes:
+          label:
+            type: value
+            value: Eigenvalues
+        name: LegendItem
+        type: object
+      label_text_font_size: 14pt
+    name: Legend
+    type: object
+  height: 720
+  left:
+  - attributes:
+      axis_label: $$E-E_F [eV]$$
+      axis_label_text_font_size: 18pt
+      axis_line_width: 2
+      formatter:
+        name: BasicTickFormatter
+        type: object
+      major_label_policy:
+        name: AllLabels
+        type: object
+      major_label_text_font_size: 16pt
+      ticker:
+        attributes:
+          mantissas:
+          - 1
+          - 2
+          - 5
+        name: BasicTicker
+        type: object
+    name: LinearAxis
+    type: object
+  renderers:
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBMQFAQAAF0PcLGCQwSGCQwCDBDTLIIMNlkEEGGWSQ4YZ7D0bMWLHjwIkLFTcevPjwo2EIU1jCFkrolvN+LlAAAAA=
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//TmIQWDm02r8uBDkoYabZv3ZUNUHUfda/rrZif9k90b+ADvPlBdjDv3r83qY/+4G/8S4X8Z2YxT8HzhlR2hvYP7r3cMlxp+M/fZHQlnMp7D/4a7JGPcTyP0FIFjCB2/c/inYVUn5S/T9WSPlJtY8BQOyGbYsymwRAonprYKvEB0DesG1RZgMLQM3MzMzMTA5AC2MLQQ7KEECinGhXIWUSQFvTAxCgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//bagY529C2z80uoPYmULbP4nvxKwXQ9s/pDZxcr9D2z+/fR04Z0TbPxSzXgzlRNs/TaHzGrtE2z8WE5uPa0PbP1XBqKROQNs/JlMFo5I62z/hXS7iOzHbP8Iv9fOmIts/PgXAeAYN2z/owd1Zu+3aP2/whclUwdo/MuauJeSD2j/HRiBe1y/aPx9LH7qgvtk/8Z2Y9WIo2T/36XjMQGXYP8y4Vc+gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgQAUfMx53bP3xxC5TNtRXoPS/nfcGizk/r8rYOx+1qBfmMrTvflCvfXOjo/0Cc9GVBtsC7CHyMfa2/O/O3cpNt2c03ZqzVr/IXuJNW263UbX9hzvVO57saLavjZHWOvaz2z7v7tlg2aLJ9memiyfIz51ln2mq8m7jl4X28g1X1PzeLbdPfaLzJrN9vf3P75LifC1b7AHjr7HVoAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgoAx8zHjcsfXHEztU+guUz2J/6fex6/Mihex1nWVePzKTgvKVoHwte+ejFvXCXIb2Fi1aptULTKHiVva3nh370qJqZw8AGFp4+KAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAADlJ9U+HY85P7fu5qkOuVk/S7A4nPnVbD/I0ocuqG95PxakGYums4M/5j+k374OjD+1bK0vEtqSP8MN+PwwQpg/tB8pIsMqnj/8+4wLB0KiPye9b3ztmaU/b9Of/UgRqT8QBp57D5esPz3VITfDDbA/a2CrBIvDsT+NXaJ6a2CzPxQi4BCq1LQ/BOeMKO0Ntj/zyB8MPPe2P7iNY6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//5iK+E7Ne0j/VWwNbJVjSP2oYPiKmRNI/FjWYhuEj0j9n1edqK/bRPyQLmMCtu9E/h8Q9lj500T+OAdnr3R/RP8nlP6TfvtA/qU2c3O9Q0D9cctwpHazPPyMtlbcjnM4//mDgufdwzT9EozuInSnMP79lTpfFxMo/HNMTlnhAyT988rBQa5rHP43uIHam0MU/jBU1mIbhwz8g0m9fB87BP29fiFygAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgQAUfMx53bP3xxC5TNtRXoPS/nfcGizk/r8rYOx+1qBfmMrTvflCvfXOjo/0Cc9GVBtsC7CHyMfa2/O/O3cpNt2c03ZqzVr/IXuJNW263UbX9hzvVO57saLavjZHWOvaz2z7v7tlg2aLJ9memiyfIz51ln2mq8m7jl4X28g1X1PzeLbdPfaLzJrN9vf3P75LifC1b7AHjr7HVoAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgoAx8zHjcsfXHEztU+guUz2J/6fex6/Mihex1nWVePzKTgvKVoHwte+ejFvXCXIb2Fi1aptULTKHiVva3nh370qJqZw8AGFp4+KAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAADlJ9U+HY85P7fu5qkOuVk/S7A4nPnVbD/I0ocuqG95PxakGYums4M/5j+k374OjD+1bK0vEtqSP8MN+PwwQpg/tB8pIsMqnj/8+4wLB0KiPye9b3ztmaU/b9Of/UgRqT8QBp57D5esPz3VITfDDbA/a2CrBIvDsT+NXaJ6a2CzPxQi4BCq1LQ/BOeMKO0Ntj/zyB8MPPe2P7iNY6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//5iK+E7Ne0j/VWwNbJVjSP2oYPiKmRNI/FjWYhuEj0j9n1edqK/bRPyQLmMCtu9E/h8Q9lj500T+OAdnr3R/RP8nlP6TfvtA/qU2c3O9Q0D9cctwpHazPPyMtlbcjnM4//mDgufdwzT9EozuInSnMP79lTpfFxMo/HNMTlnhAyT988rBQa5rHP43uIHam0MU/jBU1mIbhwz8g0m9fB87BP29fiFygAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/3umtE94c9wl+2dQOuL/c4P4uEv2p28L+nHHXbK33WGdvT32kn3ZsguVvbEIPkxd2PzVa2/EX7LvOnt868KkS/b8F1/wJaVfsmf6uKvuYN4le5e20D0TKy/Z88gLBit1XrJfM+HT5Kz5l+yf92i85d13yb4hdamn5otL9oVRHxatV7hsr6JR17Mz+7I9a/fhmfFnL9sDAHjKY3ugAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/3umtE94c9wl+2dQOuL/c4P4uEv2p28L+nHHXbK33WGdvT32kn3ZsguVvbEIPkxd2PzVa2/EX7LvOnt868KkS/b8F1/wJaVfsmf6uKvuYN4le5e20D0TKy/Z88gLBit1XrJfM+HT5Kz5l+yf92i85d13yb4hdamn5otL9oVRHxatV7hsr6JR17Mz+7I9a/fhmfFnL9sDAHjKY3ugAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/2NgoC4AAOYYI45QAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBQRVAQAAFwPkJHCRwkMBBAgcJ9iCDDDJsBhlkkEEGGfa9nQlGzFix48CJCxU3Hrz48KNhCFNYwhZK6HTTyT5QAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//Ik+SrpncFUD1oQvqW+YVQKSIDKt4AxZAiLoPQGozFkBMGqN1VHUWQGN6whIPyBZAFFysqME0F0D5g4Hn3qMXQFdbsb/sHhhATpfFxOajGEAc8PlhhDAZQG8qUmFswRlAL/oK0oxFGkC5x9KHLkgaQBVSflLt8xlArg0V4/xtGUD99nXgnLEYQLivA+eMyBdAtrkxPWGpFkDKiXYVUl4VQCwKwiqgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/zN7yvW+SPC0/YxflcETuU7b32gsdpvy7ZT9gTfzbHSunLI/JK4WzLr4lP3ykg3/zieesuex+S6nZ3nKfnFpiKnjlZP2jyY99nuZcNL+60LuV9HPTthzWrRomVYj6ONzLx38ZX/afkvhkagarjP29TdtKyNWnLVnNN2as1b/gv3vmNyj/zZdtDd+OP1XZfBl+5ezTprfvnPFvv/+7S/p9tfsAR9p7DOgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//xsTm49pQ1z9RiIBDqFLXP7jkuFM6WNc/i/1l9+Rh1z8cCMkCJnDXP8E5I0p7g9c/UkSGVbyR1z8bZJKRs7DXP9xj6UMX1Nc/1PGYgcr41z8UrkfhehTYPwggtYmT+9c/W7G/7J481j86deWzPA/UPwWGrG71nNI/8gwa+ie40D+J78SsF0PNP3B31m670Mg/JQaBlUOLxD/qPgCpTZzAP2iRWsOgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv74Ynfp97Hr8yKF7BvmFz508FCzlxLna0lhNLb33mAx5+dVG/uyzldrG9c62c/j6ZsU/tzDPlM21Feg1N/+zV3596HawVB9YfYtWqbVC0Qj7N/ZxhTd0fSFqvtvB1Evb7+ncpVzXpu2PcReEyjfGqrO3v7Pyo+XfJMc7AF8JP8soAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggADvDRZzfl7VsWee+vG9sZ6P/ecT8jw23+PsF00P1Nm+Jcs+bzHjHlahEvub574HP15abR+7fOK0U7cb7dfdiC/zl2uDquuyn/5/Qt1vqwn2cd4n2G1nT7V3TP3zu4d7uf2pkIMrlvhtsD/DvaHfL3aj/f/zifv2MGy2/826O/H2oi32PV6vWEwEt0HVb7fXC7uSINW23R4AaDEzOKAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//BK3AkNWtnj9c5nRZTGyePz7L8+DurJ0/GHjuPVxynD94l4v4TsyaP4C3QILix5g/c/T4vU1/lj93FVJ+Uu2TPztT6LzGLpE/6j4AqU2cjD/ogvqWOV2GP2gFhqxu9Xw/vHmqQ26GKz+nlq31RUKLP1+1MuGX+pk/3zKny2Jioz9GQlvOpbiqP0F9y5wui7E/arx0kxgEtj+Lic3HtaG6P13mGPCgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//xsTm49pQ1z9RiIBDqFLXP7jkuFM6WNc/i/1l9+Rh1z8cCMkCJnDXP8E5I0p7g9c/UkSGVbyR1z8bZJKRs7DXP9xj6UMX1Nc/1PGYgcr41z8UrkfhehTYPwggtYmT+9c/W7G/7J481j86deWzPA/UPwWGrG71nNI/8gwa+ie40D+J78SsF0PNP3B31m670Mg/JQaBlUOLxD/qPgCpTZzAP2iRWsOgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv74Ynfp97Hr8yKF7BvmFz508FCzlxLna0lhNLb33mAx5+dVG/uyzldrG9c62c/j6ZsU/tzDPlM21Feg1N/+zV3596HawVB9YfYtWqbVC0Qj7N/ZxhTd0fSFqvtvB1Evb7+ncpVzXpu2PcReEyjfGqrO3v7Pyo+XfJMc7AF8JP8soAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggADvDRZzfl7VsWee+vG9sZ6P/ecT8jw23+PsF00P1Nm+Jcs+bzHjHlahEvub574HP15abR+7fOK0U7cb7dfdiC/zl2uDquuyn/5/Qt1vqwn2cd4n2G1nT7V3TP3zu4d7uf2pkIMrlvhtsD/DvaHfL3aj/f/zifv2MGy2/826O/H2oi32PV6vWEwEt0HVb7fXC7uSINW23R4AaDEzOKAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//BK3AkNWtnj9c5nRZTGyePz7L8+DurJ0/GHjuPVxynD94l4v4TsyaP4C3QILix5g/c/T4vU1/lj93FVJ+Uu2TPztT6LzGLpE/6j4AqU2cjD/ogvqWOV2GP2gFhqxu9Xw/vHmqQ26GKz+nlq31RUKLP1+1MuGX+pk/3zKny2Jioz9GQlvOpbiqP0F9y5wui7E/arx0kxgEtj+Lic3HtaG6P13mGPCgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/5t2/pPNDuub9lGNiqujbW/a566QeJ7vdNP+gsuND1+8btoLVJmttgu/ab8rm/PngvSb9lIreurnF9603xL5deetrpv2KZMmbt6w/KZ92gKjf7XHbtr/+xi31eghgl59/mrYG/2b9mU5LI9K/96wX9C54eHLqTfsk99FOdm9uG6fduvf1Klq1+29ZmT+Dg+7Zt9tJJ0yaeJVewuBSaw+D67YAwDG/ovaoAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/5t2/pPNDuub9lGNiqujbW/a566QeJ7vdNP+gsuND1+8btoLVJmttgu/ab8rm/PngvSb9lIreurnF9603xL5deetrpv2KZMmbt6w/KZ92gKjf7XHbtr/+xi31eghgl59/mrYG/2b9mU5LI9K/96wX9C54eHLqTfsk99FOdm9uG6fduvf1Klq1+29ZmT+Dg+7Zt9tJJ0yaeJVewuBSaw+D67YAwDG/ovaoAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/2NkYGBgpCIGAAQ4lJ5QAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBQRVAQAAFwPkSOEjgIMEeJNiDBA4yyCCDDDLIIIMMMng702HAhBkLNuw4cOLCjQcvPvzowxhKqGENDV3xD1FQAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//2NglqreGGUAIA8+9h4sZQJkNMsnImRlATrnCu1ykGUClLEMc68IZQKWg20sa4xlAXYqryr4LGkC8dJMYBDYaQB8RUyKJXhpAxY8xdy2BGkBFZFjFG5kaQIuJzce1oRpAbOwS1VujGkAoLPGAsgkbQDdUjPM3oRtAzemymNg8HEDVWwNbJdgcQDaTb7a5cR1Ay7kUV5XdHUADz72HS84dQHQS1rigAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//y4Rf6udNvT9/9iNFZFi9P7iSHRuBeL0/1xLyQc9mvT86kst/SL+9P7QfKSLDKr4/iuWWVkPivj/+8V61MuG/P30iT5KumcA/VfZdEfxvwT/vycNCrWnCPw1slWBxOMM/5SfVPh2PwT/AJmvUQzTCPwmKH2PuWsI/xy5RvTWwwT8JG55eKcvAP7nH0ocuqL8/3xXB/1ayuz8rMGR1q+e8P0Ukq+SgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//g4b+CS5W3D+pTZzc71DcP/9byY6NQNw/6E1FKowt3D/dmJ6wxAPcPz55WKg1zds/xvmbUIiA2z8/jBAebRzbP5OpglFJndo/Oe6UDtb/2T9miGNd3EbZP9l3RfC/ldg/vqQxWkdV2T/ye5v+7EfaP1Exzt+EQto/8FAU6BN52j+mft5UpMLaP1Ist7QaEts/ZMxdS8gH2z8429yYnrDaPxXJWdOgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv54YpcpG+orUPrfTtdZ5vUjMy57/mv/Lc9MF7d3PmpRL8ylaA9Rp2IPkdeyv/Xs2JcWVT37Pys/XvJNMrCXEudrSWE0ti+JS56+4p6VPeuBCjbev8H293OKk6sOJdkb/0ybLX052V5+0UXZI+dS7M8vWFjf1J1qX6x3NDT1fqr95GMZsqG+CfbTw5wfyXnH2wMA90dhl6AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAABpHVVNEHUvPw2reCPzyE8/mFEst7QaYj+TxmgdVU1wPyDSb18Hznk/1/oioS3ngj940VeQZiyKPzPhl/p5U5E/Hy457pQOlj8Le9rhr8maP//nMF9egJ0/krOwpx3+ij/tDb4wmSpoPyno9pLGaH0/P1JEhlW8gT/fbHNjesKCP7Ezhc5r7II/+WabG9MTlj/6RJ4kXTOZP0ufcRygAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgQAUfMx53bP3xxC5TNtRXoPS/na6zzOtHZlL2f1Z+vOSbZGBf1vlqbeNaJ3uPgD8SxdeD7Lsf1Gvf3Jhof4nhHhNnV75943l+5Rb3avuKnR3vj6xptz+uF7jXdMNUe8stJ8r2ze+yT5Rq6+/QbLR/Oeuk+e07FfaXfh+7Pi+yyJ67+tbD9Sez7NGcwwAAmFI4h6AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//g4b+CS5W3D+pTZzc71DcP/9byY6NQNw/6E1FKowt3D/dmJ6wxAPcPz55WKg1zds/xvmbUIiA2z8/jBAebRzbP5OpglFJndo/Oe6UDtb/2T9miGNd3EbZP9l3RfC/ldg/vqQxWkdV2T/ye5v+7EfaP1Exzt+EQto/8FAU6BN52j+mft5UpMLaP1Ist7QaEts/ZMxdS8gH2z8429yYnrDaPxXJWdOgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv54YpcpG+orUPrfTtdZ5vUjMy57/mv/Lc9MF7d3PmpRL8ylaA9Rp2IPkdeyv/Xs2JcWVT37Pys/XvJNMrCXEudrSWE0ti+JS56+4p6VPeuBCjbev8H293OKk6sOJdkb/0ybLX052V5+0UXZI+dS7M8vWFjf1J1qX6x3NDT1fqr95GMZsqG+CfbTw5wfyXnH2wMA90dhl6AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAABpHVVNEHUvPw2reCPzyE8/mFEst7QaYj+TxmgdVU1wPyDSb18Hznk/1/oioS3ngj940VeQZiyKPzPhl/p5U5E/Hy457pQOlj8Le9rhr8maP//nMF9egJ0/krOwpx3+ij/tDb4wmSpoPyno9pLGaH0/P1JEhlW8gT/fbHNjesKCP7Ezhc5r7II/+WabG9MTlj/6RJ4kXTOZP0ufcRygAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgQAUfMx53bP3xxC5TNtRXoPS/na6zzOtHZlL2f1Z+vOSbZGBf1vlqbeNaJ3uPgD8SxdeD7Lsf1Gvf3Jhof4nhHhNnV75943l+5Rb3avuKnR3vj6xptz+uF7jXdMNUe8stJ8r2ze+yT5Rq6+/QbLR/Oeuk+e07FfaXfh+7Pi+yyJ67+tbD9Sez7NGcwwAAmFI4h6AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//g4b+CS5W3D8TChFwCFXcP6lNnNzvUNw/iEZ3EDtT3D+5jQbwFkjcPwrcupunOtw/TyMtlbcj3D+kqgmi7gPcP0TAIVSp2ds/h/nyAuyj2z+hhJm2f2XbP/2k2qfjMds/B7ZKsDic2z9QNuUK73LbP34dOGdEads/ayv2l92T2z8+eVioNc3bPwmnBS/6Ctw/YVRSJ6CJ3D8X8Z2Y9WLcP9qxvWGgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//g4b+CS5W3D8TChFwCFXcP6lNnNzvUNw/iEZ3EDtT3D+5jQbwFkjcPwrcupunOtw/TyMtlbcj3D+kqgmi7gPcP0TAIVSp2ds/h/nyAuyj2z+hhJm2f2XbP/2k2qfjMds/B7ZKsDic2z9QNuUK73LbP34dOGdEads/ayv2l92T2z8+eVioNc3bPwmnBS/6Ctw/YVRSJ6CJ3D8X8Z2Y9WLcP9qxvWGgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/2NiYGBgoiIGACJZTa9QAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBQRVAQAAFwPlPAgcJHCTYgwR7kMBBBhlkkEEGGWSQQQY702HAhBkLNuw4cOLCjQcvPvzowxhKqGENDb/RuEFQAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//qOMxA5WxIEDmBdhHp64gQGdEaW/wpSBAuYjvxKyXIED4a7JGPYQgQCMtlbcjbCBAHLEWnwJQIEAbDeAtkDAgQCgPC7WmGSBA0zB8REzpH0Cu8C4X8Z0fQPtcbcX+Uh9AylTBqKQOH0C3C811GskeQH6pnzcViR5A46WbxCBQHkCPjUC8rh8eQAwCK4cW+R1Af95UpML4HUCt+lxtxd4dQLzlEa6gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//3NeBc0aUpj8K9Ik8SbqmP166SQwCK6c/2CrB4nDmpz9nfjUHCOaoP9UmTu53KKo/EF1Q3zKnqz8IWoEhq1utPx1yM9yAz68/uVM6WP/nsD8oJ9pVSPmxPwte9BWkGbM/uhRXlX1XtD+ZEkn0Moq1P4jX9Qt2w7Y/5bhTOlj/tz94KAr0iTy5P/BQFOgTebo/on+CixU1wD8fuqC+ZU6/PyGyldWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//guLHmLuW3j9sW5TZIJPeP/HXZI16iN4/EFg5tMh23j9Y/+cwX17ePx0Dste7P94/7IZtizIb3j9TrvAuF/HdP6Fns+pztd0/GM+goX+C3T+XVkPiHkvdP+QPBp57D90/IQIOoUrN3D98m/7sR4rcP4e/JmvUQ9w/RG6GG/D52z+xpx3+mqzbP89r7BLVW9s/hnKiXYWU2T+H3Aw34PPZP3o//GugAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggIBM2VBfgdL/dhBa3t75qEW9MJeh/aTT9R77a23t7wj6ccd9cbU3i1wst+iir71HwB+J4utB9vmX5//1EIy0vxrNHK0aEWN/tN+wXFcx3n6BuehKg20J9kp/v5U+mJNor5+3mHEPa5L9jECd7Vukkuxjl0+cdup2on2A2VOu90WJ9rcerj8p9TXBXrbci/31/xj7lEkTN29YHmsPAMBySFCgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv5gsW+YX/jQwUPNXtdZ5vUjMyt7/mv/Lc9Md7cv63y1tnFtkP2eylXOeW3R9qEHVyzxc0iGqsuydz5qUS/MVWhv0aJlWr2g1P6u4xufhZ+r7FesTM2undhgPyVrft9xnhb73jmttm8/tNsrvrJjWOnbY2/duyXkXt8Ee2MwmGx/SWLt4lWci+x/9K633ayywB4AzZdg3aAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//guLHmLuW3j9sW5TZIJPeP/HXZI16iN4/EFg5tMh23j9Y/+cwX17ePx0Dste7P94/7IZtizIb3j9TrvAuF/HdP6Fns+pztd0/GM+goX+C3T+XVkPiHkvdP+QPBp57D90/IQIOoUrN3D98m/7sR4rcP4e/JmvUQ9w/RG6GG/D52z+xpx3+mqzbP89r7BLVW9s/hnKiXYWU2T+H3Aw34PPZP3o//GugAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggIBM2VBfgdL/dhBa3t75qEW9MJeh/aTT9R77a23t7wj6ccd9cbU3i1wst+iir71HwB+J4utB9vmX5//1EIy0vxrNHK0aEWN/tN+wXFcx3n6BuehKg20J9kp/v5U+mJNor5+3mHEPa5L9jECd7Vukkuxjl0+cdup2on2A2VOu90WJ9rcerj8p9TXBXrbci/31/xj7lEkTN29YHmsPAMBySFCgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv5gsW+YX/jQwUPNXtdZ5vUjMyt7/mv/Lc9Md7cv63y1tnFtkP2eylXOeW3R9qEHVyzxc0iGqsuydz5qUS/MVWhv0aJlWr2g1P6u4xufhZ+r7FesTM2undhgPyVrft9xnhb73jmttm8/tNsrvrJjWOnbY2/duyXkXt8Ee2MwmGx/SWLt4lWci+x/9K633ayywB4AzZdg3aAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//guLHmLuW3j+j6exkcJTeP3fbheY6jd4/Uu3T8ZiB3j82H9eGinHeP6+UZYhjXd4/EoPAyqFF3j9g6udNRSreP/s/h/nyAt4/ibX4FADj3T84Mo/8wcDdP1vri4S2nN0/aR1VTRB13T+t3XahuU7dPw9FgT6RJ90/44i1+BQA3T/xun7BbtjcP8X+snvysNw/GGAfnbry2z/ZX3ZPHhbcP2oS652gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//guLHmLuW3j+j6exkcJTeP3fbheY6jd4/Uu3T8ZiB3j82H9eGinHeP6+UZYhjXd4/EoPAyqFF3j9g6udNRSreP/s/h/nyAt4/ibX4FADj3T84Mo/8wcDdP1vri4S2nN0/aR1VTRB13T+t3XahuU7dPw9FgT6RJ90/44i1+BQA3T/xun7BbtjcP8X+snvysNw/GGAfnbry2z/ZX3ZPHhbcP2oS652gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/2NmYGBgpiIGAMB5+r9QAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBQRVAQAAFwPnvSeAggYMEDhI4bAIHGWTYDDLIIIMMMmyGnRkwYcGGghMXKm48ePHhR4MwhjmsYQ9H6GS5VghQAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//qOMxA5WxIECI1/ULdrMgQH6pnzcVuSBAGJXUCWjCIECPwvUoXM8gQOT3Nv3Z3yBAwOeHEcLzIEDWrZ6T3gchQPFG5pE/GCFAR8mrcwzoIEDKplzhXY4gQHbDtkWZPSBAeo1donrrH0A9J71vfG0fQHBCIQIOAR9AS5NS0O2lHkBdp5GWylseQDXSUnk7Ih5A8+UF2EcHHkAO+PwwQpgeQH7oD8ugAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//3NeBc0aUpj8nZr0YyommP0GfyJOka6Y/XhH8byU7pj8SoKaWrfWlPwH20akrn6U/9YQlHlA2pT9mSYCaWramP/ryAuyjU6c/BcB4Bg39wz+0jqomiLrDP34dOGdEacM/XKyowTQMwz+hEAGHUKXCP4TYmULnNcI/rW71nPS+wT/FPZY+dEHBP+eMKO0NvsA/AfbRqSufvT8JFoczv5q7PxOPu76gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//guLHmLuW3j8QBp57D5feP4CCixU1mN4/C0YldQKa3j94YtaLoZzeP8fXnlkSoN4/MZQT7Sqk3j+YNEbrqGrePxGq1OyBVt4/jdE6qpog1j8pP6n26XjWP0hQ/Bhz19Y/0h3EzhQ61z900vvG157XP7/xtWeWBNg/ChFwCFVq2D9z1xLyQc/YP6YPXVDfMtk/9bnaiv1l2z8pyxDHurjbP+ruvkegAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv74YpcpG+orUMpvf+n3sevzIpXsIXx9+7CPbs8m2lvYLzAXXWmwzcG++0G99s2Njva+t/dvurTExX7bPo+M0ztT7NU7dvE7ZCXbzwjU2b5FKsn+1sP1J6W+JtjfK+zqe/Ip3r6u5NWp9Mo4+wMseXfPBsfaV75UM+RYEwOnXb9eOxDGmWZfrHc0NPV+qj0ABGo7jKAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgIA9MPpYhG+qbYO97e/+mS0tS7C9sjvy689Ym+y+HOR5ePLbR3kPafc3R5RvsdzDOl3fjWG+/2i48euP+NfYVWwqPRNWssjfQWil8wWWFfbkX++v/MsvsdxnaJnayL7G/9PvY9XmRTfasK1amZtc22gMAyW8TPaAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgIA9kyob6CpT+t/uY8bhj6w8We/JMwQQ//c5UGU5Jtjc8d7/FiSXGHgCE7IDPoAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//guLHmLuW3j8QBp57D5feP4CCixU1mN4/C0YldQKa3j94YtaLoZzeP8fXnlkSoN4/MZQT7Sqk3j+YNEbrqGrePxGq1OyBVt4/jdE6qpog1j8pP6n26XjWP0hQ/Bhz19Y/0h3EzhQ61z900vvG157XP7/xtWeWBNg/ChFwCFVq2D9z1xLyQc/YP6YPXVDfMtk/9bnaiv1l2z8pyxDHurjbP+ruvkegAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv74YpcpG+orUMpvf+n3sevzIpXsIXx9+7CPbs8m2lvYLzAXXWmwzcG++0G99s2Njva+t/dvurTExX7bPo+M0ztT7NU7dvE7ZCXbzwjU2b5FKsn+1sP1J6W+JtjfK+zqe/Ip3r6u5NWp9Mo4+wMseXfPBsfaV75UM+RYEwOnXb9eOxDGmWZfrHc0NPV+qj0ABGo7jKAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgIA9MPpYhG+qbYO97e/+mS0tS7C9sjvy689Ym+y+HOR5ePLbR3kPafc3R5RvsdzDOl3fjWG+/2i48euP+NfYVWwqPRNWssjfQWil8wWWFfbkX++v/MsvsdxnaJnayL7G/9PvY9XmRTfasK1amZtc22gMAyW8TPaAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgIA9kyob6CpT+t/uY8bhj6w8We/JMwQQ//c5UGU5Jtjc8d7/FiSXGHgCE7IDPoAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//guLHmLuW3j+eKXReY5fePyntDb4wmd4/6j4AqU2c3j8bDeAtkKDeP7xXrUz4pd4/zR5oBYas3j9q+1dWmpTeP9DQP8HFit4//89hvrwA2z825QrvchHbP4SB597DJds/zF1LyAc92z+7RPXWwFbbP8ISDyibcts/VaTC2EKQ2z+r56T3ja/bP8bctYR80Ns/XDgQkgVM3D9blNkgk4zcPzljDNqgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//guLHmLuW3j+eKXReY5fePyntDb4wmd4/6j4AqU2c3j8bDeAtkKDeP7xXrUz4pd4/zR5oBYas3j9q+1dWmpTeP9DQP8HFit4//89hvrwA2z825QrvchHbP4SB597DJds/zF1LyAc92z+7RPXWwFbbP8ISDyibcts/VaTC2EKQ2z+r56T3ja/bP8bctYR80Ns/XDgQkgVM3D9blNkgk4zcPzljDNqgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/2NhYGBgoSIGAG6b/8xQAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBMQFAQAAF0PcHCQwSGCQwSGC4BAYZZLgMMsgggwwyXIV7b8CEBRsKTlyouPHgxYcfDQljmMMa9nCEDoaZ4RhQAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//qOMxA5WxIECkx+9t+rMgQJccd0oHuyBAg8DKoUXGIEAU0ETY8NQgQKBsyhXe5SBASG3i5H73IEB7MZQT7QohQEzD8BExJSFAyVnY0w4fIUCR8pNqnx4hQC457pQOFiFA2nIuxVUFIUB4KAr0iewgQGcPtAJDxiBAWMoyxLGeIECM1lHVBHEgQD3yBwPPPSBAhA1Pr5QFIEDEzhQ6r5EfQPqAmPegAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//3NeBc0aUpj8Cnx9GCI+mP+AQqtTsgaY/G9gqweJwpj/Du1zEd2KmP1afq63YX6Y/LJ/leXB3pj9ZaVIKur2kPy+jWG5pNaQ/iGNd3EYDqD8H8BZIUPyoPxhDOdGuQqo/lpUmpaDbqz8Uyy2thsStPzvkZrgBn68/zCiWW1oNsT/EQq1p3nGyP+p4zEBl/LM/tmeWBKiptT+fq63YX3a3P5P+kSSgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//guLHmLuW3j9nmxvTE5beP060q5Dyk94/OC140VeQ3j/Q0D/BxYreP4l7LH3ogt4/1QloImx43j9+qZ83FaneP+YF2Eenrt4//PuMCwdC3j99kdCWcynePwZHyatzDN4/fNXKhF/q3T8XK2owDcPdPyVdM/lmm90/8PlhhPBo3T//BBcrajDdPxmQvd798dw/y74rgv+t3D/boswGmWTcPy6cH5igAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv74YpcpG+orUMpvf+n3sevzIpXsbz079qVFVc/eokXLtHqBqb33Bos5P6/a2DfML3zo4OFmH89+TjLwlrc9/7X/lmemu9tfuGB/8GiXl71Z5GK5RRd97Z2PWtQLcwXa71tiGOUeGmw/s/HUj++S4fadW3+IMDyOhJoXY8+7ukL584l4e9Eer1csJolQ+5PsAU6PNeigAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv5gsW+YX/jQwUPN/qn6VTvZfkso383+eVBM6LfYQPtfdVl7SiZH2EO1wcEZ1xr1tL0Z9gJs86r5p+fYR8ic+5PFV2Df/aBe++bGQvt9Swyj3EOL7eUXXZQ9cq7EPn/3hZjlE8vs72jKrvlfXGGf/nYb99nSKqj+GvvcCZ5u5w7V2QMAfz7orqAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgwA8+Zjzu2PrjiR0q/cUOXRdEnsU+UzbUV6D0P1w9dnVf7C79PnZ9XqSQPUSfin2iUaiB1kpj+z8rP17yTXKwf6p+1U6239MeAGnqGHegAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//guLHmLuW3j9nmxvTE5beP060q5Dyk94/OC140VeQ3j/Q0D/BxYreP4l7LH3ogt4/1QloImx43j9+qZ83FaneP+YF2Eenrt4//PuMCwdC3j99kdCWcynePwZHyatzDN4/fNXKhF/q3T8XK2owDcPdPyVdM/lmm90/8PlhhPBo3T//BBcrajDdPxmQvd798dw/y74rgv+t3D/boswGmWTcPy6cH5igAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv74YpcpG+orUMpvf+n3sevzIpXsbz079qVFVc/eokXLtHqBqb33Bos5P6/a2DfML3zo4OFmH89+TjLwlrc9/7X/lmemu9tfuGB/8GiXl71Z5GK5RRd97Z2PWtQLcwXa71tiGOUeGmw/s/HUj++S4fadW3+IMDyOhJoXY8+7ukL584l4e9Eer1csJolQ+5PsAU6PNeigAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv5gsW+YX/jQwUPN/qn6VTvZfkso383+eVBM6LfYQPtfdVl7SiZH2EO1wcEZ1xr1tL0Z9gJs86r5p+fYR8ic+5PFV2Df/aBe++bGQvt9Swyj3EOL7eUXXZQ9cq7EPn/3hZjlE8vs72jKrvlfXGGf/nYb99nSKqj+GvvcCZ5u5w7V2QMAfz7orqAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgwA8+Zjzu2PrjiR0q/cUOXRdEnsU+UzbUV6D0P1w9dnVf7C79PnZ9XqSQPUSfin2iUaiB1kpj+z8rP17yTXKwf6p+1U6239MeAGnqGHegAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//guLHmLuW3j8QBp57D5feP/JetTLhl94/YtuizAaZ3j9ENLqD2JnePwtGJXUCmt4/DaZh+IiY3j9OYhBYObTeP7D+z2G+vN4/xyk6kst/3j8AkX77OnDeP+viNhrAW94/ww34/DBC3j9PIy2VtyPeP7yReeQPBt4/ysNCrWne3T/EzhQ6r7HdP8b5m1CIgN0/CTNt/8pK3T+pwTQMHxHdP0hqFEigAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//guLHmLuW3j8QBp57D5feP/JetTLhl94/YtuizAaZ3j9ENLqD2JnePwtGJXUCmt4/DaZh+IiY3j9OYhBYObTeP7D+z2G+vN4/xyk6kst/3j8AkX77OnDeP+viNhrAW94/ww34/DBC3j9PIy2VtyPeP7yReeQPBt4/ysNCrWne3T/EzhQ6r7HdP8b5m1CIgN0/CTNt/8pK3T+pwTQMHxHdP0hqFEigAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/2NlYGBgpSIGAIy7SNxQAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBMQFAUAAFwHsGCQwSGH4Cw09gkMAggwwyyCCDDDLIIMK/6zGioGLFjgMnLtx48OLDjy4MYQpzWMIWGhKX1HlQAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//ZDvfT40HI0D2evfHewUjQFdgyOpW/yJAoRABh1D1IkDWVuwvu+ciQMFu2LYooyJARIts5/spIkBnYU87/LUhQCZw626eSiFAGHjuPVxCIUD8byU7NmIhQPgZFw6EhCFAsoUgByWsIUCK5ZZWQ9IhQLVsrS8S+iFAQ8U4fxMKIkDIBz2bVf8hQNQOf03W+CFALWACt+72IUDuWkI+6PkhQABhlHagAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//dxVSflLtkz/bv7LSpBSUP5yiI7n8h5Q/TaHzGrtElT+An3HhQEiWPyKrWz0nvcM/GRwlr84xxD826iEa3UHEP7G/7J48LMQ/rcCQ1a2eoz9A3qtWJvyiP+f7qfHSTaI/qDXNO07RoT96U5EKYwuhPzuqmiDqPqA/UTHO34RCpD8aaam8HeGkP6GEmbZ/ZaU/d2fttgvNpT8w9fOmIhWmPzTbKkygAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//VG8NbJVg3z9Xz0nvG1/fP1/v/nivWt8/M+GX+nlT3z+atn9lpUnfP7JLVG8NbNU/L6hvmdNl1T9w626e6pDVP/1qDhDM0dU/98ySADW13j8j2/l+arzeP2owDcNHxN4/7dPxmIHK3j/A7J48LNTeP61M+KV+3t4/Lq2GxD2W3j/x12SNeojePyR/MPDce94/VMa/z7hw3j9Iv30dOGfePwwztvqgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv74YpcpG+orUMpvf+n3sevzIpXsIXx9e8dZGzOsrDPtwz66PZton2Gf7XEn+aVzur3r12sHwjjT7Iv+qYkoPQiwZz1Qwcb7N9j++K4dvWwfwux/1WXtKZkcYS/xpi232yjaftLpeo/9tbH2MxtP/fguGW5vy//u3K3ccPsHcwSX7j0Ybt+iZVq9QDQCak+EPQA+TWmDoAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgwA4+Zjzu2PrjiR2M3lFq7l96Yqu9yAvhykklW+2PtTIrRh7YYr/xzqUsjzub7bGbght4b7CY8/Oqj71+3mLGPaxB9ncE/bjjvoTa/+fUC7uSEGV/tN+wXFcx3h4ASRMjCqAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//VG8NbJVg3z9Xz0nvG1/fP1/v/nivWt8/M+GX+nlT3z+atn9lpUnfP7JLVG8NbNU/L6hvmdNl1T9w626e6pDVP/1qDhDM0dU/98ySADW13j8j2/l+arzeP2owDcNHxN4/7dPxmIHK3j/A7J48LNTeP61M+KV+3t4/Lq2GxD2W3j/x12SNeojePyR/MPDce94/VMa/z7hw3j9Iv30dOGfePwwztvqgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv74YpcpG+orUMpvf+n3sevzIpXsIXx9e8dZGzOsrDPtwz66PZton2Gf7XEn+aVzur3r12sHwjjT7Iv+qYkoPQiwZz1Qwcb7N9j++K4dvWwfwux/1WXtKZkcYS/xpi232yjaftLpeo/9tbH2MxtP/fguGW5vy//u3K3ccPsHcwSX7j0Ybt+iZVq9QDQCak+EPQA+TWmDoAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgwA4+Zjzu2PrjiR2M3lFq7l96Yqu9yAvhykklW+2PtTIrRh7YYr/xzqUsjzub7bGbght4b7CY8/Oqj71+3mLGPaxB9ncE/bjjvoTa/+fUC7uSEGV/tN+wXFcx3h4ASRMjCqAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//VG8NbJVg3z/l8h/Sb1/fPwhagSGrW98/EtpyLsVV3z8Ec/T4vU3fPxueXinLENs/3UHsTKHz2j9zhXe5iO/aPxTQRNjw9No/9fOmIhXG3j8cQpWaPdDePyXpmsk3294/pSxDHOvi3j+scwzIXu/eP3nMQGX8+94/CJRNucK73j9uaTUk7rHeP9Pe4AuTqd4/iSmRRC+j3j+QSUbOwp7eP9xgQdigAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//VG8NbJVg3z/l8h/Sb1/fPwhagSGrW98/EtpyLsVV3z8Ec/T4vU3fPxueXinLENs/3UHsTKHz2j9zhXe5iO/aPxTQRNjw9No/9fOmIhXG3j8cQpWaPdDePyXpmsk3294/pSxDHOvi3j+scwzIXu/eP3nMQGX8+94/CJRNucK73j9uaTUk7rHeP9Pe4AuTqd4/iSmRRC+j3j+QSUbOwp7eP9xgQdigAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/2NjYGBgoyIGAKrake1QAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBMRlAQAAG0Pd/BgkMEhgugeESGCQwyCCDDDLIIIMMMmhw7/UYUVCxYseBExduPHjx4UcXhjCFOSxhCw3wt2NpUAAAAA==
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//ZDvfT40HI0DWHCCYowcjQCv7rgj+ByNA1EhL5e0II0C0sKcd/gojQPQ3oRAB1yJAFqQZi6bDIkA8FAX6RK4iQNbFbTSAlyJAVRNE3QeAIkDUYBqGj2giQOC593DJUSJA5ujxe5tOIkALtaZ5xzkiQA3gLZCgGCJApRR0e0kjIkCSdM3km00iQGjQ0D/BRSJAdlQ1QdQtIkAJxOv6BRsiQKlC7E6gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//dxVSflLtkz9RTrSrkPKTP00VjErqBJQ/kDF3LSEflD+thsQ9lj6UP4Ar2bERiJc/B/AWSFD8mD9fe2ZJgJqaP0J4tHHEWpw/+3Q8ZqAynj9+42vPLAmgP36MuWsJ+aA/UMJM27+yoj9E3QcgtYmjP+iHEcKjjaM/HcnlP6Tfnj/qBDQRNjydP5BmLJrOTqY/SfQyiuWWpj+d19glqremP31a5WagAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//VG8NbJVg3z/HSzeJQWDfP1fPSe8bX98/zAuwj05d3z8mAWpq2VrfPyGTjJyFPd8/Haz/c5gv3z9VE0TdByDfPx7+mqxRD98/y6FFtvP93j8jEK/rF+zeP3x+GCE82t4/CvSJPEm63j8nFCLgEKrePxTtKqT8pN4/tvP91Hjp3j8U0ETY8PTePyNKe4MvTN4/BaOSOgFN3j9VGFsIclDeP4rq0OOgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv54YgehWez5r/23PDNd3L5hfuFDBw81KN/cPkLm3J8sPgf7lb5z7rwPcLH/VZe1p2Syh/1yJdFjYk0+UPkA+52SeQeetwfasx6oYOP9G2wvv+ii7JFzIfbKulO3K88Js7d+kraDcX68vXlIz2fzhQn2bqqlTLM4ou0vXLA/eLQryj66hqvhI0+UPQBzJUGtoAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgwA8+Zjzu2PrjiR2E/gKlWewzZUN9BUr57fmv/bc8M13c/tLvY9fnRSrZ6zrLvH5kpgXlG9k/Vb9qJ9tvae981KJemMvR/viuHb1sH9zs0W3t3PpDhOFxpv2yT2Utl5vS7SN9cuzW8abaAwDb62N0oAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgwA4+Zjzu2PrjiR2E/mKHXRXtAQA1JneFoAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//VG8NbJVg3z/HSzeJQWDfP1fPSe8bX98/zAuwj05d3z8mAWpq2VrfPyGTjJyFPd8/Haz/c5gv3z9VE0TdByDfPx7+mqxRD98/y6FFtvP93j8jEK/rF+zeP3x+GCE82t4/CvSJPEm63j8nFCLgEKrePxTtKqT8pN4/tvP91Hjp3j8U0ETY8PTePyNKe4MvTN4/BaOSOgFN3j9VGFsIclDeP4rq0OOgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv54YgehWez5r/23PDNd3L5hfuFDBw81KN/cPkLm3J8sPgf7lb5z7rwPcLH/VZe1p2Syh/1yJdFjYk0+UPkA+52SeQeetwfasx6oYOP9G2wvv+ii7JFzIfbKulO3K88Js7d+kraDcX68vXlIz2fzhQn2bqqlTLM4ou0vXLA/eLQryj66hqvhI0+UPQBzJUGtoAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgwA8+Zjzu2PrjiR2E/gKlWewzZUN9BUr57fmv/bc8M13c/tLvY9fnRSrZ6zrLvH5kpgXlG9k/Vb9qJ9tvae981KJemMvR/viuHb1sH9zs0W3t3PpDhOFxpv2yT2Utl5vS7SN9cuzW8abaAwDb62N0oAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgwA4+Zjzu2PrjiR2E/mKHXRXtAQA1JneFoAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//VG8NbJVg3z+NXaJ6a2DfP3IW9rTDX98/kL3e/fFe3z/nUlxV9l3fP6Q2cXK/Q98/gEi/fR043z8lzLT9KyvfP1vTvOMUHd8/PKWD9X8O3z/IQQkzbf/eP1XejnBa8N4/2zNLAtTU3j8sgv+tZMfeP55eKcsQx94/m1q21hcJ3z+86CtIMxbfP3rCEg8om94/u9Bcp5GW3j9q+1dWmpTeP5Ap3u2gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//VG8NbJVg3z+NXaJ6a2DfP3IW9rTDX98/kL3e/fFe3z/nUlxV9l3fP6Q2cXK/Q98/gEi/fR043z8lzLT9KyvfP1vTvOMUHd8/PKWD9X8O3z/IQQkzbf/eP1XejnBa8N4/2zNLAtTU3j8sgv+tZMfeP55eKcsQx94/m1q21hcJ3z+86CtIMxbfP3rCEg8om94/u9Bcp5GW3j9q+1dWmpTeP5Ap3u2gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/2NnYGBgpyIGAEj6Jv1QAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBQRVAQAAFwPnvOUjgIIHDJnDYBA4SOMgggwwyyCCDDDJIsDM9RhRUrNhx4MSFGw9efPjRhSFMYQ5L2EIDZwL26FAAAAA=
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//N4lBYOWgJECxpx3+mpwkQFxaDYl7TCRAhPBo44i1I0AKLlbUYCojQOXtCKcFDyNALpCg+DEWI0BS8uocAyIjQKCmlq31NSNAxjNo6J9QI0COWItPAVAjQP9byY6NICNANNdppKXyIkC6LCY2H8ciQFjKMsSxniJAJ9pVSPl5IkBh4Ln3cFkiQNTUsrW+eCJAFXR7SWOkIkCqmiDqPtAiQBxDY3egAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//N2xblNkggz9ZwARu3c2DP7xXrUz4pb4/zvxqDhDMwT8t7GmHvybDP12/YDdsW5Q/f03WqIdolD+lFHR7SWOUPxIxJZLoZZQ/rYbEPZY+lD+4HoXrUbieP8X+snvysKA/tcNfkzXqoT8aFw6EZAGjP4fcDDfg86M/kPeqlQm/pD80aOif4GKlP0ok0csolps/GGAfnbrymT+/1M+bilSYP4sV8JGgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//T5KumXyz3z9XsmMjEK/fPwpoImx4etc/A5Xx7zMu1j/7rgj+t5LVP52dDI6SV98/M+GX+nlT3z9YqDXNO07fP/YLdsO2Rd8/e4hGdxA73z/ZJaq3BrbeP7FQa5p3nN4/nwJgPIOG3j/4cMlxp3TeP7ubpzrkZt4/W18ktOVc3j8RqtTsgVbeP8bhzK/mAN8/BRcrajAN3z/Sb18HzhnfPximGn+gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggIBM2VBfgdL/dnmLGfewCqXYV+zseH9kTbq9qSbr3bhLGfbORy3qhbkM7efx9E0Kf24B5TvaT/nGFj/Dx9X+qfpVO9l+T/uwj27PJtpH2G9/92wl385I+0XTA3W2b4myf7Vpxo2amGj7PZWrnPPaELTEm7bcbqNoe9Eer1csJon2Sn+/lT6Yk2j/5TDHw4vHEu0BX5KJB6AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv4Qsb+/zP73RKVN9qUb/p1P3LfFfq5ed+fZ41vtM2VDfQVK/9vB1DXML3zo4KFmz3/tv+WZ6eb2dwT9uOO+uNpzKGztnPw7F6o+337JKs5F75gL7O8VdvU9+ZRvr1e8S0fNLN/eLHKx3KKLufaG5+63OLHk2EOdgQEAtFtYBKAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgIA7oOsu8fmTGZQ+hpez3VK5yzmvThvKt7JV1p25XnuNmT5xpxAMA4yqHE6AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//T5KumXyz3z9XsmMjEK/fPwpoImx4etc/A5Xx7zMu1j/7rgj+t5LVP52dDI6SV98/M+GX+nlT3z9YqDXNO07fP/YLdsO2Rd8/e4hGdxA73z/ZJaq3BrbeP7FQa5p3nN4/nwJgPIOG3j/4cMlxp3TeP7ubpzrkZt4/W18ktOVc3j8RqtTsgVbeP8bhzK/mAN8/BRcrajAN3z/Sb18HzhnfPximGn+gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggIBM2VBfgdL/dnmLGfewCqXYV+zseH9kTbq9qSbr3bhLGfbORy3qhbkM7efx9E0Kf24B5TvaT/nGFj/Dx9X+qfpVO9l+T/uwj27PJtpH2G9/92wl385I+0XTA3W2b4myf7Vpxo2amGj7PZWrnPPaELTEm7bcbqNoe9Eer1csJon2Sn+/lT6Yk2j/5TDHw4vHEu0BX5KJB6AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv4Qsb+/zP73RKVN9qUb/p1P3LfFfq5ed+fZ41vtM2VDfQVK/9vB1DXML3zo4KFmz3/tv+WZ6eb2dwT9uOO+uNpzKGztnPw7F6o+337JKs5F75gL7O8VdvU9+ZRvr1e8S0fNLN/eLHKx3KKLufaG5+63OLHk2EOdgQEAtFtYBKAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgIA7oOsu8fmTGZQ+hpez3VK5yzmvThvKt7JV1p25XnuNmT5xpxAMA4yqHE6AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//T5KumXyz3z/idf2C3bDfPwhVavZAK9w/zEBl/PuM2z/1hCUeUDbbPwX6RJ4kXd8/scQDyqZc3z8+6Nms+lzfP3fWbrvQXN8/rmTHRiBe3z8K16NwPQrfPxTQRNjw9N4/qIx/n3Hh3j+OHr+36c/eP1Sp2QOtwN4/h1ClZg+03j9gArfu5qneP952oblOI98//wQXK2ow3z9agSGrWz3fPwxBu+WgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//T5KumXyz3z/idf2C3bDfPwhVavZAK9w/zEBl/PuM2z/1hCUeUDbbPwX6RJ4kXd8/scQDyqZc3z8+6Nms+lzfP3fWbrvQXN8/rmTHRiBe3z8K16NwPQrfPxTQRNjw9N4/qIx/n3Hh3j+OHr+36c/eP1Sp2QOtwN4/h1ClZg+03j9gArfu5qneP952oblOI98//wQXK2ow3z9agSGrWz3fPwxBu+WgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/+NgYGDgoCIGAPYfmgtQAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBMQFAUAAFwHuDQQKDBIafwPATGCQwyCCDDDLIIIMMMijw73qMKKhYsePAiQs3Hrz48KMLQ5jCHJawhQaFIkH4UAAAAA==
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//eR7cnbUbJUCIgEOoUtMkQOQUHcnljyRA9gt2w7Z1JEC3C811GlkkQACMZ9DQLyRAm+Ydp+gIJECvQspPqt0jQDp6/N6mryNAjnVxGw2AI0CjzAaZZHQjQBnFckuroSNAQE0tW+vbI0BeY5eo3hokQCgn2lVI+SNAFcYWghzUI0B2Tx4Waq0jQIWZtn9lhSNAPzVeuklcI0BRvTWwVTIjQGGoYG2gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//OsyXF2AffT+WQ4ts5/uxPwpLPKBsyoU/MCqpE9BEiD/7IqEt51KMP0xxVdl3RZA/9E9wsaIGkz9v9Zz0vvGVP3hF8L+V7Jg/OkAwR4/fmz/bv7LSpBSUPydO7ncoCpQ/nKIjufyHlD/ghEIEHEKVP588LNSa5o0/cTjzqzlAkD9pUgq6vaSRP10z+WabG5M/Tdu/stKklD/LLa2GxD2WPxoOP4+gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//S1mGONbF3z/99nXgnBHbPzUk7rH0od8/Ol0WE5uP3z8wL8A+OnXfP+9yEd+JWd8/KxN+qZ833z9MbD6uDRXfP08eFmpN894/F4IclDDT3j95AfbRqSvfPy7FVWXfFd8/Tb7Z5sb03j8Le9rhr8nePwHBHD1+b98/+3lTkQpj3z9nD7QCQ1bfP35v05/9SN8/z72HS4473z9Z+tAF9S3fPwWj+TOgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICvn5cpiR4Ls/feYDHn51UZ++4H9do3NxpC+Tb2vrf3b7q0xMV+T+Uq57w2b/uif2oiSg8C7BONQg20VgbbN8wvfOjgAdPvY6/IxLfQ66wfnF6uJHpMrMnHfh5P36Tw5xH2JXHJ01fci7KvfKlmyLEmxv7Ws2NfWlTj7KeHOT+S8463j5A59yeLL8EeABZSxn2gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggIC/wjFrVhxcYr/Sd86d9wEm9hYtWqbVC1ztGU235qzVD7KPruFq+MgTZS/a4/WKxSTRXlu4buV881R7U03Wu3GXMuy/KbumRBzNti/rfLW2cW2Q/QGWvLtng2PtubxtFuScSrXfIdf6OnBHnj3UOqIBACbzmKSgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgoC5YcuiG04TmIHvZci/21/9j7F2/XjsQxplmf/B/2KZk5QJ7Um0DAEeElwagAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//S1mGONbF3z/99nXgnBHbPzUk7rH0od8/Ol0WE5uP3z8wL8A+OnXfP+9yEd+JWd8/KxN+qZ833z9MbD6uDRXfP08eFmpN894/F4IclDDT3j95AfbRqSvfPy7FVWXfFd8/Tb7Z5sb03j8Le9rhr8nePwHBHD1+b98/+3lTkQpj3z9nD7QCQ1bfP35v05/9SN8/z72HS4473z9Z+tAF9S3fPwWj+TOgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICvn5cpiR4Ls/feYDHn51UZ++4H9do3NxpC+Tb2vrf3b7q0xMV+T+Uq57w2b/uif2oiSg8C7BONQg20VgbbN8wvfOjgAdPvY6/IxLfQ66wfnF6uJHpMrMnHfh5P36Tw5xH2JXHJ01fci7KvfKlmyLEmxv7Ws2NfWlTj7KeHOT+S8463j5A59yeLL8EeABZSxn2gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggIC/wjFrVhxcYr/Sd86d9wEm9hYtWqbVC1ztGU235qzVD7KPruFq+MgTZS/a4/WKxSTRXlu4buV881R7U03Wu3GXMuy/KbumRBzNti/rfLW2cW2Q/QGWvLtng2PtubxtFuScSrXfIdf6OnBHnj3UOqIBACbzmKSgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgoC5YcuiG04TmIHvZci/21/9j7F2/XjsQxplmf/B/2KZk5QJ7Um0DAEeElwagAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//S1mGONbF3z9xICQLmMDdP9QOf03WqN8/O+RmuAGf3z9XBP9byY7fP5LLf0i/fd8/gH106spn3z9xj6UPXVDfP9R9AFKbON8//n3GhQMh3z8e4bTgRV/fP6sEi8OZX98/z2vsEtVb3z/Z690f71XfPw5Pr5RliN8/Wd3qOel93z9QNuUK73LfP2U2yCQjZ98/JgFqatla3z+SlsrbEU7fP3YVgt6gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//S1mGONbF3z9xICQLmMDdP9QOf03WqN8/O+RmuAGf3z9XBP9byY7fP5LLf0i/fd8/gH106spn3z9xj6UPXVDfP9R9AFKbON8//n3GhQMh3z8e4bTgRV/fP6sEi8OZX98/z2vsEtVb3z/Z690f71XfPw5Pr5RliN8/Wd3qOel93z9QNuUK73LfP2U2yCQjZ98/JgFqatla3z+SlsrbEU7fP3YVgt6gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/+NkYGDgpCIGABQ/LRtQAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBMQFAUAAFwHuLQQKDBIafwPATGCQwyCCDDDLIIIMMMgjw73qMKKhYsePAiQs3Hrz48KMLQ5jCHJawhQaODXzuUAAAAA==
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//eR7cnbUbJUAKLlbUYBolQNgN2xZlFiVAknnkDwYOJUD4pX7eVAQlQKPp7GRw5CRAY7ml1ZDYJEDbiv1l98QkQK0XQznRriRAg4b+CS6WJEBeEfxvJXskQD3yBwPPXSRAA8+9h0s+JEAipkQSvRwkQDbqIRrdYSRAxm00gLewJECe76fGSwclQIPAyqFFZiVArKjBNAzPJUD5Zpsb00MmQAWCu3GgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//OsyXF2AffT/ABG7dzVN9PwggtYmT+30/uB6F61G4fj8yVTAqqROAPyno9pLGaH0/3nGKjuTyfz9pjNZR1QSBP2oYPiKmRII/8Nx7uOS4gz8joS3nUlyFP9ydtdsuNIc/HNMTlnhAiT8HCObo8XuLP/XzpiIVxpY/W7bWFwltmT9DBBxClZqdPxEZVvFG5qE/ti3KbJBJpj826iEa3UGsP8wqbfmgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//S1mGONbF3z8wEtpyLsXfP2tgqwSLw98/jGfQ0D/B3z+vzjEge73fP6oOuRluwN8/t+7mqQ653z/7XG3F/rLfP5VgcTjzq98/h/nyAuyj3z/QJ/Ik6ZrfP/4ORYE+kd8/gosVNZiG3z+z0qQUdHvfP7DJGvUQjd4/YXE486s53j+C597DJcfdP842N6YnLN0/ke18PzVe3D/8Uj9vKlLbPzbvfE+gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv54YpcpG+orUPrfDsIXsb/0+9j1eZFK9lLifC0pjMb2zFM/vjfWs7HXz1vMuIfVyf6OoB933BdX+wsX7A8e7fKyP9pvWK6r6A+VD7Jf6TvnzvuAEHtl3anbleeE2c/j6ZsU/tzDPtEo1EBrpbN9SVzy9BX3rOy9N1jM+XlVB2qfkD3UWQwA7GtT1aAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgoC9Yemv5Y0PmUnvDc/dbnFhq7MUkNu26WtxkL3w1mjlatcNetl9yRU99v/2hzIPd+5qm2AMAAiBYcKAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgoC8wmOfo/J+l3P7g/7BNycoN9h+/eEW2WbTZe9ssyDkl2md//8ctY2+mKfY1XA0feaRm2QMAunkct6AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//S1mGONbF3z8wEtpyLsXfP2tgqwSLw98/jGfQ0D/B3z+vzjEge73fP6oOuRluwN8/t+7mqQ653z/7XG3F/rLfP5VgcTjzq98/h/nyAuyj3z/QJ/Ik6ZrfP/4ORYE+kd8/gosVNZiG3z+z0qQUdHvfP7DJGvUQjd4/YXE486s53j+C597DJcfdP842N6YnLN0/ke18PzVe3D/8Uj9vKlLbPzbvfE+gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggICPGY87tv54YpcpG+orUPrfDsIXsb/0+9j1eZFK9lLifC0pjMb2zFM/vjfWs7HXz1vMuIfVyf6OoB933BdX+wsX7A8e7fKyP9pvWK6r6A+VD7Jf6TvnzvuAEHtl3anbleeE2c/j6ZsU/tzDPtEo1EBrpbN9SVzy9BX3rOy9N1jM+XlVB2qfkD3UWQwA7GtT1aAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgoC9Yemv5Y0PmUnvDc/dbnFhq7MUkNu26WtxkL3w1mjlatcNetl9yRU99v/2hzIPd+5qm2AMAAiBYcKAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgoC8wmOfo/J+l3P7g/7BNycoN9h+/eEW2WbTZe9ssyDkl2md//8ctY2+mKfY1XA0feaRm2QMAunkct6AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//S1mGONbF3z/2I0VkWMXfP8CV7NgIxN8/w/UoXI/C3z+PxwxUxr/fPzAS2nIuxd8/HOviNhrA3z/rHAOy17vfP54Hd2fttt8/cJnTZTGx3z+YwK27earfP6Wg20sao98/lzldFhOb3z/gZ1w4EJLfP2DI6lbPSd8/MdP2r6w03z/BqKROQBPfP2+e6pCb4d4/CObo8Xub3j9AahMn9zveP06EXc+gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//S1mGONbF3z/2I0VkWMXfP8CV7NgIxN8/w/UoXI/C3z+PxwxUxr/fPzAS2nIuxd8/HOviNhrA3z/rHAOy17vfP54Hd2fttt8/cJnTZTGx3z+YwK27earfP6Wg20sao98/lzldFhOb3z/gZ1w4EJLfP2DI6lbPSd8/MdP2r6w03z/BqKROQBPfP2+e6pCb4d4/CObo8Xub3j9AahMn9zveP06EXc+gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/+NiYGDgoiIGADJe9CpQAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBMQFAUAAFwHuTQQKDBIafwPATGCQwyCCDDDLIIIMMMtj/XY8RBRUrdhw4ceHGgxcffnRhCFOYwxK20ABsLcv+UAAAAA==
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//9x4uOe5kJkARNjy9UrYmQPEpAMYzWCdAOlj/5zAPKEBjesISD9goQEPKT6p9qilABRcrajCNKkAukKD4MXYrQCkiwyreaCxATKYKRiVlLUDsL7snD2suQF/v/nivei9AKh2s/3NoLkDKMsSxLg4tQDmX4qqyzytA5US7CimvKkCCc0aU9qYpQDz3Hi45zihA8s02N6YHKEAIILWJk1snQNnmNuGgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//PgXAeAYN2z8z/n3GhQPXP8+Du7N229M/gIKLFTWY0j8dIJijx+/RP0lL5e0Ip9E/EojX9Qt20T+78lmeB3fRP7H5uDZUjNE/AB3mywuw0T+R1a2ek97RP0s8oGzKFdI/BcWPMXct0T/FckurIXHPP73GLlG9Ncw/7Eyh8xq7yD8VjErqBDTFP1RSJ6CJsME/4syv5gDBvD+28/3UeOm2P64+AT6gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAADs+gW7YduyP3npJjEIrMA/J4i6D0Bqwz/zk2qfjsfEP2MoJ9pVSMU/gosVNZiGxT+ny2Ji83HFP33ogvqWOcU/Xf5D+u3rxD82zTtO0ZHEP+ONzCN/MMQ/utqK/WX3xD/IzXADPj/IPwqA8Qwa+ss/l8rbEU4L0D+BeF2/YDfSP3ztmSUBatQ/43DmV3OA1j+Kzce1oWLYPwOHS+GgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//K/uuCP63gj+GcqJdhZR/Pwt72uGvyXo/VvFG5pE/eD8jLZW3I5x2Pw6+MJkqGHU/9dvXgXNGdD+gT+RJ0jVzP0zD8BExJXI/rKjBNAwfcT/B/1ayYyNwP+ZXc4Bgjm4/0m9fB84ZgT/7ljldFhN7PwFNhA1Pr3Q/rK3YX3ZPbj/KFd7lIr5jP5mByvj3GVc/+n5qvHSTSD+pTZzc71A0P3rofECgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//pPyk2qfj0T/83qY/+5HOPxmto6oJoso/z72HS447yT+HokCfyJPIP9biUwCMZ8g/xRuZR/5gyD/oMF9egH3IP36pnzcVqcg/l8XE5uPayD91kxgEVg7JP3Noke18P8k/63O1FfvLvj+HFtnO91O7PwIrhxbZzrc/Ieo+AKlNtD8LKT+p9umwPwtBDkqYaas/BhIUP8bcpT+H4SNiSiShP+2S+C+gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgoC1oFq9lzTy2yX6zo5qkJfdm+3NLd6x6s3uT/bytt/VMrm+03z17udWTtA32k16kipzWXWtvW5d/ef7fFfZLv/eut928xB4ACDFutKAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAADs+gW7YduyP3npJjEIrMA/J4i6D0Bqwz/zk2qfjsfEP2MoJ9pVSMU/gosVNZiGxT+ny2Ji83HFP33ogvqWOcU/Xf5D+u3rxD82zTtO0ZHEP+ONzCN/MMQ/utqK/WX3xD/IzXADPj/IPwqA8Qwa+ss/l8rbEU4L0D+BeF2/YDfSP3ztmSUBatQ/43DmV3OA1j+Kzce1oWLYPwOHS+GgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//K/uuCP63gj+GcqJdhZR/Pwt72uGvyXo/VvFG5pE/eD8jLZW3I5x2Pw6+MJkqGHU/9dvXgXNGdD+gT+RJ0jVzP0zD8BExJXI/rKjBNAwfcT/B/1ayYyNwP+ZXc4Bgjm4/0m9fB84ZgT/7ljldFhN7PwFNhA1Pr3Q/rK3YX3ZPbj/KFd7lIr5jP5mByvj3GVc/+n5qvHSTSD+pTZzc71A0P3rofECgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//pPyk2qfj0T/83qY/+5HOPxmto6oJoso/z72HS447yT+HokCfyJPIP9biUwCMZ8g/xRuZR/5gyD/oMF9egH3IP36pnzcVqcg/l8XE5uPayD91kxgEVg7JP3Noke18P8k/63O1FfvLvj+HFtnO91O7PwIrhxbZzrc/Ieo+AKlNtD8LKT+p9umwPwtBDkqYaas/BhIUP8bcpT+H4SNiSiShP+2S+C+gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgoC1oFq9lzTy2yX6zo5qkJfdm+3NLd6x6s3uT/bytt/VMrm+03z17udWTtA32k16kipzWXWtvW5d/ef7fFfZLv/eut928xB4ACDFutKAAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//fnTqymd50j/KiXYVUn7UP/zG155ZEtY/wD46deWz1j/y7zMuHAjXP1xaDYl7LNc/28TJ/Q5F1z+/fR04Z0TXP0T67evAOdc/Y3rCEg8o1z8bnl4pyxDXP9rhr8ka9dY/fh04Z0Rp1z9PIy2VtyPYP23F/rJ78tg/qDXNO07R2T/e5SK+E7PaP2sr9pfdk9s/ZAYq499n3D+JQWDl0CLdP0FtngKgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//fnTqymd50j/KiXYVUn7UP/zG155ZEtY/wD46deWz1j/y7zMuHAjXP1xaDYl7LNc/28TJ/Q5F1z+/fR04Z0TXP0T67evAOdc/Y3rCEg8o1z8bnl4pyxDXP9rhr8ka9dY/fh04Z0Rp1z9PIy2VtyPYP23F/rJ78tg/qDXNO07R2T/e5SK+E7PaP2sr9pfdk9s/ZAYq499n3D+JQWDl0CLdP0FtngKgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/+NmYGDgpiIGANB+QzpQAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBMQFAUAAFwHubQQKDBIafwPATGCQwyCCDDDLIIIMMMpj/XY8RBRUrdhw4ceHGgxcffnRhCFOYwxK20AAWNCj7UAAAAA==
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//uMzpspjwMkBhw9MrZfEyQLK61XPS8zJAVfZdEfz3MkDZJaq3Bv4yQMv49xkXBjNAshGI1/UbM0Dm6PF7mxYzQAYq499nVDJARwN4CySAMUAYsrrVc7IwQOviNhrA2y9AmbuWkA9KMEAyj/zBwNswQIp2FVJ+cjFAPE7RkVwOMkCdRloqb68yQJLoZRTLVTNAxFp8CoABNEDfwyXHnbI0QA/CiaigAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//RUdy+Q/pzz/ecYqO5PLPP2OcvwmFCNA/M9yAzw8j0D+WJqWg20vQP85wAz4/jNA/xjNo6J/g0D+vzjEge73VPx7EzhQ6r9U/4L4OnDOi1D8lXTP5ZpvTP4DUJk7ud9I/MbH5uDZU0j9i26LMBpnSP8Fz7+GS49I/wVYJFocz0z8OT6+UZYjTP6dc4V0u4tM/jX+fceFA1D9N27+y0qTUP7m/w0CgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//NgLxun7Bxj++3v3xXrXGP4oCfSJPksY/YB+duvJZxj+MSuoENBHGP50ui4nNx8U/Yf2fw3x5xT+p2QOtwJDFP9/98V61Mrk/rcCQ1a2euz+m8naE04K/PzF8REyJJMI/7KNTVz7Lwz9MT1jiAWXDPx/Xhopx/sI/Ke0NvjCZwj9oke18PzXCP23n+6nx0sE/whIPKJtywT80hc5r7BLBP+BwuWugAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAAP1v85zJcXP8e6uI0G8DY/QZqxaDo7ST84hCo1e6BVPw2reCPzyF8/F7zoK0gzZj+wG7YtymxwPyI3ww34/JA/l8rbEU4Ljj/tmSUBamqJPzSFzmvsEoU/hlrTvOMUbT8xzt+EQgRsP1OWIY51cWs/JV0z+Wabaz956SYxCKxsPyECDqFKzW4/rKjBNAwfcT+twJDVrZ5zP8LH982gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggADnoxb1wlyG9qI9Xq9YTALt8xYz7mEVSrFPXeqp+eJbkb3eI2vD10cb7CeHP5eYsLfP3vYTO/P5vfvtm9YK6fClH7O3P3Zna0vNEXsB6+AXe44dstdkvRt3SeKg/SbvkHzenJP2D9JjLAQmnbS35K6+9XD9SftF75gn3Dpy0v5J87yzq84j6OyE1Szdh0/aV0keLfJefdIeAHWm+IOgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/1O/Ferx0/Ok/TfussPbXE/aawvXrZxvftL+Un48+znJk/ZPbgUYnrt/wl5mo9h8poQT9mYnVJTTE4/bn/rL59pot9DeZNEW8x+HltjvYRUSsT+2xn6zZnjF9O4N9hIJ8nN3fdpoz0AhAAB0gMnToAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//NgLxun7Bxj++3v3xXrXGP4oCfSJPksY/YB+duvJZxj+MSuoENBHGP50ui4nNx8U/Yf2fw3x5xT+p2QOtwJDFP9/98V61Mrk/rcCQ1a2euz+m8naE04K/PzF8REyJJMI/7KNTVz7Lwz9MT1jiAWXDPx/Xhopx/sI/Ke0NvjCZwj9oke18PzXCP23n+6nx0sE/whIPKJtywT80hc5r7BLBP+BwuWugAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAAP1v85zJcXP8e6uI0G8DY/QZqxaDo7ST84hCo1e6BVPw2reCPzyF8/F7zoK0gzZj+wG7YtymxwPyI3ww34/JA/l8rbEU4Ljj/tmSUBamqJPzSFzmvsEoU/hlrTvOMUbT8xzt+EQgRsP1OWIY51cWs/JV0z+Wabaz956SYxCKxsPyECDqFKzW4/rKjBNAwfcT+twJDVrZ5zP8LH982gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/2NggADnoxb1wlyG9qI9Xq9YTALt8xYz7mEVSrFPXeqp+eJbkb3eI2vD10cb7CeHP5eYsLfP3vYTO/P5vfvtm9YK6fClH7O3P3Zna0vNEXsB6+AXe44dstdkvRt3SeKg/SbvkHzenJP2D9JjLAQmnbS35K6+9XD9SftF75gn3Dpy0v5J87yzq84j6OyE1Szdh0/aV0keLfJefdIeAHWm+IOgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/1O/Ferx0/Ok/TfussPbXE/aawvXrZxvftL+Un48+znJk/ZPbgUYnrt/wl5mo9h8poQT9mYnVJTTE4/bn/rL59pot9DeZNEW8x+HltjvYRUSsT+2xn6zZnjF9O4N9hIJ8nN3fdpoz0AhAAB0gMnToAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//L26jAbwF2D+IY13cRgPYP88xIHu9+9c/5pE/GHju1z/S4/c2/dnXP5lH/mDgudc/AG+BBMWP1z+MoZxoVyHVP/GdmPViKNU/kKD4Meau1T9uUWaDTDLWP6MeotEdxNY/hJ7Nqs/V1j9sCfmgZ7PWPyBGCI82jtY/oFT7dDxm1j95WKg1zTvWP61RD9HoDtY/OkAwR4/f1T9aEqCmlq3VP7bClSqgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//L26jAbwF2D+IY13cRgPYP88xIHu9+9c/5pE/GHju1z/S4/c2/dnXP5lH/mDgudc/AG+BBMWP1z+MoZxoVyHVP/GdmPViKNU/kKD4Meau1T9uUWaDTDLWP6MeotEdxNY/hJ7Nqs/V1j9sCfmgZ7PWPyBGCI82jtY/oFT7dDxm1j95WKg1zTvWP61RD9HoDtY/OkAwR4/f1T9aEqCmlq3VP7bClSqgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/+NhYGDgoSIGAH6cRklQAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBMQFAUAAFwHujQQKDBIafwPATGCQwyCCDDDLIIIMMMlj/XY8RBRUrdhw4ceHGgxcffnRhCFOYwxK20AD0FJ/rUAAAAA==
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//8DMuHAipN0D7rgj+t4I3QOS9amXCFzdAceZXc4B4NkC22y4017k1QFX2XRH85zRAjnVxGw0QNECgw3x5AUYzQJ8CYDyDPjNAw9hCkINSM0D4/DBCeGwzQIasbvWcjDNAMnIW9rSzM0DReY1douIzQN/42jNLGjRAswxxrItbNEBXsmMjEKc0QGebG9MT/jRADr4wmSpgNUADlfHvM841QAoUnfSgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//+mGE8Gjj1j9ivrwA++jWP3XlszwP7tY/JnDrbp7q1j+4HoXrUbjWPxGq1OyBVtY/xy5RvTWw1T+OO6WD9X/QP8H/VrJjI9A/lDDT9q+s0D8W3uUivhPRPw8om3KFd9E/ysNCrWne0T9EUaBP5EnSP0PiHksfutI/O1PovMYu0z++h0uOO6XTP28qUmFsIdQ/AMYzaOif1D/FjzF3LSHVP31W76OgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAACWJqWg20tqP4idKXReY4c/nbryWZ4Hlz9MGqN1VDWhP7LXuz/eq6Y/Lexph78mqz+fAmA8g4auP3NLqyFxj8E/CeHRxhFrwT9fKcsQx7rAP8VVZd8Vwb8/aK7TSEvlvT99XBsqxvm7P5EKYwtBDro/GRwlr84xuD9c5nRZTGy2PzrpfeNrz7Q/RgiPNo5Ysz92w7ZFmQ2yP74FYrmgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//MV9egH10qj+FmbZ/ZaWpP9hHp658lqc/CqLuA5DapD8iwyreyDyiP/fHe9XKhJ8/lrIMcayLmz8KndfYJaqXPz9SRIZVvIE/1/oioS3ngj84hCo1e6CFPzUpBd1e0og/bHh6pSxDjD8Nq3gj88iPP0SLbOf7qZE/TE9Y4gFlkz972uGvyRqVP4jX9Qt2w5Y/7Q2+MJkqmD98REyJJHqZP1uMwEagAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//Onr83qY/0T/MejGUE+3QP0G8rl+wG9A/MPXzpiIVzj+NnIU97fDLP43uIHam0Mk/CI82jliLxz+TqYJRSZ2wP8oV3uUivnM/PQ/uztpthz+g/UgRGVaRP1Zl3xXB/5Y/96+sNCkFnT/j/E0oRMChP8+9h0uOO6U/HPD5YYTwqD8DWyVYHM6sP1TGv8+4cLA/bjSAt0CCsj8QBp57D5e0P/GF0HugAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAA5tMh2vp9qP42chT3t8Ic/2GSNeohGlz9Ip658luehP7+aAwRz9Kg/pmH4iJgSsT+YaftXVprMP4eiQJ/Ik8w/UAEwnkFDyz/NHmgFhqzKP0PKT6p9Oso/fCdmvRjKyT+U9gZfmEzJP9EF9S1zusg/j6omiLoPyD92Tx4Wak3HP9lCkIMSZsY/W7bWFwltxT+UTbnCu1zEP8wnTg6gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAACWJqWg20tqP4idKXReY4c/nbryWZ4Hlz9MGqN1VDWhP7LXuz/eq6Y/Lexph78mqz+fAmA8g4auP3NLqyFxj8E/CeHRxhFrwT9fKcsQx7rAP8VVZd8Vwb8/aK7TSEvlvT99XBsqxvm7P5EKYwtBDro/GRwlr84xuD9c5nRZTGy2PzrpfeNrz7Q/RgiPNo5Ysz92w7ZFmQ2yP74FYrmgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//MV9egH10qj+FmbZ/ZaWpP9hHp658lqc/CqLuA5DapD8iwyreyDyiP/fHe9XKhJ8/lrIMcayLmz8KndfYJaqXPz9SRIZVvIE/1/oioS3ngj84hCo1e6CFPzUpBd1e0og/bHh6pSxDjD8Nq3gj88iPP0SLbOf7qZE/TE9Y4gFlkz972uGvyRqVP4jX9Qt2w5Y/7Q2+MJkqmD98REyJJHqZP1uMwEagAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//Onr83qY/0T/MejGUE+3QP0G8rl+wG9A/MPXzpiIVzj+NnIU97fDLP43uIHam0Mk/CI82jliLxz+TqYJRSZ2wP8oV3uUivnM/PQ/uztpthz+g/UgRGVaRP1Zl3xXB/5Y/96+sNCkFnT/j/E0oRMChP8+9h0uOO6U/HPD5YYTwqD8DWyVYHM6sP1TGv8+4cLA/bjSAt0CCsj8QBp57D5e0P/GF0HugAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAA5tMh2vp9qP42chT3t8Ic/2GSNeohGlz9Ip658luehP7+aAwRz9Kg/pmH4iJgSsT+YaftXVprMP4eiQJ/Ik8w/UAEwnkFDyz/NHmgFhqzKP0PKT6p9Oso/fCdmvRjKyT+U9gZfmEzJP9EF9S1zusg/j6omiLoPyD92Tx4Wak3HP9lCkIMSZsY/W7bWFwltxT+UTbnCu1zEP8wnTg6gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//5ldzgGCO1D+zKVd4l4vUP0UNpmH4iNQ/0NA/wcWK1D+kcD0K16PUPxQi4BCq1NQ/nWhXIeUn1T9V2XdF8L/XPx+A1CZO7tc/tmeWBKip1z8SiNf1C3bXP/hrskY9RNc/G55eKcsQ1z9e1y/YDdvWP/sFu2HbotY/f03WqIdo1j8hPNo4Yi3WP8jqVs9J79U/AB3mywuw1T86r7FLVG/VP4I114CgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//5ldzgGCO1D+zKVd4l4vUP0UNpmH4iNQ/0NA/wcWK1D+kcD0K16PUPxQi4BCq1NQ/nWhXIeUn1T9V2XdF8L/XPx+A1CZO7tc/tmeWBKip1z8SiNf1C3bXP/hrskY9RNc/G55eKcsQ1z9e1y/YDdvWP/sFu2HbotY/f03WqIdo1j8hPNo4Yi3WP8jqVs9J79U/AB3mywuw1T86r7FLVG/VP4I114CgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/+NlYGDgpSIGAJy88VlQAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBMQFAUAAFwHurQQKDBIafwPATGCQwyCCDDDLIIIMMMhj/XY8RBRUrdhw4ceHGgxcffnRhCFOYwxK20ABc84AXUAAAAA==
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//8DMuHAipN0Dx9EpZhrA3QJ4Hd2ftxjdA3CkdrP/rN0CeDI6SVx84QFcm/FI/XzhAvcYuUb2tOECbcoV3uQg5QGQjEK/rbzlAGH0FacbiOUA4Mo/8wWA6QLa5MT1h6TpAlfHvMy58O0AFbt3NU8U6QPxvJTs2+jlAwlHy6hw7OUAJ4dHGEWs4QIAO8+UFoDdAJ4i6D0DaNkCnrnyW5xk2QI5IlyigAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//+mGE8Gjj1j/Jk6RrJt/WP/s6cM6I0tY/clDCTNu/1j/z5QXYR6fWP8JpwYu+gtY/FZFhFW9k1j9RMc7fhELWP43ROqqaINY/Oe6UDtb/1T/+8V61MuHVP6LuA5DaxNU/swdagSGr1T+5x9KHLqjZP18M5US7Ctk/QUgWMIFb1z9z1xLyQc/WP3h/vFetTNY/io7k8h/S1T8Cmggbnl7VP/joAA2gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAAtQxzr4jY6P7fu5qkOuVk/1VsDWyVYbD/cKR2s/3N4PxYYsrrVc4I/X+/+eK9aiT/8qfHSTWKQP9NNYhBYOZQ/Fw6EZAETmD/NI38w8NybP4qryr4rgp8/l4v4Tsx6oT94RfC/leyoP3ztmSUBaqo/DHbDtkWZvT/1EI3uIHa+P6HWNO84Rb8/2jhiLT4FwD9pxqLp7GTAP+iogz6gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//MV9egH10qj+itDf4wmSqP4mYEkn0Mqo/eO49XHLcqT+AfXTqymepP7MMcayL26g/3EYDeAskqD/Q8jy4O2unP2uCqPsApKY/iC6ob5nTpT9ehZSfVPukP8a/z7hwIKQ/L/oK0oxFoz9NFYxK6gSkP9+JWS+GcqI/FR3J5T+kjz9rYKsEi8OJP1lMbD6uDYU/fm/Tn/1IgT9blNkgk4x8P7l8wMCgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//Onr83qY/0T9agSGrWz3RP4Ko+wCkNtE/QBNhw9Mr0T92GmmpvB3RP6shcY+lD9E/H9eGinH+0D96pSxDHOvQPw9iZwqd19A/MUJ4tHHE0D/8jAsHQrLQP/5l9+RhodA/URToE3mS0D/P91PjpZvAP/cGX5hMFcA/dY4B2evdxz8M6lvmdFnIPzliLT4FwMg/ahMn9zsUyT9kr3d/vFfJP3z6nkegAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgoA+QLfdif/1/i33PtcCrLIHb7Ym1FQCxcmsaoAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAAtQxzr4jY6P7fu5qkOuVk/1VsDWyVYbD/cKR2s/3N4PxYYsrrVc4I/X+/+eK9aiT/8qfHSTWKQP9NNYhBYOZQ/Fw6EZAETmD/NI38w8NybP4qryr4rgp8/l4v4Tsx6oT94RfC/leyoP3ztmSUBaqo/DHbDtkWZvT/1EI3uIHa+P6HWNO84Rb8/2jhiLT4FwD9pxqLp7GTAP+iogz6gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//MV9egH10qj+itDf4wmSqP4mYEkn0Mqo/eO49XHLcqT+AfXTqymepP7MMcayL26g/3EYDeAskqD/Q8jy4O2unP2uCqPsApKY/iC6ob5nTpT9ehZSfVPukP8a/z7hwIKQ/L/oK0oxFoz9NFYxK6gSkP9+JWS+GcqI/FR3J5T+kjz9rYKsEi8OJP1lMbD6uDYU/fm/Tn/1IgT9blNkgk4x8P7l8wMCgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//Onr83qY/0T9agSGrWz3RP4Ko+wCkNtE/QBNhw9Mr0T92GmmpvB3RP6shcY+lD9E/H9eGinH+0D96pSxDHOvQPw9iZwqd19A/MUJ4tHHE0D/8jAsHQrLQP/5l9+RhodA/URToE3mS0D/P91PjpZvAP/cGX5hMFcA/dY4B2evdxz8M6lvmdFnIPzliLT4FwMg/ahMn9zsUyT9kr3d/vFfJP3z6nkegAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgoA+QLfdif/1/i33PtcCrLIHb7Ym1FQCxcmsaoAAAAA==
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//5ldzgGCO1D//PuPCgZDUP4Lix5i7ltQ/x9eeWRKg1D8GDf0TXKzUPwLU1LK1vtQ/djdPdcjN1D87cM6I0t7UPzmX4qqy79Q/44i1+BQA1T/kDwaeew/VP68I/reSHdU/CoUIOIQq1T8HJcy0/SvTP9F5jV2ietM/4Nv0Zz9S1D9GlPYGX5jUPyhJ10y+2dQ/nkFD/wQX1T//snvysFDVP2r5h+mgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//5ldzgGCO1D//PuPCgZDUP4Lix5i7ltQ/x9eeWRKg1D8GDf0TXKzUPwLU1LK1vtQ/djdPdcjN1D87cM6I0t7UPzmX4qqy79Q/44i1+BQA1T/kDwaeew/VP68I/reSHdU/CoUIOIQq1T8HJcy0/SvTP9F5jV2ietM/4Nv0Zz9S1D9GlPYGX5jUPyhJ10y+2dQ/nkFD/wQX1T//snvysFDVP2r5h+mgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/+NjYGDgoyIGALrdKGhQAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBMQFAUAAFwHuzQQKDBIafwPATGCQwyCCDDDLIIIMMMtj+XY8RBRUrdhw4ceHGgxcffnRhCFOYwxK20AC+0zcHUAAAAA==
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//YJM16iGWQED2evfHe5VAQG3i5H6HkkBA51JcVfaJQEC22y4013VAQHOdRloqT0BA3/3xXrUSQEACvAUSFIc/QM9J7xtfAz9A9MMI4dEePkAfhetRuD49QM7HtaFiZDxAqcE0DB+RO0AAdJgvL+g6QCtNSkG3DzpAc4V3uYg/OUDmP6Tfvo44QLhYUYNp6DdA91j60AVNN0BbmfBL/bw2QFEMlUmgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//uRluwOeH4j8TDyibcoXiPw74/DBCeOI/lialoNtL4j+x3NJqSNzhP8GopE5AE+E/uYjvxKwX4D+G5jqNtFTeP2wJ+aBns9w/14aKcf4m3D8hdqbQeY3bP8x6MZQT7do/s82N6QlL2j8p7Q2+MJnYP6WD9X8O89c/HThnRGlv2D8OMsnIWdjXP70d4bTgRdc/ndfYJaq31j8hPNo4Yi3WPzFjF0WgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAAz+WabG9NTPw6+MJkqGHU/pgpGJXUCij/tmSUBamqZP9MTlnhA2aQ//wQXK2owrT/67evAOSOyP1mLTwEwnqE/AcEcPX5voz8jvhOzXgylP89J7xtfe6Y/4JwRpb3Bpz/kTulg/Z+7P/CFyVTBqLw/hetRuB6Fqz/VPh2PGaisPzIge737460/86s5QDBHrz9Uxr/PuHCwP9bqrVegAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//Vd6OcFrwyj9dUN8yp8vKP0RRoE/kSco/Ztr+lZUmyT+cM6K0N/jGPzvkZrgBn8M/Kh2s/3OYvz/SjEXT2cm4P9k9eVioNa0/dF5jl6jeqj/IDFTGv8+oP8OBkCxgAqc/Wi+GcqJdpT8bR6zFpwCYP0gWMIFbd5M/vVKWIY51oT/v/nivWpmgP4I5evzepp8/sOYAwRw9nj9sPq4NFeOcP1npk06gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAAtQxzr4jYKP0uwOJz51Uw/jPhOzHoxdD+x4emVsgyRP26jAbwFEqQ/4xk09E9wsT8NcayL22i4P0JD/wQXK8I/b/Wc9L7xwT+mJyzxgLLBP7zLRXwnZsE/529CIQIOwT9J9DKK5ZbGP9OkFHR7Scc/tvP91Hjpvj9A9nr3x3u9PxR5knTN5Ls/8G36sx8puj+uDRXj/E24P9LE5QOgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgoAz83bPSo3XjUvuS9w8nPfZbaS/C+stlnspae7Xei1arZm2wtz6UebB73yZ7dFve1dibxu3aaX+obXn4KaM99j91zjfv3rzPfkbm7/CwWQfsBSax+jy4dtAeAP061/igAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAAz+WabG9NTPw6+MJkqGHU/pgpGJXUCij/tmSUBamqZP9MTlnhA2aQ//wQXK2owrT/67evAOSOyP1mLTwEwnqE/AcEcPX5voz8jvhOzXgylP89J7xtfe6Y/4JwRpb3Bpz/kTulg/Z+7P/CFyVTBqLw/hetRuB6Fqz/VPh2PGaisPzIge737460/86s5QDBHrz9Uxr/PuHCwP9bqrVegAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//Vd6OcFrwyj9dUN8yp8vKP0RRoE/kSco/Ztr+lZUmyT+cM6K0N/jGPzvkZrgBn8M/Kh2s/3OYvz/SjEXT2cm4P9k9eVioNa0/dF5jl6jeqj/IDFTGv8+oP8OBkCxgAqc/Wi+GcqJdpT8bR6zFpwCYP0gWMIFbd5M/vVKWIY51oT/v/nivWpmgP4I5evzepp8/sOYAwRw9nj9sPq4NFeOcP1npk06gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAAtQxzr4jYKP0uwOJz51Uw/jPhOzHoxdD+x4emVsgyRP26jAbwFEqQ/4xk09E9wsT8NcayL22i4P0JD/wQXK8I/b/Wc9L7xwT+mJyzxgLLBP7zLRXwnZsE/529CIQIOwT9J9DKK5ZbGP9OkFHR7Scc/tvP91Hjpvj9A9nr3x3u9PxR5knTN5Ls/8G36sx8puj+uDRXj/E24P9LE5QOgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgoAz83bPSo3XjUvuS9w8nPfZbaS/C+stlnspae7Xei1arZm2wtz6UebB73yZ7dFve1dibxu3aaX+obXn4KaM99j91zjfv3rzPfkbm7/CwWQfsBSax+jy4dtAeAP061/igAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//Vd6OcFrwyj+h8xq7RPXKP+QPBp57D8s/1bK1vkhoyz+dRloqb0fMP32utmJ/2c0/xty1hHzQzz+9jGK5pdXQPy4EOShhptE/lLw6x4Ds0T8MPPceLjnSP5pC5zV2idI/CqLuA5Da0j9Pkq6ZfLPTP0q1T8djBtQ/8WPMXUvI0z/5Zpsb0xPUPyJxj6UPXdQ/MZQT7Sqk1D/v4ZLjTunUPyeANLugAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//Vd6OcFrwyj+h8xq7RPXKP+QPBp57D8s/1bK1vkhoyz+dRloqb0fMP32utmJ/2c0/xty1hHzQzz+9jGK5pdXQPy4EOShhptE/lLw6x4Ds0T8MPPceLjnSP5pC5zV2idI/CqLuA5Da0j9Pkq6ZfLPTP0q1T8djBtQ/8WPMXUvI0z/5Zpsb0xPUPyJxj6UPXdQ/MZQT7Sqk1D/v4ZLjTunUPyeANLugAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/+NnYGDgpyIGAFj9n3hQAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBMQFAUAAFwHu7QQKDBIafwPATGCQwyCCDDDLIIIMMMpj+XY8RBRUrdhw4ceHGgxcffnRhCFOYwxK20ABG2wx2UAAAAA==
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//Ykok0cuYQEAZ/z7jwqFAQE/pYP2fp0BAEarU7IGOQEB8YTJVMIpAQEX11sBWfUBAuHU3T3VkQEBSCrq9pOE/QK1RD9HoDj9A+kSeJF1DPkAErcCQ1W09QIiFWtO8kzxAeo1donrDO0D/z2G+vBg8QEljtI6qvjxABBxClZptPUDM0eP3NiU+QCnQJ/Ik8T5Amggbnl65P0CqZWt9kURAQJuWE0qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//HJlH/mDg3z/zdoTTghfgP0urIXGPpeA/J/c7FAX64D8jZ2FPO/zgP1jFG5lH/uA/i08BMJ5B3T9txf6ye/LcP/Tg7qzddt0/DY6SV+cY3D8iN8MN+PzaPwGHUKVmD9o/4QuTqYJR2T9rK/aX3ZPVPzs2AvG6ftU/0PI8uDtr1T+45LhTOljVP9i2KLNBJtU/roGtEiwO1T9SflLt0/HUP4XsD/WgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//EJIFTODWrT+qQ26GG/CxP4WxhSAHJbw/Zd8Vwf9Wwj/TvOMUHcnBP33LnC6LicE/ICQLmMCtmz8yVTAqqROgP4f58gLso7M/5pE/GHjutT9DOdGuQsq3P7tE9dbAVrk/TKYKRiV1uj9MbD6uDRWjP0BNLVvri6Q/z4O7s3bbpT9WZd8Vwf+mP/W52or9Zac/OZz51RwgqD/2RUJbzqWoP+p6jdOgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAD8qfHSTWIwP12nkZbK21E/UU60q5Dycz8u4jsx68WAPz6zJEBNLYs/Rrbz/dR4sT8VAOMZNPSvPyKJXkax3LI/kst/SL99rT+dnQyOklenP5xQiIBDqKI/GQRWDi2ynT8730+Nl26iPyL99nXgnKE/vYxiuaXVoD8NjpJX5xigPyU7NgLxup4/Rz1EozuInT/ysFBrmnecP5nnqfugAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAACc3O9QFOhjPyno9pLGaG0/cv4mFCLgYD/SAN4CCYpvP530vvG1Z3Y/1nPS+8bXwj9/+zpwzojCP2+70Fynkb4/qdkDrcCQwT8O8+UF2EfDP0HUfQBSm8Q/duCcEaW9xT+9qUiFsYXQP89J7xtfe9A/ak3zjlN00D9Uxr/PuHDQP2r7V1aalNA/6j4AqU2c0D/QfqSIDKvQP7cmRpKgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/1MXUXogsOqE/dGTf/lcG4/Z1z3OPq/DecD+wPN2wUOLt9rzLfQ6K5ex1f7TWTPzZepb7L+XPpgjuHSuPedyVv1fXIvsGWgMAP0VyLCgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//EJIFTODWrT+qQ26GG/CxP4WxhSAHJbw/Zd8Vwf9Wwj/TvOMUHcnBP33LnC6LicE/ICQLmMCtmz8yVTAqqROgP4f58gLso7M/5pE/GHjutT9DOdGuQsq3P7tE9dbAVrk/TKYKRiV1uj9MbD6uDRWjP0BNLVvri6Q/z4O7s3bbpT9WZd8Vwf+mP/W52or9Zac/OZz51RwgqD/2RUJbzqWoP+p6jdOgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAD8qfHSTWIwP12nkZbK21E/UU60q5Dycz8u4jsx68WAPz6zJEBNLYs/Rrbz/dR4sT8VAOMZNPSvPyKJXkax3LI/kst/SL99rT+dnQyOklenP5xQiIBDqKI/GQRWDi2ynT8730+Nl26iPyL99nXgnKE/vYxiuaXVoD8NjpJX5xigPyU7NgLxup4/Rz1EozuInT/ysFBrmnecP5nnqfugAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAACc3O9QFOhjPyno9pLGaG0/cv4mFCLgYD/SAN4CCYpvP530vvG1Z3Y/1nPS+8bXwj9/+zpwzojCP2+70Fynkb4/qdkDrcCQwT8O8+UF2EfDP0HUfQBSm8Q/duCcEaW9xT+9qUiFsYXQP89J7xtfe9A/ak3zjlN00D9Uxr/PuHDQP2r7V1aalNA/6j4AqU2c0D/QfqSIDKvQP7cmRpKgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/1MXUXogsOqE/dGTf/lcG4/Z1z3OPq/DecD+wPN2wUOLt9rzLfQ6K5ex1f7TWTPzZepb7L+XPpgjuHSuPedyVv1fXIvsGWgMAP0VyLCgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//VryReeQP0D/iI2JKJNHPPzC7Jw8Ltc4/shGI1/ULzj+BQ6hSswfOP091yM1wA84/HuG04EVf0T9JnYAmwobRP4aPiCmRRNE/+rg2VIzz0T+M22gAb4HSP5wzorQ3+NI/EHo2qz5X0z8uc7osJjbVP+LkfoeiQNU/tf0rK01K1T/ABG7dzVPVP5SkaybfbNU/Rrbz/dR41T/XwFYJFofVP7YQqcygAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//VryReeQP0D/iI2JKJNHPPzC7Jw8Ltc4/shGI1/ULzj+BQ6hSswfOP091yM1wA84/HuG04EVf0T9JnYAmwobRP4aPiCmRRNE/+rg2VIzz0T+M22gAb4HSP5wzorQ3+NI/EHo2qz5X0z8uc7osJjbVP+LkfoeiQNU/tf0rK01K1T/ABG7dzVPVP5SkaybfbNU/Rrbz/dR41T/XwFYJFofVP7YQqcygAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/xNgYGAQoCIGAIcQIF5QAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      data_source:
+        attributes:
+          data:
+            entries:
+            - - index
+              - array:
+                  data: H4sIAAEAAAAA/wXBMQFAUAAFwHsBDBIYJDD8BIafwCCBQQYZZJBBBhlkkMHy73qMKKhYsePAiQs3Hrz48KMLQ5jCHJawhQak+7tmUAAAAA==
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - eigenvalues_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//YHZPHhbCQEBA+5EiMtBAQEinrnyWC0FAHJlH/mBYQUD35GGh1kRBQGYUyy2t1kBAwsBz7+F+QEBiodY073hAQB7+mqxRc0BACks8oGxuQEDmBdhHp2pAQLEzhc5raEBA1VsDWyVoQEADste7P2pAQBdlNsgkb0BA88gfDDx3QEDogvqWOYFAQKipZWt9kUBAdonqrYGlQEBgsBu2Lb5AQFwx/t+gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - kpath
+              - array:
+                  data: H4sIAAEAAAAA/2NggICdZiE9n80X2kPojfaiQXVBby/vhPIP2qe7ZOZ/aD1q36G3In/m5ZP2ZjZ7g6YpnrP/pPJy1knzi/YnVxfznIi7bL/A6F/tsdar9hU7O94fWXPd3t9BOPHw5Zv2asfnXjr467b9X18NlwOK9+yzsm5Gxas8sL+2dt7ke+YP7R0/Jp+J9X4ENeexvel7C1f3oif2AMQigyWgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - INT_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//83aE04IX4j+yYyMQr+vhP0vIBz2bVeE/6WUUyy2t4D91yM1wAz7dP6mkTkATYd0/3nahuU4j4T/PZtXnaivhPy1DHOviNuE/odY07zhF4T+Dhv4JLlbhP0Uvo1huaeE/kZvhBnx+4T/bp+MxA5XhPwYN/RNcrOE/h6dXyjLE4T9qh78ma9ThP0PnNXaJ6uE/qpog6j4A4j/AeAYN/RPiP3MsV56gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//VACMZ9DQyz9dp5GWytvJP2ZrfZHQlsM/7GmHvyZrvD96Nqs+V1uRP0GC4seYu5Y/BOJ1/YLdwD9HVRNE3QfAP8f0hCUeUL4/YM0Bgjl6vD/GUE60q5C6P7lwICQLmLg/E2ba/pWVtj/JsIo3Mo+0P9DQP8HFirI/VtRgGoaPsD+GPe3w12StP7snDwu1pqk/z2bV52orpj8eUDblCu+iP/bz5eCgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1f_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAAJG55eKctgP0PKT6p9On4/X3tmSYCaij/3r6w0KQW1PxKlvcEXJrM/f8Fu2LYokz8Tm49rQ8WYPx3J5T+k354/46WbxCCwoj8w9fOmIhWmPxy2LcpskKk/GD4ipkQSrT+5jQbwFkiwP8zR4/c2/bE/UWuad5yisz8joS3nUly1P3ke3J2127Y/kbjH0ocuuD+VfVcE/1u5P79CQTegAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAANpmH4iJhiP5YmpaDbS4o/RwN4CyQonj/d6jnpfePDP6HWNO84RcM/Tzv8NVmjfj+MhLacS3GFPylcj8L1KIw/i+B/K9mxkT9A9nr3x3uVP6ZEEr2MYpk/dXYyOEpenT+PcFrwoq+gP60XQznRrqI/JxQi4BCqpD+MLQQ5KGGmP5kNMsnIWag/hV/q501Fqj86I0p7gy+sP9d3qJ2gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1s_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAACjI7n8h/SLPyHNWDSdnaw/NC4cCMkCtj9M/bypSIWRP16dY0D2epc/bOwS1VsDsz9sJt9sc2OyPyx96IL6lrE/68VQTrSrsD/vchHfiVmvP/vL7snDQq0/HCWvzjEgqz/QYb68APuoPwKCOXr83qY/VTAqqRPQpD9ZF7fRAN6iP6RTVz7L86A/Olj/5zBfnj+NeohGdxCbP1u5A66gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2d_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//VACMZ9DQyz9dp5GWytvJP2ZrfZHQlsM/7GmHvyZrvD96Nqs+V1uRP0GC4seYu5Y/BOJ1/YLdwD9HVRNE3QfAP8f0hCUeUL4/YM0Bgjl6vD/GUE60q5C6P7lwICQLmLg/E2ba/pWVtj/JsIo3Mo+0P9DQP8HFirI/VtRgGoaPsD+GPe3w12StP7snDwu1pqk/z2bV52orpj8eUDblCu+iP/bz5eCgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2f_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAAJG55eKctgP0PKT6p9On4/X3tmSYCaij/3r6w0KQW1PxKlvcEXJrM/f8Fu2LYokz8Tm49rQ8WYPx3J5T+k354/46WbxCCwoj8w9fOmIhWmPxy2LcpskKk/GD4ipkQSrT+5jQbwFkiwP8zR4/c2/bE/UWuad5yisz8joS3nUly1P3ke3J2127Y/kbjH0ocuuD+VfVcE/1u5P79CQTegAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2p_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAAANpmH4iJhiP5YmpaDbS4o/RwN4CyQonj/d6jnpfePDP6HWNO84RcM/Tzv8NVmjfj+MhLacS3GFPylcj8L1KIw/i+B/K9mxkT9A9nr3x3uVP6ZEEr2MYpk/dXYyOEpenT+PcFrwoq+gP60XQznRrqI/JxQi4BCqpD+MLQQ5KGGmP5kNMsnIWag/hV/q501Fqj86I0p7gy+sP9d3qJ2gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2s_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//AAAAAAAAAACjI7n8h/SLPyHNWDSdnaw/NC4cCMkCtj9M/bypSIWRP16dY0D2epc/bOwS1VsDsz9sJt9sc2OyPyx96IL6lrE/68VQTrSrsD/vchHfiVmvP/vL7snDQq0/HCWvzjEgqz/QYb68APuoPwKCOXr83qY/VTAqqRPQpD9ZF7fRAN6iP6RTVz7L86A/Olj/5zBfnj+NeohGdxCbP1u5A66gAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Sym_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgGNwAAGNTB6qgAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - Total_up
+              - array:
+                  data: H4sIAAEAAAAA/2NgAIEP9mBqENIADK3k26AAAAA=
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:1_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//VACMZ9DQyz+bOLnfoSjMP2lv8IXJVM0/LzTXaaSlzj+ppE5AE2HRP8gkI2dhT9E/RRK9jGK5zT+bIOo+AKnNP+BnXDgQks0/vVKWIY51zT8z4Zf6eVPNP3ehuU4jLc0/pdqn4zEDzT9LsDic+dXMPyzUmuYdp8w/8rBQa5p3zD8s8YCyKVfMP3sxlBPtKsw/5bhTOlj/yz+ADvPlBdjLP6XvQGugAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - MT:2_up
+              - array:
+                  data: H4sIAAEAAAAA/wGgAF//VACMZ9DQyz+bOLnfoSjMP2lv8IXJVM0/LzTXaaSlzj+ppE5AE2HRP8gkI2dhT9E/RRK9jGK5zT+bIOo+AKnNP+BnXDgQks0/vVKWIY51zT8z4Zf6eVPNP3ehuU4jLc0/pdqn4zEDzT9LsDic+dXMPyzUmuYdp8w/8rBQa5p3zD8s8YCyKVfMP3sxlBPtKsw/5bhTOlj/yz+ADvPlBdjLP6XvQGugAAAA
+                  type: bytes
+                dtype: float64
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            - - band_index
+              - array:
+                  data: H4sIAAEAAAAA/xNkYGAQpCIGAGUwl05QAAAA
+                  type: bytes
+                dtype: int32
+                order: little
+                shape:
+                - 20
+                type: ndarray
+            type: map
+          selected:
+            name: Selection
+            type: object
+          selection_policy:
+            name: UnionRenderers
+            type: object
+        name: ColumnDataSource
+        type: object
+      glyph:
+        attributes:
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      muted_glyph:
+        attributes:
+          line_alpha: 0.2
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      name: eigenvalues_up
+      nonselection_glyph:
+        attributes:
+          line_alpha: 0.1
+          line_width: 2.0
+          x:
+            field: kpath
+            type: field
+          y:
+            field: eigenvalues_up
+            type: field
+        name: Line
+        type: object
+      view:
+        attributes:
+          filter:
+            name: AllIndices
+            type: object
+        name: CDSView
+        type: object
+    name: GlyphRenderer
+    type: object
+  - attributes:
+      line_dash:
+      - 6
+      location: 0
+    name: Span
+    type: object
+  - attributes:
+      dimension: height
+      line_dash:
+      - 6
+      location: 0.0
+    name: Span
+    type: object
+  - attributes:
+      dimension: height
+      line_dash:
+      - 6
+      location: 0.63895
+    name: Span
+    type: object
+  title:
+    name: Title
+    type: object
+  toolbar:
+    attributes:
+      tools:
+      - name: PanTool
+        type: object
+      - attributes:
+          overlay:
+            attributes:
+              editable: true
+              fill_alpha: 0.5
+              fill_color: lightgrey
+              level: overlay
+              line_alpha: 1.0
+              line_color: black
+              line_dash:
+              - 4
+              - 4
+              line_width: 2
+              syncable: false
+              visible: false
+            name: PolyAnnotation
+            type: object
+          renderers: auto
+        name: PolySelectTool
+        type: object
+      - attributes:
+          renderers: auto
+        name: TapTool
+        type: object
+      - attributes:
+          renderers: auto
+        name: WheelZoomTool
+        type: object
+      - attributes:
+          dimensions: both
+          overlay:
+            attributes:
+              bottom:
+                type: number
+                value: nan
+              bottom_units: canvas
+              fill_alpha: 0.5
+              fill_color: lightgrey
+              handles:
+                attributes:
+                  all:
+                    attributes:
+                      fill_color: white
+                      hover_fill_color: lightgray
+                    name: AreaVisuals
+                    type: object
+                name: BoxInteractionHandles
+                type: object
+              left:
+                type: number
+                value: nan
+              left_units: canvas
+              level: overlay
+              line_alpha: 1.0
+              line_color: black
+              line_dash:
+              - 4
+              - 4
+              line_width: 2
+              right:
+                type: number
+                value: nan
+              right_units: canvas
+              syncable: false
+              top:
+                type: number
+                value: nan
+              top_units: canvas
+              visible: false
+            name: BoxAnnotation
+            type: object
+        name: BoxZoomTool
+        type: object
+      - name: RedoTool
+        type: object
+      - name: UndoTool
+        type: object
+      - name: ResetTool
+        type: object
+      - name: SaveTool
+        type: object
+      - name: CrosshairTool
+        type: object
+      - attributes:
+          renderers: auto
+        name: ZoomOutTool
+        type: object
+      - attributes:
+          renderers: auto
+        name: ZoomInTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+      - attributes:
+          tooltips:
+          - - X
+            - '@kpath'
+          - - Y
+            - '@eigenvalues_up'
+          visible: false
+        name: HoverTool
+        type: object
+    name: Toolbar
+    type: object
+  width: 1280
+  x_range:
+    attributes:
+      range_padding: 0.0
+    name: DataRange1d
+    type: object
+  x_scale:
+    name: LinearScale
+    type: object
+  y_range:
+    attributes:
+      end: 15
+      start: -15
+    name: Range1d
+    type: object
+  y_scale:
+    name: LinearScale
+    type: object
+name: Figure
+type: object

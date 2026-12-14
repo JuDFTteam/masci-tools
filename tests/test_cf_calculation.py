@@ -7,6 +7,26 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import pytest
 
+#Tolerances for comparing calculated crystal field coefficients (in K) to the stored reference values.
+#Differences between numpy/scipy versions are at the level of floating point rounding (~1e-16 relative),
+#while physically relevant changes are many orders of magnitude larger
+CF_REL_TOL = 1e-10
+CF_ABS_TOL = 1e-10
+
+
+def assert_cf_coefficients_match(results, expected):
+    """
+    Compare lists of CFCoefficient: quantum numbers, unit and convention exactly,
+    the coefficient values within CF_REL_TOL/CF_ABS_TOL
+    """
+    assert len(results) == len(expected), f'Expected {len(expected)} coefficients, got {len(results)}'
+    for index, (res, exp) in enumerate(zip(results, expected)):
+        assert (res.l, res.m, res.unit, res.convention) == (exp.l, exp.m, exp.unit, exp.convention), \
+            f'Coefficient {index}: {res} != {exp}'
+        for spin in ('spin_up', 'spin_down'):
+            assert getattr(res, spin) == pytest.approx(getattr(exp, spin), rel=CF_REL_TOL, abs=CF_ABS_TOL), \
+                f'Coefficient {index} ({spin}): {res} != {exp}'
+
 
 def test_CFCalculation_txt_files_deprecated(test_file):
     """
@@ -43,7 +63,7 @@ def test_CFCalculation_txt_files_deprecated(test_file):
     with pytest.deprecated_call():
         results = cf.performIntegration()
 
-    assert results == expected_results
+    assert_cf_coefficients_match(results, expected_results)
 
 
 def test_CFCalculation_hdf_files(test_file):
@@ -81,7 +101,7 @@ def test_CFCalculation_hdf_files(test_file):
     cf.read_charge_density(test_file('cf_calculation/CFdata.hdf'))
     results = cf.get_coefficients()
 
-    assert results == expected_results
+    assert_cf_coefficients_match(results, expected_results)
 
 
 def test_CFCalculation_hdf_files_deprecated(test_file):
@@ -120,7 +140,7 @@ def test_CFCalculation_hdf_files_deprecated(test_file):
         cf.readCDN(test_file('cf_calculation/CFdata.hdf'))
         results = cf.performIntegration()
 
-    assert results == expected_results
+    assert_cf_coefficients_match(results, expected_results)
 
 
 def test_CFCalculation_hdf_files_wybourne_convention(test_file):
@@ -167,7 +187,7 @@ def test_CFCalculation_hdf_files_wybourne_convention(test_file):
     cf.read_charge_density(test_file('cf_calculation/CFdata.hdf'))
     results = cf.get_coefficients(convention='Wybourne')
 
-    assert results == expected_results
+    assert_cf_coefficients_match(results, expected_results)
 
 
 def test_CFCalculation_hdf_files_wybourne_convention_deprecated(test_file):
@@ -215,7 +235,7 @@ def test_CFCalculation_hdf_files_wybourne_convention_deprecated(test_file):
         cf.readCDN(test_file('cf_calculation/CFdata.hdf'))
         results = cf.performIntegration(convert=False)
 
-    assert results == expected_results
+    assert_cf_coefficients_match(results, expected_results)
 
 
 @pytest.mark.mpl_image_compare(baseline_dir='files/cf_calculation/', filename='cf_calculation.png')

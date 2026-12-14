@@ -264,7 +264,7 @@ def get_corestates_from_potential(potfile: FileLike = 'potential') -> tuple[list
         print(pot_index, n)
         n_core_states.append(n)
         elevels = np.zeros(n)  #temp array for energies
-        langmom = np.zeros(n, dtype=int)  #temp array for angular momentum index
+        langmom: np.ndarray = np.zeros(n, dtype=int)  #temp array for angular momentum index
         for icore in range(n):
             line = txt[start_index + 7 + icore].split()
             langmom[icore] = int(line[0])
@@ -678,7 +678,7 @@ def get_wigner_matrix(l: int, alpha: float, beta: float, gamma: float = 0.0, inv
     if inverse:
         alpha, beta, gamma = -gamma, -beta, -alpha
 
-    d_wigner = np.zeros((7, 7), dtype=complex)
+    d_wigner: np.ndarray = np.zeros((7, 7), dtype=complex)
     for m in range(-l, l + 1):
         for mp in range(-l, l + 1):
             base = np.sqrt(fac(l + m) * fac(l - m) * fac(l + mp) * fac(l - mp))
@@ -723,7 +723,7 @@ def get_pauli_matrix(direction: Literal['x', 'y', 'z'], alpha: float = 0.0, beta
     :param beta: angle in radians
     """
     if direction == 'x':
-        sigma = np.array([[0, 1], [1, 0]], dtype=complex)
+        sigma: np.ndarray = np.array([[0, 1], [1, 0]], dtype=complex)
     elif direction == 'y':
         sigma = np.array([[0, -1j], [1j, 0]], dtype=complex)
     elif direction == 'z':
