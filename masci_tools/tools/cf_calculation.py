@@ -32,7 +32,19 @@ import matplotlib.pyplot as plt
 import matplotlib as mpl
 from pathlib import Path
 from scipy.interpolate import interp1d
-from scipy.special import sph_harm  #pylint: disable=no-name-in-module
+try:
+    from scipy.special import sph_harm_y  #pylint: disable=no-name-in-module
+except ImportError:  #scipy < 1.15
+    from scipy.special import sph_harm as _sph_harm  #pylint: disable=no-name-in-module
+
+    def sph_harm_y(n, m, theta, phi):
+        """Fallback with the argument order of scipy.special.sph_harm_y (theta: polar, phi: azimuthal)"""
+        return _sph_harm(m, n, phi, theta)
+
+try:
+    from numpy import trapezoid  #pylint: disable=no-name-in-module
+except ImportError:  #numpy < 2.0
+    from numpy import trapz as trapezoid  #pylint: disable=no-name-in-module
 from masci_tools.util.constants import HTR_TO_KELVIN
 from masci_tools.io.common_functions import skipHeader
 from masci_tools.util.typing import FileLike
@@ -515,7 +527,7 @@ class CFCalculation:
         if not self.interpolated:
             self.interpolate()
 
-        self.density_normalization = np.trapz(self.int['cdn'](self.int['rmesh']), self.int['rmesh'])
+        self.density_normalization = trapezoid(self.int['cdn'](self.int['rmesh']), self.int['rmesh'])
         logger.info('Density normalization = %f', self.density_normalization)
 
         results = []
@@ -524,7 +536,7 @@ class CFCalculation:
             if not self.only_m0 or m == 0:
                 integral = {}
                 for key, pot in vlm.items():
-                    integral[key] = np.trapz(
+                    integral[key] = trapezoid(
                         pot(self.int['rmesh']) * self.int['cdn'](self.int['rmesh']), self.int['rmesh'])
                     integral[key] *= np.sqrt((2.0 * l + 1.0) / (4.0 * np.pi)) * HTR_TO_KELVIN
 
@@ -868,7 +880,7 @@ def plot_crystal_field_potential(cfcoeffs,
         elif spin == 'down':
             value = coeff.spin_down
         if coeff.m >= 0:
-            cf_grid += value * sph_harm(coeff.m, coeff.l, xv, yv)
+            cf_grid += value * sph_harm_y(coeff.l, coeff.m, yv, xv)
 
     #Plot the angular dependence
     maxv = max(cf_grid.real.max(), abs(cf_grid.real.min()))

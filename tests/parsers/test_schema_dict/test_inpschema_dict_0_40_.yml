@@ -1,0 +1,5698 @@
+_basic_types:
+  AtomPosType:
+  - base_type: float_expression
+    length: 3
+  BZIntegrationModeEnum:
+  - base_type: string
+    length: 1
+  BandWindowRestricted:
+  - base_type: int
+    length: 2
+  BandWindowType:
+  - base_type: int
+    length: unbounded
+  CoreConfigEnum:
+  - base_type: string
+    length: 1
+  CoreSpecEdgeEnum:
+  - base_type: string
+    length: 1
+  CoreStateListType:
+  - base_type: string
+    length: unbounded
+  DensityMatrixLChannelsType:
+  - base_type: string
+    length: 1
+  DensityMatrixSymmetrizeEnum:
+  - base_type: string
+    length: 1
+  DisplaceType:
+  - base_type: float
+    length: 3
+  Double3DVecType:
+  - base_type: float
+    length: 3
+  Double4DVecType:
+  - base_type: float
+    length: 4
+  DoubleVecType:
+  - base_type: float
+    length: unbounded
+  EParamSelectionEnum:
+  - base_type: string
+    length: 1
+  ElectronStateEnum:
+  - base_type: string
+    length: 1
+  FleurBool4DVecType:
+  - base_type: switch
+    length: 4
+  FleurBoolVecType:
+  - base_type: switch
+    length: unbounded
+  FleurDouble2DVecType:
+  - base_type: float_expression
+    length: 2
+  FleurDouble3DVecType:
+  - base_type: float_expression
+    length: 3
+  FleurDouble6DVecType:
+  - base_type: float_expression
+    length: 6
+  FleurDoubleVecType:
+  - base_type: float_expression
+    length: unbounded
+  FleurVersionType:
+  - base_type: string
+    length: 1
+  ForceMixEnum:
+  - base_type: string
+    length: 1
+  Integer3DVecType:
+  - base_type: int
+    length: 3
+  Integer4DVecType:
+  - base_type: int
+    length: 4
+  IntegerVecType:
+  - base_type: int
+    length: unbounded
+  KPointListPurposeEnum:
+  - base_type: string
+    length: 1
+  KPointType:
+  - base_type: float_expression
+    length: 3
+  ManualCutoffType:
+  - base_type: float
+    length: 1
+  - base_type: string
+    length: 1
+  ManualKKintgrCutoffType:
+  - base_type: float
+    length: 1
+  - base_type: string
+    length: 1
+  MixingEnum:
+  - base_type: string
+    length: 1
+  NobleGasConfigEnum:
+  - base_type: string
+    length: 1
+  NumBandsType:
+  - base_type: int
+    length: 1
+  - base_type: string
+    length: 1
+  RDMFTFunctionalEnum:
+  - base_type: string
+    length: 1
+  SpecialPointType:
+  - base_type: float_expression
+    length: 3
+  SpinNumberType:
+  - base_type: int
+    length: 1
+  String2DVecType:
+  - base_type: string
+    length: 2
+  String3DVecType:
+  - base_type: string
+    length: 3
+  StringVecType:
+  - base_type: string
+    length: unbounded
+  TripleFleurBool:
+  - base_type: string
+    length: 1
+  ValenceStateListType:
+  - base_type: string
+    length: unbounded
+  WannierlibAxisType:
+  - base_type: string
+    length: 1
+  XCFunctionalEnum:
+  - base_type: string
+    length: 1
+  ZeroToOneNumberType:
+  - base_type: float
+    length: 1
+  kPointListTypeEnum:
+  - base_type: string
+    length: 1
+attrib_types:
+  absorberz:
+  - base_type: int
+    length: 1
+  aligntospin:
+  - base_type: switch
+    length: 1
+  all_atoms:
+  - base_type: switch
+    length: 1
+  alpha:
+  - base_type: float
+    length: 1
+  - base_type: float_expression
+    length: 1
+  alpha_ex:
+  - base_type: float
+    length: 1
+  analytical_cont:
+  - base_type: switch
+    length: 1
+  atomicnumber:
+  - base_type: int
+    length: 1
+  atomtype:
+  - base_type: int
+    length: 1
+  autocomp:
+  - base_type: switch
+    length: 1
+  axis:
+  - base_type: string
+    length: 1
+  b_cons_x:
+  - base_type: float_expression
+    length: 1
+  b_cons_y:
+  - base_type: float_expression
+    length: 1
+  b_field:
+  - base_type: float_expression
+    length: 1
+  b_field_mt:
+  - base_type: float_expression
+    length: 1
+  b_phi:
+  - base_type: float_expression
+    length: 1
+  b_theta:
+  - base_type: float_expression
+    length: 1
+  band:
+  - base_type: switch
+    length: 1
+  banddos:
+  - base_type: switch
+    length: 1
+  bands:
+  - base_type: int
+    length: 1
+  bandwindow:
+  - base_type: int
+    length: 2
+  beckejohnson:
+  - base_type: switch
+    length: 1
+  beta:
+  - base_type: float
+    length: 1
+  - base_type: float_expression
+    length: 1
+  beta_ex:
+  - base_type: float
+    length: 1
+  bmesh:
+  - base_type: switch
+    length: 1
+  bmt:
+  - base_type: switch
+    length: 1
+  calculate:
+  - base_type: switch
+    length: 1
+  cartesian:
+  - base_type: switch
+    length: 1
+  cdinf:
+  - base_type: switch
+    length: 1
+  cells:
+  - base_type: string
+    length: 1
+  charge_excited:
+  - base_type: float_expression
+    length: 1
+  charge_shift:
+  - base_type: float_expression
+    length: 1
+  chargedensity:
+  - base_type: switch
+    length: 1
+  chng:
+  - base_type: float
+    length: 1
+  convnoiseamp:
+  - base_type: float_expression
+    length: 1
+  convnoisenum:
+  - base_type: int
+    length: 1
+  convtol:
+  - base_type: float_expression
+    length: 1
+  convwindow:
+  - base_type: int
+    length: 1
+  corehyperfine:
+  - base_type: switch
+    length: 1
+  corespec:
+  - base_type: switch
+    length: 1
+  coretail_lmax:
+  - base_type: int
+    length: 1
+  correlation:
+  - base_type: int
+    length: 1
+  - base_type: string
+    length: 1
+  count:
+  - base_type: int
+    length: 1
+  ctail:
+  - base_type: switch
+    length: 1
+  d:
+  - base_type: switch
+    length: 1
+  - base_type: int
+    length: 1
+  dftspinpol:
+  - base_type: switch
+    length: 1
+  dirichlet:
+  - base_type: switch
+    length: 1
+  disconvtol:
+  - base_type: float_expression
+    length: 1
+  disconvwindow:
+  - base_type: int
+    length: 1
+  disfrozmax:
+  - base_type: float_expression
+    length: 1
+  disfrozmin:
+  - base_type: float_expression
+    length: 1
+  disfrozproj:
+  - base_type: switch
+    length: 1
+  dismixratio:
+  - base_type: float_expression
+    length: 1
+  disnumiter:
+  - base_type: int
+    length: 1
+  disp:
+  - base_type: switch
+    length: 1
+  disprojmax:
+  - base_type: float_expression
+    length: 1
+  disprojmin:
+  - base_type: float_expression
+    length: 1
+  distcutoff:
+  - base_type: float_expression
+    length: 1
+  diswinmax:
+  - base_type: float_expression
+    length: 1
+  diswinmin:
+  - base_type: float_expression
+    length: 1
+  dos:
+  - base_type: switch
+    length: 1
+  dtilda:
+  - base_type: float_expression
+    length: 1
+  dvac:
+  - base_type: float_expression
+    length: 1
+  eb:
+  - base_type: float
+    length: 1
+  ederiv:
+  - base_type: int
+    length: 1
+  edge:
+  - base_type: string
+    length: 1
+  edgesallsides:
+  - base_type: switch
+    length: 1
+  edgetype:
+  - base_type: string
+    length: 1
+  ediffcut:
+  - base_type: float_expression
+    length: 1
+  ef_shift:
+  - base_type: float_expression
+    length: unbounded
+  eig66:
+  - base_type: switch
+    length: 1
+  ekin:
+  - base_type: float
+    length: 1
+  electricfieldgradient:
+  - base_type: switch
+    length: 1
+  element:
+  - base_type: string
+    length: 1
+  ellow:
+  - base_type: float
+    length: 1
+  elup:
+  - base_type: float
+    length: 1
+  emax:
+  - base_type: float
+    length: 1
+  - base_type: float_expression
+    length: 1
+  emin:
+  - base_type: float
+    length: 1
+  - base_type: float_expression
+    length: 1
+  energy:
+  - base_type: float_expression
+    length: 1
+  energylo:
+  - base_type: float
+    length: 1
+  energymax:
+  - base_type: float_expression
+    length: 1
+  energymin:
+  - base_type: float_expression
+    length: 1
+  energystep:
+  - base_type: float_expression
+    length: 1
+  energyup:
+  - base_type: float
+    length: 1
+  eonly:
+  - base_type: switch
+    length: 1
+  epsdisp:
+  - base_type: float_expression
+    length: 1
+  epsforce:
+  - base_type: float_expression
+    length: 1
+  epw_prefix:
+  - base_type: string
+    length: 1
+  et:
+  - base_type: float
+    length: 1
+  eta:
+  - base_type: float_expression
+    length: 1
+  etaloss:
+  - base_type: float_expression
+    length: 1
+  etot_correlation:
+  - base_type: int
+    length: 1
+  - base_type: string
+    length: 1
+  etot_exchange:
+  - base_type: int
+    length: 1
+  - base_type: string
+    length: 1
+  ev:
+  - base_type: switch
+    length: 1
+  ewaldlambda:
+  - base_type: int
+    length: 1
+  exchange:
+  - base_type: int
+    length: 1
+  - base_type: string
+    length: 1
+  f:
+  - base_type: switch
+    length: 1
+  - base_type: int
+    length: 1
+  f_level:
+  - base_type: int
+    length: 1
+  fdiffcut:
+  - base_type: float_expression
+    length: 1
+  fermismearingenergy:
+  - base_type: float_expression
+    length: 1
+  fermismearingtemp:
+  - base_type: float_expression
+    length: 1
+  fftcut:
+  - base_type: float
+    length: 1
+  file:
+  - base_type: string
+    length: 1
+  fixed_moment:
+  - base_type: float_expression
+    length: 1
+  fixedstep:
+  - base_type: float_expression
+    length: 1
+  fleurinputversion:
+  - base_type: string
+    length: 1
+  flipspinphi:
+  - base_type: float_expression
+    length: 1
+  flipspins:
+  - base_type: switch
+    length: 1
+  flipspinscale:
+  - base_type: switch
+    length: 1
+  flipspintheta:
+  - base_type: float_expression
+    length: 1
+  force_converged:
+  - base_type: float_expression
+    length: 1
+  forcealpha:
+  - base_type: float_expression
+    length: 1
+  forcemix:
+  - base_type: string
+    length: 1
+  form66:
+  - base_type: switch
+    length: 1
+  format:
+  - base_type: int
+    length: 1
+  frcor:
+  - base_type: switch
+    length: 1
+  fullmatch:
+  - base_type: switch
+    length: 1
+  functional:
+  - base_type: string
+    length: 1
+  gamma:
+  - base_type: float_expression
+    length: 1
+  gammacore:
+  - base_type: float_expression
+    length: 1
+  gcutm:
+  - base_type: float
+    length: 1
+  globalspin:
+  - base_type: switch
+    length: 1
+  gmax:
+  - base_type: float_expression
+    length: 1
+  gmaxxc:
+  - base_type: float_expression
+    length: 1
+  gmaxz:
+  - base_type: float_expression
+    length: 1
+  gmaxzlocal:
+  - base_type: float_expression
+    length: 1
+  grid:
+  - base_type: string
+    length: 1
+  gridpoints:
+  - base_type: int
+    length: 1
+  guidingcentres:
+  - base_type: switch
+    length: 1
+  gw:
+  - base_type: int
+    length: 1
+  higherordern:
+  - base_type: int
+    length: 1
+  hrcutoff:
+  - base_type: float_expression
+    length: 1
+  i_initial:
+  - base_type: float
+    length: 1
+  i_integration:
+  - base_type: int
+    length: 1
+  idsprs:
+  - base_type: int
+    length: 1
+  idsprs0:
+  - base_type: int
+    length: 1
+  idsprsi:
+  - base_type: int
+    length: 1
+  idsprsl:
+  - base_type: int
+    length: 1
+  idsprsv:
+  - base_type: float
+    length: 1
+  iggachk:
+  - base_type: int
+    length: 1
+  igrd:
+  - base_type: int
+    length: 1
+  imix:
+  - base_type: string
+    length: 1
+  incomingpolarizations:
+  - base_type: string
+    length: unbounded
+  init_mom:
+  - base_type: float
+    length: 1
+  - base_type: string
+    length: 1
+  init_occ:
+  - base_type: float
+    length: 1
+  - base_type: string
+    length: 1
+  integ:
+  - base_type: switch
+    length: 1
+  intermediatebandmax:
+  - base_type: int
+    length: 1
+  intermediatebandmin:
+  - base_type: int
+    length: 1
+  intfullradial:
+  - base_type: switch
+    length: 1
+  iplot:
+  - base_type: int
+    length: 1
+  irrep:
+  - base_type: switch
+    length: 1
+  isec1:
+  - base_type: int
+    length: 1
+  isomershift:
+  - base_type: switch
+    length: 1
+  itmax:
+  - base_type: int
+    length: 1
+  itmaxhubbard1:
+  - base_type: int
+    length: 1
+  j:
+  - base_type: float_expression
+    length: 1
+  jdos:
+  - base_type: switch
+    length: 1
+  jointdos:
+  - base_type: switch
+    length: 1
+  jspins:
+  - base_type: int
+    length: 1
+  juwip:
+  - base_type: switch
+    length: 1
+  k_resolved:
+  - base_type: switch
+    length: 1
+  kcrel:
+  - base_type: int
+    length: 1
+  key:
+  - base_type: string
+    length: 1
+  ki:
+  - base_type: switch
+    length: 1
+  kkintgrcutoff:
+  - base_type: float
+    length: 1
+  - base_type: string
+    length: 1
+  kmax:
+  - base_type: float_expression
+    length: 1
+  kmeshname:
+  - base_type: string
+    length: 1
+  kmeshtol:
+  - base_type: float_expression
+    length: 1
+  kptspath:
+  - base_type: string
+    length: 1
+  ks:
+  - base_type: switch
+    length: 1
+  l:
+  - base_type: int
+    length: 1
+  - base_type: string
+    length: 1
+  l_adjenpara:
+  - base_type: switch
+    length: 1
+  l_amf:
+  - base_type: switch
+    length: 1
+  l_band:
+  - base_type: switch
+    length: 1
+  l_bfield:
+  - base_type: switch
+    length: 1
+  l_bloechl:
+  - base_type: switch
+    length: 1
+  l_borneffcharge:
+  - base_type: switch
+    length: 1
+  l_bornhuang:
+  - base_type: switch
+    length: 1
+  l_constrained:
+  - base_type: switch
+    length: 1
+  l_core_confpot:
+  - base_type: switch
+    length: 1
+  l_correctetot:
+  - base_type: switch
+    length: 1
+  l_dfpt:
+  - base_type: switch
+    length: 1
+  l_dielten_static:
+  - base_type: switch
+    length: 1
+  l_dos:
+  - base_type: switch
+    length: 1
+  l_driftforce:
+  - base_type: switch
+    length: 1
+  l_efield:
+  - base_type: switch
+    length: 1
+  l_efield_scr:
+  - base_type: switch
+    length: 1
+  l_elph:
+  - base_type: switch
+    length: 1
+  l_f:
+  - base_type: switch
+    length: 1
+  l_fermi:
+  - base_type: switch
+    length: 1
+  l_fixedmoment:
+  - base_type: switch
+    length: 1
+  l_forcehiaiteration:
+  - base_type: switch
+    length: 1
+  l_initialguess:
+  - base_type: switch
+    length: 1
+  l_interpolate:
+  - base_type: switch
+    length: 1
+  l_j:
+  - base_type: switch
+    length: 1
+  l_linmix:
+  - base_type: switch
+    length: 1
+  l_magn:
+  - base_type: switch
+    length: 1
+  l_mperp:
+  - base_type: switch
+    length: 1
+  l_mtnocopot:
+  - base_type: switch
+    length: 1
+  l_noco:
+  - base_type: switch
+    length: 1
+  l_nonsphdc:
+  - base_type: switch
+    length: 1
+  l_onlymtstden:
+  - base_type: switch
+    length: 1
+  l_phonon:
+  - base_type: switch
+    length: 1
+  l_polar:
+  - base_type: switch
+    length: 1
+  l_postprocess:
+  - base_type: switch
+    length: 1
+  l_rdmft:
+  - base_type: switch
+    length: 1
+  l_relaxsqa:
+  - base_type: switch
+    length: 1
+  l_rixs:
+  - base_type: switch
+    length: 1
+  l_rm_qhdf:
+  - base_type: switch
+    length: 1
+  l_scalemag:
+  - base_type: switch
+    length: 1
+  l_scf:
+  - base_type: switch
+    length: 1
+  l_soc:
+  - base_type: switch
+    length: 1
+  l_sourcefree:
+  - base_type: switch
+    length: 1
+  l_sphavg:
+  - base_type: switch
+    length: 1
+  l_spinoffd:
+  - base_type: switch
+    length: 1
+  l_ss:
+  - base_type: switch
+    length: 1
+  l_sumrule:
+  - base_type: switch
+    length: 1
+  l_symvaclevel:
+  - base_type: switch
+    length: 1
+  l_write_epw:
+  - base_type: switch
+    length: 1
+  l_wsinterpol:
+  - base_type: switch
+    length: 1
+  l_xas:
+  - base_type: switch
+    length: 1
+  label:
+  - base_type: string
+    length: 1
+  lcross:
+  - base_type: string
+    length: 1
+  lcutm:
+  - base_type: int
+    length: 1
+  lcutwf:
+  - base_type: int
+    length: 1
+  lda:
+  - base_type: switch
+    length: 1
+  lexp:
+  - base_type: int
+    length: 1
+  lflip:
+  - base_type: switch
+    length: 1
+  listname:
+  - base_type: string
+    length: 1
+  lmax:
+  - base_type: int
+    length: 1
+  lmaxapw:
+  - base_type: int
+    length: 1
+  lnonsphr:
+  - base_type: int
+    length: 1
+  locx1:
+  - base_type: float_expression
+    length: 1
+  locx2:
+  - base_type: float_expression
+    length: 1
+  locy1:
+  - base_type: float_expression
+    length: 1
+  locy2:
+  - base_type: float_expression
+    length: 1
+  logincrement:
+  - base_type: float_expression
+    length: 1
+  lossmax:
+  - base_type: float_expression
+    length: 1
+  lossmin:
+  - base_type: float_expression
+    length: 1
+  lpr:
+  - base_type: int
+    length: 1
+  lwb:
+  - base_type: switch
+    length: 1
+  m:
+  - base_type: int
+    length: 1
+  - base_type: float_expression
+    length: 1
+  mag_mixing_scheme:
+  - base_type: int
+    length: 1
+  mag_scale:
+  - base_type: float_expression
+    length: 1
+  magfield:
+  - base_type: float
+    length: 1
+  magmom:
+  - base_type: float_expression
+    length: 1
+  magneticshells:
+  - base_type: switch
+    length: 1
+  maxband:
+  - base_type: int
+    length: 1
+  maxeigenval:
+  - base_type: float_expression
+    length: 1
+  maxenergy:
+  - base_type: float_expression
+    length: 1
+  maxiterbroyd:
+  - base_type: int
+    length: 1
+  maxtimetostartiter:
+  - base_type: float_expression
+    length: 1
+  mcd:
+  - base_type: switch
+    length: 1
+  minband:
+  - base_type: int
+    length: 1
+  mincalcdistance:
+  - base_type: float
+    length: 1
+  mindistance:
+  - base_type: float_expression
+    length: 1
+  mineigenval:
+  - base_type: float_expression
+    length: 1
+  minenergy:
+  - base_type: float_expression
+    length: 1
+  minmatdistance:
+  - base_type: float
+    length: 1
+  minoccdistance:
+  - base_type: float
+    length: 1
+  mix_constr:
+  - base_type: float_expression
+    length: 1
+  mix_relaxweightoffd:
+  - base_type: float_expression
+    length: 1
+  mixparam:
+  - base_type: float
+    length: 1
+  mj:
+  - base_type: float_expression
+    length: 1
+  mode:
+  - base_type: string
+    length: 1
+  momentumtransfer:
+  - base_type: float_expression
+    length: 3
+  n:
+  - base_type: int
+    length: 1
+  n1:
+  - base_type: int
+    length: 1
+  n2:
+  - base_type: int
+    length: 1
+  n3:
+  - base_type: int
+    length: 1
+  n_occpm:
+  - base_type: int
+    length: 1
+  name:
+  - base_type: string
+    length: 1
+  ndvgrd:
+  - base_type: int
+    length: 1
+  ne:
+  - base_type: int
+    length: 1
+  nenergy:
+  - base_type: int
+    length: 1
+  nkq_pairs:
+  - base_type: int
+    length: 1
+  nloss:
+  - base_type: int
+    length: 1
+  nmatsub:
+  - base_type: int
+    length: 1
+  nnne:
+  - base_type: int
+    length: 1
+  nonspinpolbasis:
+  - base_type: switch
+    length: 1
+  nqphi:
+  - base_type: int
+    length: 1
+  nqr:
+  - base_type: int
+    length: 1
+  nshells:
+  - base_type: int
+    length: 1
+  nstars:
+  - base_type: int
+    length: 1
+  nstm:
+  - base_type: int
+    length: 1
+  numbands:
+  - base_type: int
+    length: 1
+  - base_type: string
+    length: 1
+  numberpoints:
+  - base_type: int
+    length: 1
+  numcgsteps:
+  - base_type: int
+    length: 1
+  numguidecycles:
+  - base_type: int
+    length: 1
+  numiter:
+  - base_type: int
+    length: 1
+  numkpt:
+  - base_type: int
+    length: 1
+  numnoguideiter:
+  - base_type: int
+    length: 1
+  numpoints:
+  - base_type: int
+    length: 1
+  nx:
+  - base_type: int
+    length: 1
+  ny:
+  - base_type: int
+    length: 1
+  nz:
+  - base_type: int
+    length: 1
+  occeps:
+  - base_type: float
+    length: 1
+  'off':
+  - base_type: switch
+    length: 1
+  omegain:
+  - base_type: float_expression
+    length: 1
+  onlymt:
+  - base_type: switch
+    length: 1
+  orbcomp:
+  - base_type: switch
+    length: 1
+  orbitrans:
+  - base_type: switch
+    length: 1
+  otheratom:
+  - base_type: int
+    length: 1
+  otheratoml:
+  - base_type: int
+    length: 1
+  outgoingpolarizations:
+  - base_type: string
+    length: unbounded
+  outputprefix:
+  - base_type: string
+    length: 1
+  outputsphavg:
+  - base_type: switch
+    length: 1
+  p:
+  - base_type: switch
+    length: 1
+  - base_type: int
+    length: 1
+  pallst:
+  - base_type: switch
+    length: 1
+  phi:
+  - base_type: float_expression
+    length: 1
+  - base_type: float_expression
+    length: unbounded
+  plot_charge:
+  - base_type: switch
+    length: 1
+  plot_rho:
+  - base_type: switch
+    length: 1
+  plotwf:
+  - base_type: switch
+    length: 1
+  polar:
+  - base_type: switch
+    length: 1
+  polarizations:
+  - base_type: string
+    length: unbounded
+  pot8:
+  - base_type: switch
+    length: 1
+  potential:
+  - base_type: switch
+    length: 1
+  precond:
+  - base_type: switch
+    length: 1
+  precondparam:
+  - base_type: float_expression
+    length: 1
+  purpose:
+  - base_type: string
+    length: 1
+  qfix:
+  - base_type: int
+    length: 1
+  qlim:
+  - base_type: float_expression
+    length: 1
+  qmeshname:
+  - base_type: string
+    length: 1
+  qptslistname:
+  - base_type: string
+    length: 1
+  qx:
+  - base_type: int
+    length: 1
+  qy:
+  - base_type: int
+    length: 1
+  qz:
+  - base_type: int
+    length: 1
+  radius:
+  - base_type: float_expression
+    length: 1
+  refatom:
+  - base_type: int
+    length: 1
+  refatoml:
+  - base_type: int
+    length: 1
+  refinementpoints:
+  - base_type: int
+    length: 1
+  regio:
+  - base_type: float_expression
+    length: 1
+  relativisticcorrections:
+  - base_type: switch
+    length: 1
+  relaxxyz:
+  - base_type: string
+    length: 1
+  remove4f:
+  - base_type: switch
+    length: 1
+  rs:
+  - base_type: switch
+    length: 1
+  rwf:
+  - base_type: int
+    length: 1
+  s:
+  - base_type: switch
+    length: 1
+  - base_type: int
+    length: 1
+  scale:
+  - base_type: float_expression
+    length: 1
+  sdnocoir:
+  - base_type: switch
+    length: 1
+  secvar:
+  - base_type: switch
+    length: 1
+  select:
+  - base_type: string
+    length: 1
+  shellelement:
+  - base_type: string
+    length: 1
+  shiftx:
+  - base_type: int
+    length: 1
+  - base_type: float_expression
+    length: 1
+  shifty:
+  - base_type: int
+    length: 1
+  - base_type: float_expression
+    length: 1
+  shiftz:
+  - base_type: int
+    length: 1
+  - base_type: float_expression
+    length: 1
+  sig_b_1:
+  - base_type: float_expression
+    length: 1
+  sig_b_2:
+  - base_type: float_expression
+    length: 1
+  sigma:
+  - base_type: float
+    length: 1
+  - base_type: float_expression
+    length: 1
+  slice:
+  - base_type: switch
+    length: 1
+  smearingenergy:
+  - base_type: float
+    length: 1
+  smearinggauss:
+  - base_type: float_expression
+    length: 1
+  smearingtemperature:
+  - base_type: float
+    length: 1
+  soc66:
+  - base_type: switch
+    length: 1
+  socscale:
+  - base_type: float_expression
+    length: 1
+  spav:
+  - base_type: switch
+    length: 1
+  species:
+  - base_type: string
+    length: 1
+  spex:
+  - base_type: int
+    length: 1
+  spin:
+  - base_type: string
+    length: 1
+  spindown:
+  - base_type: float_expression
+    length: 1
+  spinf:
+  - base_type: float
+    length: 1
+  - base_type: float_expression
+    length: 1
+  spinup:
+  - base_type: float_expression
+    length: 1
+  star:
+  - base_type: switch
+    length: 1
+  startfromshell:
+  - base_type: int
+    length: 1
+  startq:
+  - base_type: int
+    length: 1
+  state:
+  - base_type: string
+    length: 1
+  stateligandz:
+  - base_type: int
+    length: 1
+  statesabove:
+  - base_type: int
+    length: 1
+  statesbelow:
+  - base_type: int
+    length: 1
+  stopq:
+  - base_type: int
+    length: 1
+  storeevdata:
+  - base_type: switch
+    length: 1
+  suffix:
+  - base_type: string
+    length: 1
+  supercellx:
+  - base_type: int
+    length: 1
+  supercelly:
+  - base_type: int
+    length: 1
+  supercellz:
+  - base_type: int
+    length: 1
+  swsp:
+  - base_type: switch
+    length: 1
+  symmetrize:
+  - base_type: string
+    length: 1
+  sympsi:
+  - base_type: switch
+    length: 1
+  theta:
+  - base_type: float_expression
+    length: 1
+  - base_type: float_expression
+    length: unbounded
+  thetaj:
+  - base_type: float_expression
+    length: 1
+  tolerance:
+  - base_type: float
+    length: 1
+  trialstep:
+  - base_type: float_expression
+    length: 1
+  twod:
+  - base_type: switch
+    length: 1
+  tworkf:
+  - base_type: float_expression
+    length: 1
+  type:
+  - base_type: string
+    length: 1
+  typemt:
+  - base_type: int
+    length: 1
+  u:
+  - base_type: float_expression
+    length: 1
+  unfoldband:
+  - base_type: switch
+    length: 1
+  useolap:
+  - base_type: switch
+    length: 1
+  usewsdistance:
+  - base_type: switch
+    length: 1
+  v:
+  - base_type: float_expression
+    length: 1
+  vacdos:
+  - base_type: switch
+    length: 1
+  vacuum:
+  - base_type: int
+    length: 1
+  valencebandmax:
+  - base_type: int
+    length: 1
+  valencebandmin:
+  - base_type: int
+    length: 1
+  valenceelectrons:
+  - base_type: float_expression
+    length: 1
+  valencehyperfine:
+  - base_type: switch
+    length: 1
+  value:
+  - base_type: float_expression
+    length: 1
+  - base_type: string
+    length: 1
+  vca_charge:
+  - base_type: float_expression
+    length: 1
+  vcaaddcharge:
+  - base_type: float
+    length: 1
+  vchk:
+  - base_type: switch
+    length: 1
+  vdw:
+  - base_type: string
+    length: 1
+  vdw_tol:
+  - base_type: float_expression
+    length: 1
+  vec1:
+  - base_type: string
+    length: 1
+  vec2:
+  - base_type: string
+    length: 1
+  vec3:
+  - base_type: string
+    length: 1
+  vecfield:
+  - base_type: switch
+    length: 1
+  verbose:
+  - base_type: switch
+    length: 1
+  wannier90:
+  - base_type: switch
+    length: 1
+  wannierberri:
+  - base_type: switch
+    length: 1
+  wannierize:
+  - base_type: switch
+    length: 1
+  warp_factor:
+  - base_type: float_expression
+    length: 1
+  weight:
+  - base_type: float_expression
+    length: 1
+  writecontributions:
+  - base_type: switch
+    length: 1
+  writestatecharacter:
+  - base_type: switch
+    length: 1
+  writetransitions:
+  - base_type: switch
+    length: 1
+  zero:
+  - base_type: string
+    length: 1
+  zona:
+  - base_type: float_expression
+    length: 1
+  zsigma:
+  - base_type: float_expression
+    length: 1
+inp_version: '0.40'
+omitt_contained_tags:
+- constants
+- atomSpecies
+- atomGroups
+- ldaV
+- symmetryOperations
+- kPointLists
+- displacements
+- relaxation-history
+- spinSpiralDispersion
+- qVectors
+other_attribs:
+  abspos:
+  - /fleurInput/atomGroups/atomGroup/absPos
+  aligntospin:
+  - /fleurInput/atomGroups/atomGroup/absPos/@alignToSpin
+  - /fleurInput/atomGroups/atomGroup/filmPos/@alignToSpin
+  - /fleurInput/atomGroups/atomGroup/relPos/@alignToSpin
+  alpha:
+  - /fleurInput/atomGroups/atomGroup/absPos/@alpha
+  - /fleurInput/atomGroups/atomGroup/filmPos/@alpha
+  - /fleurInput/atomGroups/atomGroup/nocoParams/@alpha
+  - /fleurInput/atomGroups/atomGroup/relPos/@alpha
+  - /fleurInput/atomSpecies/species/nocoParams/@alpha
+  - /fleurInput/atomSpecies/species/wannierproj/@alpha
+  - /fleurInput/calculationSetup/greensFunction/contourSemicircle/@alpha
+  analytical_cont:
+  - /fleurInput/calculationSetup/greensFunction/contourDOS/@analytical_cont
+  atomicnumber:
+  - /fleurInput/atomSpecies/species/@atomicNumber
+  b_cons_x:
+  - /fleurInput/atomGroups/atomGroup/nocoParams/@b_cons_x
+  - /fleurInput/atomSpecies/species/nocoParams/@b_cons_x
+  b_cons_y:
+  - /fleurInput/atomGroups/atomGroup/nocoParams/@b_cons_y
+  - /fleurInput/atomSpecies/species/nocoParams/@b_cons_y
+  b_field_mt:
+  - /fleurInput/atomSpecies/species/special/@b_field_mt
+  banddos:
+  - /fleurInput/atomGroups/atomGroup/absPos/@banddos
+  - /fleurInput/atomGroups/atomGroup/filmPos/@banddos
+  - /fleurInput/atomGroups/atomGroup/relPos/@banddos
+  beta:
+  - /fleurInput/atomGroups/atomGroup/absPos/@beta
+  - /fleurInput/atomGroups/atomGroup/filmPos/@beta
+  - /fleurInput/atomGroups/atomGroup/nocoParams/@beta
+  - /fleurInput/atomGroups/atomGroup/relPos/@beta
+  - /fleurInput/atomSpecies/species/nocoParams/@beta
+  - /fleurInput/atomSpecies/species/wannierproj/@beta
+  calculate:
+  - /fleurInput/atomGroups/atomGroup/force/@calculate
+  - /fleurInput/atomSpecies/species/force/@calculate
+  cartesian:
+  - /fleurInput/output/plotting/plot/@cartesian
+  chargedensity:
+  - /fleurInput/atomGroups/atomGroup/cFCoeffs/@chargeDensity
+  coreconfig:
+  - /fleurInput/atomSpecies/species/electronConfig/coreConfig
+  count:
+  - /fleurInput/cell/bzIntegration/kPointLists/kPointList/@count
+  d:
+  - /fleurInput/atomGroups/atomGroup/energyParameters/@d
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/diagElements/@d
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/matrixElements/d
+  - /fleurInput/atomGroups/atomGroup/torqueCalculation/greensfElements/d
+  - /fleurInput/atomSpecies/species/energyParameters/@d
+  - /fleurInput/atomSpecies/species/greensfCalculation/diagElements/@d
+  - /fleurInput/atomSpecies/species/greensfCalculation/matrixElements/d
+  - /fleurInput/atomSpecies/species/torqueCalculation/greensfElements/d
+  displace:
+  - /fleurInput/relaxation/displacements/displace
+  eb:
+  - /fleurInput/calculationSetup/greensFunction/contourDOS/@eb
+  - /fleurInput/calculationSetup/greensFunction/contourRectangle/@eb
+  - /fleurInput/calculationSetup/greensFunction/contourSemicircle/@eb
+  ederiv:
+  - /fleurInput/atomGroups/atomGroup/lo/@eDeriv
+  - /fleurInput/atomSpecies/species/lo/@eDeriv
+  edgesallsides:
+  - /fleurInput/output/plotting/plot/@edgesAllSides
+  element:
+  - /fleurInput/atomSpecies/species/@element
+  energy:
+  - /fleurInput/relaxation/relaxation-history/step/@energy
+  et:
+  - /fleurInput/calculationSetup/greensFunction/contourDOS/@et
+  - /fleurInput/calculationSetup/greensFunction/contourSemicircle/@et
+  f:
+  - /fleurInput/atomGroups/atomGroup/energyParameters/@f
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/diagElements/@f
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/matrixElements/f
+  - /fleurInput/atomGroups/atomGroup/torqueCalculation/greensfElements/f
+  - /fleurInput/atomSpecies/species/energyParameters/@f
+  - /fleurInput/atomSpecies/species/greensfCalculation/diagElements/@f
+  - /fleurInput/atomSpecies/species/greensfCalculation/matrixElements/f
+  - /fleurInput/atomSpecies/species/torqueCalculation/greensfElements/f
+  file:
+  - /fleurInput/output/plotting/plot/@file
+  filmpos:
+  - /fleurInput/atomGroups/atomGroup/filmPos
+  flipspinphi:
+  - /fleurInput/atomGroups/atomGroup/modInitDen/@flipSpinPhi
+  - /fleurInput/atomSpecies/species/modInitDen/@flipSpinPhi
+  flipspins:
+  - /fleurInput/atomSpecies/species/electronConfig/@flipSpins
+  flipspinscale:
+  - /fleurInput/atomGroups/atomGroup/modInitDen/@flipSpinScale
+  - /fleurInput/atomSpecies/species/modInitDen/@flipSpinScale
+  flipspintheta:
+  - /fleurInput/atomGroups/atomGroup/modInitDen/@flipSpinTheta
+  - /fleurInput/atomSpecies/species/modInitDen/@flipSpinTheta
+  gamma:
+  - /fleurInput/atomGroups/atomGroup/absPos/@gamma
+  - /fleurInput/atomGroups/atomGroup/filmPos/@gamma
+  - /fleurInput/atomGroups/atomGroup/relPos/@gamma
+  - /fleurInput/atomSpecies/species/wannierproj/@gamma
+  grid:
+  - /fleurInput/output/plotting/plot/@grid
+  gridpoints:
+  - /fleurInput/atomGroups/atomGroup/mtSphere/@gridPoints
+  - /fleurInput/atomSpecies/species/mtSphere/@gridPoints
+  init_mom:
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/exc/@init_mom
+  - /fleurInput/atomSpecies/species/ldaHIA/exc/@init_mom
+  init_occ:
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/@init_occ
+  - /fleurInput/atomSpecies/species/ldaHIA/@init_occ
+  j:
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/@J
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/exc/@J
+  - /fleurInput/atomGroups/atomGroup/ldaU/@J
+  - /fleurInput/atomSpecies/species/ldaHIA/@J
+  - /fleurInput/atomSpecies/species/ldaHIA/exc/@J
+  - /fleurInput/atomSpecies/species/ldaU/@J
+  - /fleurInput/atomSpecies/species/wannierproj/@j
+  k_resolved:
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/@k_resolved
+  - /fleurInput/atomSpecies/species/greensfCalculation/@k_resolved
+  key:
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/addArg/@key
+  - /fleurInput/atomSpecies/species/ldaHIA/addArg/@key
+  kkintgrcutoff:
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/@kkintgrCutoff
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/@kkintgrCutoff
+  - /fleurInput/atomGroups/atomGroup/torqueCalculation/@kkintgrCutoff
+  - /fleurInput/atomSpecies/species/greensfCalculation/@kkintgrCutoff
+  - /fleurInput/atomSpecies/species/ldaHIA/@kkintgrCutoff
+  - /fleurInput/atomSpecies/species/torqueCalculation/@kkintgrCutoff
+  kpoint:
+  - /fleurInput/cell/bzIntegration/kPointLists/kPointList/kPoint
+  l:
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/@l
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/cFCoeff/@l
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/exc/@l
+  - /fleurInput/atomGroups/atomGroup/ldaU/@l
+  - /fleurInput/atomGroups/atomGroup/lo/@l
+  - /fleurInput/atomSpecies/species/ldaHIA/@l
+  - /fleurInput/atomSpecies/species/ldaHIA/cFCoeff/@l
+  - /fleurInput/atomSpecies/species/ldaHIA/exc/@l
+  - /fleurInput/atomSpecies/species/ldaOPC/@l
+  - /fleurInput/atomSpecies/species/ldaU/@l
+  - /fleurInput/atomSpecies/species/lo/@l
+  - /fleurInput/atomSpecies/species/wannierproj/@l
+  l_amf:
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/@l_amf
+  - /fleurInput/atomGroups/atomGroup/ldaU/@l_amf
+  - /fleurInput/atomSpecies/species/ldaHIA/@l_amf
+  - /fleurInput/atomSpecies/species/ldaU/@l_amf
+  l_constrained:
+  - /fleurInput/atomGroups/atomGroup/nocoParams/@l_constrained
+  - /fleurInput/atomSpecies/species/nocoParams/@l_constrained
+  l_fermi:
+  - /fleurInput/calculationSetup/greensFunction/contourDOS/@l_fermi
+  l_fixedmoment:
+  - /fleurInput/atomGroups/atomGroup/nocoParams/@l_fixedMoment
+  - /fleurInput/atomSpecies/species/nocoParams/@l_fixedMoment
+  l_magn:
+  - /fleurInput/atomGroups/atomGroup/nocoParams/@l_magn
+  - /fleurInput/atomSpecies/species/nocoParams/@l_magn
+  l_mtnocopot:
+  - /fleurInput/atomGroups/atomGroup/nocoParams/@l_mtNocoPot
+  - /fleurInput/atomSpecies/species/nocoParams/@l_mtNocoPot
+  l_relaxsqa:
+  - /fleurInput/atomGroups/atomGroup/nocoParams/@l_relaxSQA
+  - /fleurInput/atomSpecies/species/nocoParams/@l_relaxSQA
+  l_sphavg:
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/@l_sphavg
+  - /fleurInput/atomSpecies/species/greensfCalculation/@l_sphavg
+  label:
+  - /fleurInput/atomGroups/atomGroup/absPos/@label
+  - /fleurInput/atomGroups/atomGroup/filmPos/@label
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/@label
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/@label
+  - /fleurInput/atomGroups/atomGroup/relPos/@label
+  - /fleurInput/atomGroups/atomGroup/torqueCalculation/@label
+  - /fleurInput/atomSpecies/species/greensfCalculation/@label
+  - /fleurInput/atomSpecies/species/ldaHIA/@label
+  - /fleurInput/atomSpecies/species/torqueCalculation/@label
+  - /fleurInput/calculationSetup/greensFunction/contourDOS/@label
+  - /fleurInput/calculationSetup/greensFunction/contourRectangle/@label
+  - /fleurInput/calculationSetup/greensFunction/contourSemicircle/@label
+  - /fleurInput/cell/bzIntegration/kPointLists/kPointList/kPoint/@label
+  layer:
+  - /fleurInput/output/vacuumDOS/layer
+  lcutm:
+  - /fleurInput/atomSpecies/species/prodBasis/@lcutm
+  lcutwf:
+  - /fleurInput/atomSpecies/species/prodBasis/@lcutwf
+  lda:
+  - /fleurInput/atomSpecies/species/special/@lda
+  listname:
+  - /fleurInput/output/wannierlib/interpolation/domain/@listName
+  lmax:
+  - /fleurInput/atomGroups/atomGroup/atomicCutoffs/@lmax
+  - /fleurInput/atomSpecies/species/atomicCutoffs/@lmax
+  lmaxapw:
+  - /fleurInput/atomGroups/atomGroup/atomicCutoffs/@lmaxAPW
+  - /fleurInput/atomSpecies/species/atomicCutoffs/@lmaxAPW
+  lnonsphr:
+  - /fleurInput/atomGroups/atomGroup/atomicCutoffs/@lnonsphr
+  - /fleurInput/atomSpecies/species/atomicCutoffs/@lnonsphr
+  logincrement:
+  - /fleurInput/atomGroups/atomGroup/mtSphere/@logIncrement
+  - /fleurInput/atomSpecies/species/mtSphere/@logIncrement
+  m:
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/cFCoeff/@m
+  - /fleurInput/atomGroups/atomGroup/nocoParams/@M
+  - /fleurInput/atomSpecies/species/ldaHIA/cFCoeff/@m
+  - /fleurInput/atomSpecies/species/nocoParams/@M
+  - /fleurInput/atomSpecies/species/wannierproj/@m
+  magfield:
+  - /fleurInput/atomGroups/atomGroup/@magField
+  magmom:
+  - /fleurInput/atomGroups/atomGroup/modInitDen/@magMom
+  - /fleurInput/atomSpecies/species/modInitDen/@magMom
+  magneticshells:
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/@magneticShells
+  - /fleurInput/atomSpecies/species/greensfCalculation/@magneticShells
+  mj:
+  - /fleurInput/atomSpecies/species/wannierproj/@mj
+  n:
+  - /fleurInput/atomGroups/atomGroup/lo/@n
+  - /fleurInput/atomSpecies/species/ldaOPC/@n
+  - /fleurInput/atomSpecies/species/lo/@n
+  - /fleurInput/calculationSetup/greensFunction/contourDOS/@n
+  - /fleurInput/calculationSetup/greensFunction/contourSemicircle/@n
+  n1:
+  - /fleurInput/calculationSetup/greensFunction/contourRectangle/@n1
+  n2:
+  - /fleurInput/calculationSetup/greensFunction/contourRectangle/@n2
+  n3:
+  - /fleurInput/calculationSetup/greensFunction/contourRectangle/@n3
+  name:
+  - /fleurInput/atomSpecies/species/@name
+  - /fleurInput/cell/bzIntegration/kPointLists/kPointList/@name
+  - /fleurInput/constants/constant/@name
+  nkq_pairs:
+  - /fleurInput/cell/bzIntegration/kPointLists/kPointList/@nkq_pairs
+  nmatsub:
+  - /fleurInput/calculationSetup/greensFunction/contourRectangle/@nmatsub
+  nonspinpolbasis:
+  - /fleurInput/atomSpecies/species/special/@nonSpinPolBasis
+  nshells:
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/@nshells
+  - /fleurInput/atomSpecies/species/greensfCalculation/@nshells
+  nx:
+  - /fleurInput/cell/bzIntegration/kPointLists/kPointList/@nx
+  ny:
+  - /fleurInput/cell/bzIntegration/kPointLists/kPointList/@ny
+  nz:
+  - /fleurInput/cell/bzIntegration/kPointLists/kPointList/@nz
+  onlymt:
+  - /fleurInput/output/plotting/plot/@onlyMT
+  orbcomprot:
+  - /fleurInput/atomGroups/atomGroup/orbcomprot
+  otheratom:
+  - /fleurInput/ldaV/ldaVRegion/ldaVPair/@otherAtom
+  otheratoml:
+  - /fleurInput/ldaV/ldaVRegion/@otherAtomL
+  p:
+  - /fleurInput/atomGroups/atomGroup/energyParameters/@p
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/diagElements/@p
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/matrixElements/p
+  - /fleurInput/atomGroups/atomGroup/torqueCalculation/greensfElements/p
+  - /fleurInput/atomSpecies/species/energyParameters/@p
+  - /fleurInput/atomSpecies/species/greensfCalculation/diagElements/@p
+  - /fleurInput/atomSpecies/species/greensfCalculation/matrixElements/p
+  - /fleurInput/atomSpecies/species/torqueCalculation/greensfElements/p
+  phi:
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/@phi
+  - /fleurInput/atomGroups/atomGroup/ldaU/@phi
+  - /fleurInput/atomSpecies/species/ldaHIA/@phi
+  - /fleurInput/atomSpecies/species/ldaU/@phi
+  - /fleurInput/atomSpecies/species/wannierproj/@phi
+  posforce:
+  - /fleurInput/relaxation/relaxation-history/step/posforce
+  potential:
+  - /fleurInput/atomGroups/atomGroup/cFCoeffs/@potential
+  q:
+  - /fleurInput/forceTheorem/DMI/qVectors/q
+  - /fleurInput/forceTheorem/Jij/qVectors/q
+  - /fleurInput/forceTheorem/spinSpiralDispersion/q
+  - /fleurInput/output/dfpt/bfield/qVectors/q
+  - /fleurInput/output/dfpt/phonon/qVectors/q
+  radius:
+  - /fleurInput/atomGroups/atomGroup/mtSphere/@radius
+  - /fleurInput/atomSpecies/species/mtSphere/@radius
+  refatom:
+  - /fleurInput/ldaV/ldaVRegion/@refAtom
+  refatoml:
+  - /fleurInput/ldaV/ldaVRegion/@refAtomL
+  refinementpoints:
+  - /fleurInput/output/wannierlib/interpolation/domain/@refinementPoints
+  regio:
+  - /fleurInput/atomSpecies/species/wannierproj/@regio
+  relaxxyz:
+  - /fleurInput/atomGroups/atomGroup/force/@relaxXYZ
+  - /fleurInput/atomSpecies/species/force/@relaxXYZ
+  relpos:
+  - /fleurInput/atomGroups/atomGroup/relPos
+  remove4f:
+  - /fleurInput/atomGroups/atomGroup/cFCoeffs/@remove4f
+  row-1:
+  - /fleurInput/cell/symmetryOperations/symOp/row-1
+  row-2:
+  - /fleurInput/cell/symmetryOperations/symOp/row-2
+  row-3:
+  - /fleurInput/cell/symmetryOperations/symOp/row-3
+  rwf:
+  - /fleurInput/atomSpecies/species/wannierproj/@rwf
+  s:
+  - /fleurInput/atomGroups/atomGroup/energyParameters/@s
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/diagElements/@s
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/matrixElements/s
+  - /fleurInput/atomGroups/atomGroup/torqueCalculation/greensfElements/s
+  - /fleurInput/atomSpecies/species/energyParameters/@s
+  - /fleurInput/atomSpecies/species/greensfCalculation/diagElements/@s
+  - /fleurInput/atomSpecies/species/greensfCalculation/matrixElements/s
+  - /fleurInput/atomSpecies/species/torqueCalculation/greensfElements/s
+  select:
+  - /fleurInput/atomSpecies/species/prodBasis/@select
+  shape:
+  - /fleurInput/calculationSetup/fields/shape
+  shellelement:
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/@shellElement
+  - /fleurInput/atomSpecies/species/greensfCalculation/@shellElement
+  shiftx:
+  - /fleurInput/atomSpecies/species/wannierproj/@shiftX
+  - /fleurInput/ldaV/ldaVRegion/ldaVPair/@shiftX
+  shifty:
+  - /fleurInput/atomSpecies/species/wannierproj/@shiftY
+  - /fleurInput/ldaV/ldaVRegion/ldaVPair/@shiftY
+  shiftz:
+  - /fleurInput/atomSpecies/species/wannierproj/@shiftZ
+  - /fleurInput/ldaV/ldaVRegion/ldaVPair/@shiftZ
+  sigma:
+  - /fleurInput/calculationSetup/greensFunction/contourDOS/@sigma
+  - /fleurInput/calculationSetup/greensFunction/contourRectangle/@sigma
+  socscale:
+  - /fleurInput/atomSpecies/species/special/@socscale
+  species:
+  - /fleurInput/atomGroups/atomGroup/@species
+  spin:
+  - /fleurInput/atomSpecies/species/wannierproj/@spin
+  spindown:
+  - /fleurInput/atomSpecies/species/electronConfig/stateOccupation/@spinDown
+  - /fleurInput/cell/filmLattice/vacuumEnergyParameters/@spinDown
+  spinup:
+  - /fleurInput/atomSpecies/species/electronConfig/stateOccupation/@spinUp
+  - /fleurInput/cell/filmLattice/vacuumEnergyParameters/@spinUp
+  startfromshell:
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/@startFromShell
+  - /fleurInput/atomSpecies/species/greensfCalculation/@startFromShell
+  state:
+  - /fleurInput/atomSpecies/species/electronConfig/stateOccupation/@state
+  suffix:
+  - /fleurInput/output/wannierlib/interpolation/domain/@suffix
+  theta:
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/@theta
+  - /fleurInput/atomGroups/atomGroup/ldaU/@theta
+  - /fleurInput/atomSpecies/species/ldaHIA/@theta
+  - /fleurInput/atomSpecies/species/ldaU/@theta
+  - /fleurInput/atomSpecies/species/wannierproj/@theta
+  twod:
+  - /fleurInput/output/plotting/plot/@TwoD
+  type:
+  - /fleurInput/atomGroups/atomGroup/lo/@type
+  - /fleurInput/atomSpecies/species/lo/@type
+  - /fleurInput/cell/bzIntegration/kPointLists/kPointList/@type
+  typemt:
+  - /fleurInput/output/plotting/plot/@typeMT
+  u:
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/@U
+  - /fleurInput/atomGroups/atomGroup/ldaU/@U
+  - /fleurInput/atomSpecies/species/ldaHIA/@U
+  - /fleurInput/atomSpecies/species/ldaU/@U
+  v:
+  - /fleurInput/ldaV/ldaVRegion/@V
+  vacuum:
+  - /fleurInput/cell/filmLattice/vacuumEnergyParameters/@vacuum
+  valenceconfig:
+  - /fleurInput/atomSpecies/species/electronConfig/valenceConfig
+  value:
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/addArg/@value
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/cFCoeff/@value
+  - /fleurInput/atomSpecies/species/ldaHIA/addArg/@value
+  - /fleurInput/atomSpecies/species/ldaHIA/cFCoeff/@value
+  - /fleurInput/constants/constant/@value
+  vca_charge:
+  - /fleurInput/atomSpecies/species/special/@vca_charge
+  vcaaddcharge:
+  - /fleurInput/atomGroups/atomGroup/@vcaAddCharge
+  vec1:
+  - /fleurInput/output/plotting/plot/@vec1
+  vec2:
+  - /fleurInput/output/plotting/plot/@vec2
+  vec3:
+  - /fleurInput/output/plotting/plot/@vec3
+  vecfield:
+  - /fleurInput/output/plotting/plot/@vecField
+  weight:
+  - /fleurInput/atomSpecies/species/wannierproj/@weight
+  - /fleurInput/cell/bzIntegration/kPointLists/kPointList/kPoint/@weight
+  zero:
+  - /fleurInput/output/plotting/plot/@zero
+  zona:
+  - /fleurInput/atomSpecies/species/wannierproj/@zona
+root_tag: fleurInput
+tag_info:
+  /fleurInput:
+    attribs: !!set
+      fleurInputVersion: null
+    complex: !!set
+      atomGroups: null
+      atomSpecies: null
+      calculationSetup: null
+      cell: null
+      constants: null
+      forceTheorem: null
+      ldaV: null
+      output: null
+      relaxation: null
+    name: fleurInput
+    optional: !!set
+      comment: null
+      constants: null
+      forceTheorem: null
+      ldaV: null
+      output: null
+      relaxation: null
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set
+      comment: null
+    text: !!set
+      comment: null
+  /fleurInput/atomGroups:
+    attribs: !!set {}
+    complex: !!set
+      atomGroup: null
+    name: atomGroups
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - atomGroup
+    several: !!set
+      atomGroup: null
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup:
+    attribs: !!set
+      magField: null
+      species: null
+      vcaAddCharge: null
+    complex: !!set
+      greensfCalculation: null
+      ldaHIA: null
+      torqueCalculation: null
+    name: atomGroup
+    optional: !!set
+      atomicCutoffs: null
+      cFCoeffs: null
+      energyParameters: null
+      force: null
+      greensfCalculation: null
+      ldaHIA: null
+      ldaU: null
+      lo: null
+      modInitDen: null
+      mtSphere: null
+      nocoParams: null
+      orbcomprot: null
+      torqueCalculation: null
+    optional_attribs:
+      magfield: null
+      vcaaddcharge: null
+    order:
+    - relPos
+    - absPos
+    - filmPos
+    - mtSphere
+    - atomicCutoffs
+    - energyParameters
+    - force
+    - nocoParams
+    - modInitDen
+    - ldaU
+    - ldaHIA
+    - greensfCalculation
+    - torqueCalculation
+    - lo
+    - orbcomprot
+    - cFCoeffs
+    several: !!set
+      absPos: null
+      filmPos: null
+      greensfCalculation: null
+      ldaHIA: null
+      ldaU: null
+      lo: null
+      relPos: null
+    simple: !!set
+      absPos: null
+      atomicCutoffs: null
+      cFCoeffs: null
+      energyParameters: null
+      filmPos: null
+      force: null
+      ldaU: null
+      lo: null
+      modInitDen: null
+      mtSphere: null
+      nocoParams: null
+      orbcomprot: null
+      relPos: null
+    text: !!set
+      absPos: null
+      filmPos: null
+      orbcomprot: null
+      relPos: null
+  /fleurInput/atomGroups/atomGroup/absPos:
+    attribs: !!set
+      alignToSpin: null
+      alpha: null
+      banddos: null
+      beta: null
+      gamma: null
+      label: null
+    complex: !!set {}
+    name: absPos
+    optional: !!set {}
+    optional_attribs:
+      aligntospin: F
+      alpha: null
+      banddos: null
+      beta: null
+      gamma: null
+      label: ' '
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/atomicCutoffs:
+    attribs: !!set
+      lmax: null
+      lmaxAPW: null
+      lnonsphr: null
+    complex: !!set {}
+    name: atomicCutoffs
+    optional: !!set {}
+    optional_attribs:
+      lmaxapw: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/cFCoeffs:
+    attribs: !!set
+      chargeDensity: null
+      potential: null
+      remove4f: null
+    complex: !!set {}
+    name: cFCoeffs
+    optional: !!set {}
+    optional_attribs:
+      remove4f: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/energyParameters:
+    attribs: !!set
+      d: null
+      f: null
+      p: null
+      s: null
+    complex: !!set {}
+    name: energyParameters
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/filmPos:
+    attribs: !!set
+      alignToSpin: null
+      alpha: null
+      banddos: null
+      beta: null
+      gamma: null
+      label: null
+    complex: !!set {}
+    name: filmPos
+    optional: !!set {}
+    optional_attribs:
+      aligntospin: F
+      alpha: null
+      banddos: null
+      beta: null
+      gamma: null
+      label: ' '
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/force:
+    attribs: !!set
+      calculate: null
+      relaxXYZ: null
+    complex: !!set {}
+    name: force
+    optional: !!set {}
+    optional_attribs:
+      relaxxyz: TTT
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/greensfCalculation:
+    attribs: !!set
+      k_resolved: null
+      kkintgrCutoff: null
+      l_sphavg: null
+      label: null
+      magneticShells: null
+      nshells: null
+      shellElement: null
+      startFromShell: null
+    complex: !!set
+      matrixElements: null
+    name: greensfCalculation
+    optional: !!set {}
+    optional_attribs:
+      k_resolved: F
+      kkintgrcutoff: calc
+      label: default
+      magneticshells: T
+      nshells: '0'
+      shellelement: all
+      startfromshell: '0'
+    order:
+    - matrixElements
+    - diagElements
+    several: !!set {}
+    simple: !!set
+      diagElements: null
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/greensfCalculation/diagElements:
+    attribs: !!set
+      d: null
+      f: null
+      p: null
+      s: null
+    complex: !!set {}
+    name: diagElements
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/greensfCalculation/matrixElements:
+    attribs: !!set {}
+    complex: !!set {}
+    name: matrixElements
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - s
+    - p
+    - d
+    - f
+    several: !!set {}
+    simple: !!set
+      d: null
+      f: null
+      p: null
+      s: null
+    text: !!set
+      d: null
+      f: null
+      p: null
+      s: null
+  /fleurInput/atomGroups/atomGroup/ldaHIA:
+    attribs: !!set
+      J: null
+      U: null
+      init_occ: null
+      kkintgrCutoff: null
+      l: null
+      l_amf: null
+      label: null
+      phi: null
+      theta: null
+    complex: !!set {}
+    name: ldaHIA
+    optional: !!set
+      addArg: null
+      cFCoeff: null
+      exc: null
+    optional_attribs:
+      init_occ: calc
+      kkintgrcutoff: calc
+      label: default
+      phi: '0.0'
+      theta: '0.0'
+    order:
+    - exc
+    - cFCoeff
+    - addArg
+    several: !!set
+      addArg: null
+      cFCoeff: null
+      exc: null
+    simple: !!set
+      addArg: null
+      cFCoeff: null
+      exc: null
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/ldaHIA/addArg:
+    attribs: !!set
+      key: null
+      value: null
+    complex: !!set {}
+    name: addArg
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/ldaHIA/cFCoeff:
+    attribs: !!set
+      l: null
+      m: null
+      value: null
+    complex: !!set {}
+    name: cFCoeff
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/ldaHIA/exc:
+    attribs: !!set
+      J: null
+      init_mom: null
+      l: null
+    complex: !!set {}
+    name: exc
+    optional: !!set {}
+    optional_attribs:
+      init_mom: calc
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/ldaU:
+    attribs: !!set
+      J: null
+      U: null
+      l: null
+      l_amf: null
+      phi: null
+      theta: null
+    complex: !!set {}
+    name: ldaU
+    optional: !!set {}
+    optional_attribs:
+      phi: '0.0'
+      theta: '0.0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/lo:
+    attribs: !!set
+      eDeriv: null
+      l: null
+      n: null
+      type: null
+    complex: !!set {}
+    name: lo
+    optional: !!set {}
+    optional_attribs:
+      ederiv: '0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/modInitDen:
+    attribs: !!set
+      flipSpinPhi: null
+      flipSpinScale: null
+      flipSpinTheta: null
+      magMom: null
+    complex: !!set {}
+    name: modInitDen
+    optional: !!set {}
+    optional_attribs:
+      flipspinphi: '0.0'
+      flipspinscale: F
+      flipspintheta: '0.0'
+      magmom: '0.0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/mtSphere:
+    attribs: !!set
+      gridPoints: null
+      logIncrement: null
+      radius: null
+    complex: !!set {}
+    name: mtSphere
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/nocoParams:
+    attribs: !!set
+      M: null
+      alpha: null
+      b_cons_x: null
+      b_cons_y: null
+      beta: null
+      l_constrained: null
+      l_fixedMoment: null
+      l_magn: null
+      l_mtNocoPot: null
+      l_relaxSQA: null
+    complex: !!set {}
+    name: nocoParams
+    optional: !!set {}
+    optional_attribs:
+      alpha: '0.0'
+      b_cons_x: null
+      b_cons_y: null
+      beta: '0.0'
+      l_constrained: null
+      l_fixedmoment: null
+      l_magn: F
+      l_mtnocopot: null
+      l_relaxsqa: null
+      m: '0.0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/relPos:
+    attribs: !!set
+      alignToSpin: null
+      alpha: null
+      banddos: null
+      beta: null
+      gamma: null
+      label: null
+    complex: !!set {}
+    name: relPos
+    optional: !!set {}
+    optional_attribs:
+      aligntospin: F
+      alpha: null
+      banddos: null
+      beta: null
+      gamma: null
+      label: ' '
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/torqueCalculation:
+    attribs: !!set
+      kkintgrCutoff: null
+      label: null
+    complex: !!set
+      greensfElements: null
+    name: torqueCalculation
+    optional: !!set {}
+    optional_attribs:
+      kkintgrcutoff: calc
+      label: default
+    order:
+    - greensfElements
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomGroups/atomGroup/torqueCalculation/greensfElements:
+    attribs: !!set {}
+    complex: !!set {}
+    name: greensfElements
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - s
+    - p
+    - d
+    - f
+    several: !!set {}
+    simple: !!set
+      d: null
+      f: null
+      p: null
+      s: null
+    text: !!set
+      d: null
+      f: null
+      p: null
+      s: null
+  /fleurInput/atomSpecies:
+    attribs: !!set {}
+    complex: !!set
+      species: null
+    name: atomSpecies
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - species
+    several: !!set
+      species: null
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species:
+    attribs: !!set
+      atomicNumber: null
+      element: null
+      name: null
+    complex: !!set
+      electronConfig: null
+      greensfCalculation: null
+      ldaHIA: null
+      torqueCalculation: null
+    name: species
+    optional: !!set
+      energyParameters: null
+      force: null
+      greensfCalculation: null
+      ldaHIA: null
+      ldaOPC: null
+      ldaU: null
+      lo: null
+      modInitDen: null
+      nocoParams: null
+      prodBasis: null
+      special: null
+      torqueCalculation: null
+      wannierproj: null
+    optional_attribs:
+      element: null
+    order:
+    - mtSphere
+    - atomicCutoffs
+    - electronConfig
+    - energyParameters
+    - prodBasis
+    - special
+    - force
+    - nocoParams
+    - modInitDen
+    - ldaOPC
+    - ldaU
+    - ldaHIA
+    - greensfCalculation
+    - torqueCalculation
+    - lo
+    - wannierproj
+    several: !!set
+      greensfCalculation: null
+      ldaHIA: null
+      ldaOPC: null
+      ldaU: null
+      lo: null
+      wannierproj: null
+    simple: !!set
+      atomicCutoffs: null
+      energyParameters: null
+      force: null
+      ldaOPC: null
+      ldaU: null
+      lo: null
+      modInitDen: null
+      mtSphere: null
+      nocoParams: null
+      prodBasis: null
+      special: null
+      wannierproj: null
+    text: !!set {}
+  /fleurInput/atomSpecies/species/atomicCutoffs:
+    attribs: !!set
+      lmax: null
+      lmaxAPW: null
+      lnonsphr: null
+    complex: !!set {}
+    name: atomicCutoffs
+    optional: !!set {}
+    optional_attribs:
+      lmaxapw: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/electronConfig:
+    attribs: !!set
+      flipSpins: null
+    complex: !!set {}
+    name: electronConfig
+    optional: !!set
+      stateOccupation: null
+      valenceConfig: null
+    optional_attribs:
+      flipspins: F
+    order:
+    - coreConfig
+    - valenceConfig
+    - stateOccupation
+    several: !!set
+      stateOccupation: null
+    simple: !!set
+      coreConfig: null
+      stateOccupation: null
+      valenceConfig: null
+    text: !!set
+      coreConfig: null
+      valenceConfig: null
+  /fleurInput/atomSpecies/species/electronConfig/stateOccupation:
+    attribs: !!set
+      spinDown: null
+      spinUp: null
+      state: null
+    complex: !!set {}
+    name: stateOccupation
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/energyParameters:
+    attribs: !!set
+      d: null
+      f: null
+      p: null
+      s: null
+    complex: !!set {}
+    name: energyParameters
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/force:
+    attribs: !!set
+      calculate: null
+      relaxXYZ: null
+    complex: !!set {}
+    name: force
+    optional: !!set {}
+    optional_attribs:
+      relaxxyz: TTT
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/greensfCalculation:
+    attribs: !!set
+      k_resolved: null
+      kkintgrCutoff: null
+      l_sphavg: null
+      label: null
+      magneticShells: null
+      nshells: null
+      shellElement: null
+      startFromShell: null
+    complex: !!set
+      matrixElements: null
+    name: greensfCalculation
+    optional: !!set {}
+    optional_attribs:
+      k_resolved: F
+      kkintgrcutoff: calc
+      label: default
+      magneticshells: T
+      nshells: '0'
+      shellelement: all
+      startfromshell: '0'
+    order:
+    - matrixElements
+    - diagElements
+    several: !!set {}
+    simple: !!set
+      diagElements: null
+    text: !!set {}
+  /fleurInput/atomSpecies/species/greensfCalculation/diagElements:
+    attribs: !!set
+      d: null
+      f: null
+      p: null
+      s: null
+    complex: !!set {}
+    name: diagElements
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/greensfCalculation/matrixElements:
+    attribs: !!set {}
+    complex: !!set {}
+    name: matrixElements
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - s
+    - p
+    - d
+    - f
+    several: !!set {}
+    simple: !!set
+      d: null
+      f: null
+      p: null
+      s: null
+    text: !!set
+      d: null
+      f: null
+      p: null
+      s: null
+  /fleurInput/atomSpecies/species/ldaHIA:
+    attribs: !!set
+      J: null
+      U: null
+      init_occ: null
+      kkintgrCutoff: null
+      l: null
+      l_amf: null
+      label: null
+      phi: null
+      theta: null
+    complex: !!set {}
+    name: ldaHIA
+    optional: !!set
+      addArg: null
+      cFCoeff: null
+      exc: null
+    optional_attribs:
+      init_occ: calc
+      kkintgrcutoff: calc
+      label: default
+      phi: '0.0'
+      theta: '0.0'
+    order:
+    - exc
+    - cFCoeff
+    - addArg
+    several: !!set
+      addArg: null
+      cFCoeff: null
+      exc: null
+    simple: !!set
+      addArg: null
+      cFCoeff: null
+      exc: null
+    text: !!set {}
+  /fleurInput/atomSpecies/species/ldaHIA/addArg:
+    attribs: !!set
+      key: null
+      value: null
+    complex: !!set {}
+    name: addArg
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/ldaHIA/cFCoeff:
+    attribs: !!set
+      l: null
+      m: null
+      value: null
+    complex: !!set {}
+    name: cFCoeff
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/ldaHIA/exc:
+    attribs: !!set
+      J: null
+      init_mom: null
+      l: null
+    complex: !!set {}
+    name: exc
+    optional: !!set {}
+    optional_attribs:
+      init_mom: calc
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/ldaOPC:
+    attribs: !!set
+      l: null
+      n: null
+    complex: !!set {}
+    name: ldaOPC
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/ldaU:
+    attribs: !!set
+      J: null
+      U: null
+      l: null
+      l_amf: null
+      phi: null
+      theta: null
+    complex: !!set {}
+    name: ldaU
+    optional: !!set {}
+    optional_attribs:
+      phi: '0.0'
+      theta: '0.0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/lo:
+    attribs: !!set
+      eDeriv: null
+      l: null
+      n: null
+      type: null
+    complex: !!set {}
+    name: lo
+    optional: !!set {}
+    optional_attribs:
+      ederiv: '0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/modInitDen:
+    attribs: !!set
+      flipSpinPhi: null
+      flipSpinScale: null
+      flipSpinTheta: null
+      magMom: null
+    complex: !!set {}
+    name: modInitDen
+    optional: !!set {}
+    optional_attribs:
+      flipspinphi: '0.0'
+      flipspinscale: F
+      flipspintheta: '0.0'
+      magmom: '0.0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/mtSphere:
+    attribs: !!set
+      gridPoints: null
+      logIncrement: null
+      radius: null
+    complex: !!set {}
+    name: mtSphere
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/nocoParams:
+    attribs: !!set
+      M: null
+      alpha: null
+      b_cons_x: null
+      b_cons_y: null
+      beta: null
+      l_constrained: null
+      l_fixedMoment: null
+      l_magn: null
+      l_mtNocoPot: null
+      l_relaxSQA: null
+    complex: !!set {}
+    name: nocoParams
+    optional: !!set {}
+    optional_attribs:
+      alpha: '0.0'
+      b_cons_x: null
+      b_cons_y: null
+      beta: '0.0'
+      l_constrained: null
+      l_fixedmoment: null
+      l_magn: F
+      l_mtnocopot: null
+      l_relaxsqa: null
+      m: '0.0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/prodBasis:
+    attribs: !!set
+      lcutm: null
+      lcutwf: null
+      select: null
+    complex: !!set {}
+    name: prodBasis
+    optional: !!set {}
+    optional_attribs:
+      select: 4 0 4 2
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/special:
+    attribs: !!set
+      b_field_mt: null
+      lda: null
+      nonSpinPolBasis: null
+      socscale: null
+      vca_charge: null
+    complex: !!set {}
+    name: special
+    optional: !!set {}
+    optional_attribs:
+      b_field_mt: '0.0'
+      lda: F
+      nonspinpolbasis: F
+      socscale: '1.0'
+      vca_charge: '0.0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/torqueCalculation:
+    attribs: !!set
+      kkintgrCutoff: null
+      label: null
+    complex: !!set
+      greensfElements: null
+    name: torqueCalculation
+    optional: !!set {}
+    optional_attribs:
+      kkintgrcutoff: calc
+      label: default
+    order:
+    - greensfElements
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/atomSpecies/species/torqueCalculation/greensfElements:
+    attribs: !!set {}
+    complex: !!set {}
+    name: greensfElements
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - s
+    - p
+    - d
+    - f
+    several: !!set {}
+    simple: !!set
+      d: null
+      f: null
+      p: null
+      s: null
+    text: !!set
+      d: null
+      f: null
+      p: null
+      s: null
+  /fleurInput/atomSpecies/species/wannierproj:
+    attribs: !!set
+      alpha: null
+      beta: null
+      gamma: null
+      j: null
+      l: null
+      m: null
+      mj: null
+      phi: null
+      regio: null
+      rwf: null
+      shiftX: null
+      shiftY: null
+      shiftZ: null
+      spin: null
+      theta: null
+      weight: null
+      zona: null
+    complex: !!set {}
+    name: wannierproj
+    optional: !!set {}
+    optional_attribs:
+      alpha: null
+      beta: null
+      gamma: null
+      j: null
+      mj: null
+      phi: null
+      regio: null
+      rwf: null
+      shiftx: null
+      shifty: null
+      shiftz: null
+      spin: null
+      theta: null
+      weight: null
+      zona: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup:
+    attribs: !!set {}
+    complex: !!set
+      fields: null
+      greensFunction: null
+      magnetism: null
+      xcFunctional: null
+    name: calculationSetup
+    optional: !!set
+      expertModes: null
+      fields: null
+      geometryOptimization: null
+      greensFunction: null
+      ldaHIA: null
+      ldaU: null
+      prodBasis: null
+      rdmft: null
+      soc: null
+      spinSpiralQPointMesh: null
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set
+      coreElectrons: null
+      cutoffs: null
+      expertModes: null
+      geometryOptimization: null
+      ldaHIA: null
+      ldaU: null
+      prodBasis: null
+      rdmft: null
+      scfLoop: null
+      soc: null
+      spinSpiralQPointMesh: null
+    text: !!set {}
+  /fleurInput/calculationSetup/coreElectrons:
+    attribs: !!set
+      coretail_lmax: null
+      ctail: null
+      frcor: null
+      kcrel: null
+      l_core_confpot: null
+    complex: !!set {}
+    name: coreElectrons
+    optional: !!set {}
+    optional_attribs:
+      coretail_lmax: '0'
+      frcor: F
+      kcrel: '0'
+      l_core_confpot: T
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/cutoffs:
+    attribs: !!set
+      Gmax: null
+      GmaxXC: null
+      Gmaxz: null
+      Kmax: null
+      numbands: null
+    complex: !!set {}
+    name: cutoffs
+    optional: !!set {}
+    optional_attribs:
+      gmaxxc: '0.0'
+      gmaxz: '0.0'
+      numbands: '0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/expertModes:
+    attribs: !!set
+      eig66: null
+      gw: null
+      isec1: null
+      lpr: null
+      pot8: null
+      secvar: null
+      spex: null
+      vdW: null
+      vdW_tol: null
+      warp_factor: null
+    complex: !!set {}
+    name: expertModes
+    optional: !!set {}
+    optional_attribs:
+      eig66: F
+      gw: null
+      isec1: '99'
+      lpr: '0'
+      pot8: F
+      secvar: F
+      spex: null
+      vdw: NONE
+      vdw_tol: '0.0005'
+      warp_factor: '1.0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/fields:
+    attribs: !!set
+      autocomp: null
+      b_field: null
+      b_phi: null
+      b_theta: null
+      dirichlet: null
+      eV: null
+      plot_charge: null
+      plot_rho: null
+      sig_b_1: null
+      sig_b_2: null
+      zsigma: null
+    complex: !!set {}
+    name: fields
+    optional: !!set
+      shape: null
+    optional_attribs:
+      autocomp: T
+      b_field: '0.0'
+      b_phi: '0.0'
+      b_theta: '0.0'
+      dirichlet: F
+      ev: F
+      plot_charge: F
+      plot_rho: F
+      sig_b_1: '0.0'
+      sig_b_2: '0.0'
+      zsigma: '10.0'
+    order:
+    - shape
+    several: !!set
+      shape: null
+    simple: !!set
+      shape: null
+    text: !!set
+      shape: null
+  /fleurInput/calculationSetup/geometryOptimization:
+    attribs: !!set
+      epsdisp: null
+      epsforce: null
+      f_level: null
+      force_converged: null
+      forcealpha: null
+      forcemix: null
+      l_driftForce: null
+      l_f: null
+      qfix: null
+    complex: !!set {}
+    name: geometryOptimization
+    optional: !!set {}
+    optional_attribs:
+      epsdisp: '0.001'
+      epsforce: '0.001'
+      f_level: '-1'
+      force_converged: '0.00001'
+      forcealpha: '0'
+      forcemix: BFGS
+      l_driftforce: F
+      qfix: '0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/greensFunction:
+    attribs: !!set
+      intFullRadial: null
+      l_mperp: null
+      minCalcDistance: null
+      outputSphavg: null
+    complex: !!set {}
+    name: greensFunction
+    optional: !!set {}
+    optional_attribs:
+      intfullradial: F
+      l_mperp: F
+      mincalcdistance: '-1.0'
+      outputsphavg: F
+    order:
+    - realAxis
+    - contourRectangle
+    - contourSemicircle
+    - contourDOS
+    several: !!set
+      contourDOS: null
+      contourRectangle: null
+      contourSemicircle: null
+    simple: !!set
+      contourDOS: null
+      contourRectangle: null
+      contourSemicircle: null
+      realAxis: null
+    text: !!set {}
+  /fleurInput/calculationSetup/greensFunction/contourDOS:
+    attribs: !!set
+      analytical_cont: null
+      eb: null
+      et: null
+      l_fermi: null
+      label: null
+      n: null
+      sigma: null
+    complex: !!set {}
+    name: contourDOS
+    optional: !!set {}
+    optional_attribs:
+      label: default
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/greensFunction/contourRectangle:
+    attribs: !!set
+      eb: null
+      label: null
+      n1: null
+      n2: null
+      n3: null
+      nmatsub: null
+      sigma: null
+    complex: !!set {}
+    name: contourRectangle
+    optional: !!set {}
+    optional_attribs:
+      label: default
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/greensFunction/contourSemicircle:
+    attribs: !!set
+      alpha: null
+      eb: null
+      et: null
+      label: null
+      n: null
+    complex: !!set {}
+    name: contourSemicircle
+    optional: !!set {}
+    optional_attribs:
+      label: default
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/greensFunction/realAxis:
+    attribs: !!set
+      ellow: null
+      elup: null
+      ne: null
+      smearingEnergy: null
+      smearingTemperature: null
+    complex: !!set {}
+    name: realAxis
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/ldaHIA:
+    attribs: !!set
+      beta: null
+      dftspinpol: null
+      fullMatch: null
+      itmaxHubbard1: null
+      l_correctEtot: null
+      l_forceHIAiteration: null
+      l_nonsphDC: null
+      minmatDistance: null
+      minoccDistance: null
+      n_occpm: null
+    complex: !!set {}
+    name: ldaHIA
+    optional: !!set {}
+    optional_attribs:
+      beta: '100.0'
+      dftspinpol: F
+      fullmatch: T
+      l_correctetot: T
+      l_forcehiaiteration: F
+      l_nonsphdc: T
+      minmatdistance: '0.001'
+      minoccdistance: '0.01'
+      n_occpm: '2'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/ldaU:
+    attribs: !!set
+      l_adjEnpara: null
+      l_initialGuess: null
+      l_linMix: null
+      l_nonsphDC: null
+      l_spinoffd: null
+      mixParam: null
+      spinf: null
+    complex: !!set {}
+    name: ldaU
+    optional: !!set {}
+    optional_attribs:
+      l_adjenpara: F
+      l_initialguess: F
+      l_linmix: F
+      l_nonsphdc: F
+      l_spinoffd: F
+      mixparam: '0.05'
+      spinf: '1.00'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/magnetism:
+    attribs: !!set
+      fixed_moment: null
+      jspins: null
+      l_J: null
+      l_noco: null
+      l_onlyMtStDen: null
+      l_ss: null
+      lflip: null
+      swsp: null
+    complex: !!set {}
+    name: magnetism
+    optional: !!set
+      mtNocoParams: null
+      qsc: null
+      qss: null
+      sourceFreeMag: null
+    optional_attribs:
+      fixed_moment: null
+      l_j: F
+      l_noco: F
+      l_onlymtstden: F
+      l_ss: F
+      lflip: F
+      swsp: F
+    order: []
+    several: !!set {}
+    simple: !!set
+      mtNocoParams: null
+      qsc: null
+      qss: null
+      sourceFreeMag: null
+    text: !!set
+      qsc: null
+      qss: null
+  /fleurInput/calculationSetup/magnetism/mtNocoParams:
+    attribs: !!set
+      l_constrained: null
+      l_mperp: null
+      l_mtNocoPot: null
+      l_relaxSQA: null
+      mag_mixing_scheme: null
+      mix_RelaxWeightOffD: null
+      mix_constr: null
+    complex: !!set {}
+    name: mtNocoParams
+    optional: !!set {}
+    optional_attribs:
+      l_constrained: F
+      l_mperp: F
+      l_mtnocopot: F
+      l_relaxsqa: F
+      mag_mixing_scheme: '0'
+      mix_constr: '1.0'
+      mix_relaxweightoffd: '1.0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/magnetism/sourceFreeMag:
+    attribs: !!set
+      l_scaleMag: null
+      l_sourceFree: null
+      mag_scale: null
+    complex: !!set {}
+    name: sourceFreeMag
+    optional: !!set {}
+    optional_attribs:
+      l_scalemag: F
+      l_sourcefree: F
+      mag_scale: '1.0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/prodBasis:
+    attribs: !!set
+      bands: null
+      ewaldlambda: null
+      fftcut: null
+      gcutm: null
+      lexp: null
+      tolerance: null
+    complex: !!set {}
+    name: prodBasis
+    optional: !!set {}
+    optional_attribs:
+      ewaldlambda: '3'
+      fftcut: '1.0'
+      lexp: '16'
+      tolerance: '0.00001'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/rdmft:
+    attribs: !!set
+      functional: null
+      l_rdmft: null
+      occEps: null
+      statesAbove: null
+      statesBelow: null
+    complex: !!set {}
+    name: rdmft
+    optional: !!set {}
+    optional_attribs:
+      occeps: '0.00001'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/scfLoop:
+    attribs: !!set
+      alpha: null
+      imix: null
+      itmax: null
+      maxIterBroyd: null
+      maxTimeToStartIter: null
+      minDistance: null
+      precondParam: null
+      sdNocoIR: null
+      spinf: null
+    complex: !!set {}
+    name: scfLoop
+    optional: !!set {}
+    optional_attribs:
+      maxiterbroyd: '99'
+      maxtimetostartiter: null
+      mindistance: '0.0'
+      precondparam: '0.0'
+      sdnocoir: F
+      spinf: '2.0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/soc:
+    attribs: !!set
+      l_soc: null
+      'off': null
+      phi: null
+      soc66: null
+      spav: null
+      theta: null
+    complex: !!set {}
+    name: soc
+    optional: !!set {}
+    optional_attribs:
+      'off': F
+      soc66: T
+      spav: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/spinSpiralQPointMesh:
+    attribs: !!set
+      qx: null
+      qy: null
+      qz: null
+    complex: !!set {}
+    name: spinSpiralQPointMesh
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/xcFunctional:
+    attribs: !!set
+      BeckeJohnson: null
+      name: null
+      relativisticCorrections: null
+    complex: !!set {}
+    name: xcFunctional
+    optional: !!set
+      AuxGGA: null
+      LibXCID: null
+      LibXCName: null
+      ggaPrinting: null
+      xcParams: null
+    optional_attribs:
+      beckejohnson: F
+      relativisticcorrections: F
+    order:
+    - LibXCID
+    - LibXCName
+    - xcParams
+    - ggaPrinting
+    - AuxGGA
+    several: !!set {}
+    simple: !!set
+      AuxGGA: null
+      LibXCID: null
+      LibXCName: null
+      ggaPrinting: null
+      xcParams: null
+    text: !!set {}
+  /fleurInput/calculationSetup/xcFunctional/AuxGGA:
+    attribs: !!set
+      correlation: null
+      exchange: null
+    complex: !!set {}
+    name: AuxGGA
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/xcFunctional/LibXCID:
+    attribs: !!set
+      correlation: null
+      etot_correlation: null
+      etot_exchange: null
+      exchange: null
+    complex: !!set {}
+    name: LibXCID
+    optional: !!set {}
+    optional_attribs:
+      etot_correlation: null
+      etot_exchange: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/xcFunctional/LibXCName:
+    attribs: !!set
+      correlation: null
+      etot_correlation: null
+      etot_exchange: null
+      exchange: null
+    complex: !!set {}
+    name: LibXCName
+    optional: !!set {}
+    optional_attribs:
+      etot_correlation: null
+      etot_exchange: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/xcFunctional/ggaPrinting:
+    attribs: !!set
+      idsprs0: null
+      idsprsi: null
+      idsprsl: null
+      idsprsv: null
+      iggachk: null
+    complex: !!set {}
+    name: ggaPrinting
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/calculationSetup/xcFunctional/xcParams:
+    attribs: !!set
+      chng: null
+      idsprs: null
+      igrd: null
+      lwb: null
+      ndvgrd: null
+    complex: !!set {}
+    name: xcParams
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/cell:
+    attribs: !!set {}
+    complex: !!set
+      bulkLattice: null
+      bzIntegration: null
+      filmLattice: null
+      symmetryOperations: null
+    name: cell
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - bzIntegration
+    - symmetryOperations
+    - bulkLattice
+    - filmLattice
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/cell/bulkLattice:
+    attribs: !!set
+      scale: null
+    complex: !!set
+      bravaisMatrix: null
+    name: bulkLattice
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - bravaisMatrix
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/cell/bulkLattice/bravaisMatrix:
+    attribs: !!set {}
+    complex: !!set {}
+    name: bravaisMatrix
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - row-1
+    - row-2
+    - row-3
+    several: !!set {}
+    simple: !!set
+      row-1: null
+      row-2: null
+      row-3: null
+    text: !!set
+      row-1: null
+      row-2: null
+      row-3: null
+  /fleurInput/cell/bzIntegration:
+    attribs: !!set
+      charge_excited: null
+      charge_shift: null
+      fermiSmearingEnergy: null
+      fermiSmearingTemp: null
+      l_bloechl: null
+      mode: null
+      valenceElectrons: null
+    complex: !!set
+      kPointLists: null
+    name: bzIntegration
+    optional: !!set {}
+    optional_attribs:
+      charge_excited: '0.0'
+      charge_shift: '0.0'
+      fermismearingenergy: null
+      fermismearingtemp: null
+      l_bloechl: F
+      mode: hist
+      valenceelectrons: null
+    order:
+    - kPointListSelection
+    - kPointLists
+    several: !!set {}
+    simple: !!set
+      kPointListSelection: null
+    text: !!set {}
+  /fleurInput/cell/bzIntegration/kPointListSelection:
+    attribs: !!set
+      listName: null
+    complex: !!set {}
+    name: kPointListSelection
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/cell/bzIntegration/kPointLists:
+    attribs: !!set {}
+    complex: !!set
+      kPointList: null
+    name: kPointLists
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - kPointList
+    several: !!set
+      kPointList: null
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/cell/bzIntegration/kPointLists/kPointList:
+    attribs: !!set
+      count: null
+      name: null
+      nkq_pairs: null
+      nx: null
+      ny: null
+      nz: null
+      type: null
+    complex: !!set {}
+    name: kPointList
+    optional: !!set {}
+    optional_attribs:
+      count: null
+      nkq_pairs: null
+      nx: null
+      ny: null
+      nz: null
+      type: unspecified
+    order:
+    - kPoint
+    several: !!set
+      kPoint: null
+    simple: !!set
+      kPoint: null
+    text: !!set
+      kPoint: null
+  /fleurInput/cell/bzIntegration/kPointLists/kPointList/kPoint:
+    attribs: !!set
+      label: null
+      weight: null
+    complex: !!set {}
+    name: kPoint
+    optional: !!set {}
+    optional_attribs:
+      label: ''
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/cell/filmLattice:
+    attribs: !!set
+      dTilda: null
+      dVac: null
+      scale: null
+    complex: !!set
+      bravaisMatrix: null
+      bravaisMatrixFilm: null
+    name: filmLattice
+    optional: !!set
+      vacuumEnergyParameters: null
+    optional_attribs: {}
+    order:
+    - bravaisMatrix
+    - bravaisMatrixFilm
+    - vacuumEnergyParameters
+    several: !!set
+      vacuumEnergyParameters: null
+    simple: !!set
+      vacuumEnergyParameters: null
+    text: !!set {}
+  /fleurInput/cell/filmLattice/bravaisMatrix:
+    attribs: !!set {}
+    complex: !!set {}
+    name: bravaisMatrix
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - row-1
+    - row-2
+    - row-3
+    several: !!set {}
+    simple: !!set
+      row-1: null
+      row-2: null
+      row-3: null
+    text: !!set
+      row-1: null
+      row-2: null
+      row-3: null
+  /fleurInput/cell/filmLattice/bravaisMatrixFilm:
+    attribs: !!set {}
+    complex: !!set {}
+    name: bravaisMatrixFilm
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - row-1
+    - row-2
+    several: !!set {}
+    simple: !!set
+      row-1: null
+      row-2: null
+    text: !!set
+      row-1: null
+      row-2: null
+  /fleurInput/cell/filmLattice/vacuumEnergyParameters:
+    attribs: !!set
+      spinDown: null
+      spinUp: null
+      vacuum: null
+    complex: !!set {}
+    name: vacuumEnergyParameters
+    optional: !!set {}
+    optional_attribs:
+      spindown: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/cell/symmetryOperations:
+    attribs: !!set {}
+    complex: !!set
+      symOp: null
+    name: symmetryOperations
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - symOp
+    several: !!set
+      symOp: null
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/cell/symmetryOperations/symOp:
+    attribs: !!set {}
+    complex: !!set {}
+    name: symOp
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - row-1
+    - row-2
+    - row-3
+    several: !!set {}
+    simple: !!set
+      row-1: null
+      row-2: null
+      row-3: null
+    text: !!set
+      row-1: null
+      row-2: null
+      row-3: null
+  /fleurInput/constants:
+    attribs: !!set {}
+    complex: !!set {}
+    name: constants
+    optional: !!set
+      constant: null
+    optional_attribs: {}
+    order:
+    - constant
+    several: !!set
+      constant: null
+    simple: !!set
+      constant: null
+    text: !!set {}
+  /fleurInput/constants/constant:
+    attribs: !!set
+      name: null
+      value: null
+    complex: !!set {}
+    name: constant
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/forceTheorem:
+    attribs: !!set {}
+    complex: !!set
+      DMI: null
+      Jij: null
+      spinSpiralDispersion: null
+    name: forceTheorem
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - MAE
+    - spinSpiralDispersion
+    - DMI
+    - DMI-SCF
+    - Jij
+    several: !!set {}
+    simple: !!set
+      DMI-SCF: null
+      MAE: null
+    text: !!set {}
+  /fleurInput/forceTheorem/DMI:
+    attribs: !!set
+      ef_shift: null
+      phi: null
+      theta: null
+    complex: !!set
+      qVectors: null
+    name: DMI
+    optional: !!set {}
+    optional_attribs:
+      ef_shift: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/forceTheorem/DMI-SCF:
+    attribs: !!set
+      ef_shift: null
+      phi: null
+      theta: null
+    complex: !!set {}
+    name: DMI-SCF
+    optional: !!set {}
+    optional_attribs:
+      ef_shift: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/forceTheorem/DMI/qVectors:
+    attribs: !!set {}
+    complex: !!set {}
+    name: qVectors
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - q
+    several: !!set
+      q: null
+    simple: !!set
+      q: null
+    text: !!set
+      q: null
+  /fleurInput/forceTheorem/Jij:
+    attribs: !!set
+      thetaj: null
+    complex: !!set
+      qVectors: null
+    name: Jij
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/forceTheorem/Jij/qVectors:
+    attribs: !!set {}
+    complex: !!set {}
+    name: qVectors
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - q
+    several: !!set
+      q: null
+    simple: !!set
+      q: null
+    text: !!set
+      q: null
+  /fleurInput/forceTheorem/MAE:
+    attribs: !!set
+      phi: null
+      theta: null
+    complex: !!set {}
+    name: MAE
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/forceTheorem/spinSpiralDispersion:
+    attribs: !!set {}
+    complex: !!set {}
+    name: spinSpiralDispersion
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - q
+    several: !!set
+      q: null
+    simple: !!set
+      q: null
+    text: !!set
+      q: null
+  /fleurInput/ldaV:
+    attribs: !!set {}
+    complex: !!set
+      ldaVRegion: null
+    name: ldaV
+    optional: !!set
+      ldaVRegion: null
+    optional_attribs: {}
+    order:
+    - ldaVRegion
+    several: !!set
+      ldaVRegion: null
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/ldaV/ldaVRegion:
+    attribs: !!set
+      V: null
+      otherAtomL: null
+      refAtom: null
+      refAtomL: null
+    complex: !!set {}
+    name: ldaVRegion
+    optional: !!set
+      ldaVPair: null
+    optional_attribs: {}
+    order:
+    - ldaVPair
+    several: !!set
+      ldaVPair: null
+    simple: !!set
+      ldaVPair: null
+    text: !!set {}
+  /fleurInput/ldaV/ldaVRegion/ldaVPair:
+    attribs: !!set
+      otherAtom: null
+      shiftX: null
+      shiftY: null
+      shiftZ: null
+    complex: !!set {}
+    name: ldaVPair
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output:
+    attribs: !!set
+      band: null
+      coreSpec: null
+      dos: null
+      eig66: null
+      slice: null
+    complex: !!set
+      bandDOS: null
+      coreSpectrum: null
+      dfpt: null
+      plotting: null
+      unfoldingBand: null
+      vacuumDOS: null
+      wannierlib: null
+    name: output
+    optional: !!set
+      bandDOS: null
+      chargeDensitySlicing: null
+      checks: null
+      coreSpectrum: null
+      dfpt: null
+      magneticCircularDichroism: null
+      moessbauerParams: null
+      plotting: null
+      rixs: null
+      specialOutput: null
+      unfoldingBand: null
+      vacuumDOS: null
+      wannierlib: null
+      xas: null
+    optional_attribs:
+      band: F
+      corespec: F
+      dos: F
+      eig66: F
+      slice: F
+    order: []
+    several: !!set {}
+    simple: !!set
+      chargeDensitySlicing: null
+      checks: null
+      magneticCircularDichroism: null
+      moessbauerParams: null
+      rixs: null
+      specialOutput: null
+      xas: null
+    text: !!set {}
+  /fleurInput/output/bandDOS:
+    attribs: !!set
+      all_atoms: null
+      globalspin: null
+      jDOS: null
+      jointDOS: null
+      maxEnergy: null
+      minEnergy: null
+      numberPoints: null
+      orbcomp: null
+      sigma: null
+      storeEVData: null
+    complex: !!set {}
+    name: bandDOS
+    optional: !!set
+      densityMatrix: null
+    optional_attribs:
+      all_atoms: T
+      globalspin: F
+      jdos: F
+      jointdos: F
+      maxenergy: '0.5'
+      minenergy: '-0.5'
+      numberpoints: '1321'
+      orbcomp: F
+      sigma: '0.01'
+      storeevdata: T
+    order:
+    - densityMatrix
+    several: !!set {}
+    simple: !!set
+      densityMatrix: null
+    text: !!set {}
+  /fleurInput/output/bandDOS/densityMatrix:
+    attribs: !!set
+      l: null
+      lCross: null
+      symmetrize: null
+    complex: !!set {}
+    name: densityMatrix
+    optional: !!set {}
+    optional_attribs:
+      l: spd
+      lcross: none
+      symmetrize: auto
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/chargeDensitySlicing:
+    attribs: !!set
+      maxEigenval: null
+      minEigenval: null
+      nnne: null
+      numkpt: null
+      pallst: null
+    complex: !!set {}
+    name: chargeDensitySlicing
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/checks:
+    attribs: !!set
+      cdinf: null
+      disp: null
+      sympsi: null
+      vchk: null
+    complex: !!set {}
+    name: checks
+    optional: !!set {}
+    optional_attribs:
+      cdinf: F
+      disp: F
+      sympsi: F
+      vchk: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/coreSpectrum:
+    attribs: !!set
+      I_initial: null
+      alpha_Ex: null
+      atomType: null
+      beta_Ex: null
+      eKin: null
+      eMax: null
+      eMin: null
+      edgeType: null
+      lmax: null
+      nqphi: null
+      nqr: null
+      numPoints: null
+      verbose: null
+    complex: !!set {}
+    name: coreSpectrum
+    optional: !!set {}
+    optional_attribs:
+      alpha_ex: '0.024'
+      beta_ex: '0.05'
+      i_initial: '155'
+      nqphi: '10'
+      nqr: '10'
+      verbose: F
+    order:
+    - edgeIndices
+    several: !!set {}
+    simple: !!set
+      edgeIndices: null
+    text: !!set
+      edgeIndices: null
+  /fleurInput/output/dfpt:
+    attribs: !!set
+      l_bfield: null
+      l_borneffcharge: null
+      l_dfpt: null
+      l_efield: null
+      l_interpolate: null
+      l_phonon: null
+      l_postprocess: null
+      l_rm_qhdf: null
+      l_scf: null
+    complex: !!set
+      bfield: null
+      phonon: null
+    name: dfpt
+    optional: !!set
+      bfield: null
+      efield: null
+      interpolation: null
+      phonon: null
+      postprocess: null
+    optional_attribs:
+      l_bfield: null
+      l_borneffcharge: null
+      l_dfpt: null
+      l_efield: null
+      l_interpolate: null
+      l_phonon: null
+      l_postprocess: null
+      l_rm_qhdf: null
+      l_scf: null
+    order: []
+    several: !!set {}
+    simple: !!set
+      efield: null
+      interpolation: null
+      postprocess: null
+    text: !!set {}
+  /fleurInput/output/dfpt/bfield:
+    attribs: !!set {}
+    complex: !!set
+      qVectors: null
+    name: bfield
+    optional: !!set
+      qVectors: null
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/dfpt/bfield/qVectors:
+    attribs: !!set {}
+    complex: !!set {}
+    name: qVectors
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - q
+    several: !!set
+      q: null
+    simple: !!set
+      q: null
+    text: !!set
+      q: null
+  /fleurInput/output/dfpt/efield:
+    attribs: !!set
+      l_efield_scr: null
+      qlim: null
+    complex: !!set {}
+    name: efield
+    optional: !!set {}
+    optional_attribs:
+      l_efield_scr: null
+      qlim: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/dfpt/interpolation:
+    attribs: !!set
+      l_WSinterpol: null
+      l_band: null
+      l_bornhuang: null
+      l_dos: null
+      l_polar: null
+      l_sumrule: null
+      qptsListName: null
+    complex: !!set {}
+    name: interpolation
+    optional: !!set {}
+    optional_attribs:
+      l_band: null
+      l_bornhuang: null
+      l_dos: null
+      l_polar: null
+      l_sumrule: null
+      l_wsinterpol: null
+      qptslistname: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/dfpt/phonon:
+    attribs: !!set
+      eDiffcut: null
+      fDiffcut: null
+      gmaxzLocal: null
+      l_sumrule: null
+      l_symVacLevel: null
+      qptsListName: null
+      startq: null
+      stopq: null
+    complex: !!set
+      qVectors: null
+    name: phonon
+    optional: !!set
+      qVectors: null
+    optional_attribs:
+      ediffcut: null
+      fdiffcut: null
+      gmaxzlocal: null
+      l_sumrule: null
+      l_symvaclevel: null
+      qptslistname: null
+      startq: null
+      stopq: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/dfpt/phonon/qVectors:
+    attribs: !!set {}
+    complex: !!set {}
+    name: qVectors
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - q
+    several: !!set
+      q: null
+    simple: !!set
+      q: null
+    text: !!set
+      q: null
+  /fleurInput/output/dfpt/postprocess:
+    attribs: !!set
+      bandWindow: null
+      epw_prefix: null
+      i_integration: null
+      kMeshName: null
+      l_dielten_static: null
+      l_elph: null
+      l_write_epw: null
+      qMeshName: null
+      smearingGauss: null
+    complex: !!set {}
+    name: postprocess
+    optional: !!set {}
+    optional_attribs:
+      bandwindow: null
+      epw_prefix: null
+      i_integration: null
+      kmeshname: null
+      l_dielten_static: null
+      l_elph: null
+      l_write_epw: null
+      qmeshname: null
+      smearinggauss: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/magneticCircularDichroism:
+    attribs: !!set
+      energyLo: null
+      energyUp: null
+      mcd: null
+    complex: !!set {}
+    name: magneticCircularDichroism
+    optional: !!set {}
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/moessbauerParams:
+    attribs: !!set
+      coreHyperfine: null
+      electricFieldGradient: null
+      isomerShift: null
+      valenceHyperfine: null
+    complex: !!set {}
+    name: moessbauerParams
+    optional: !!set {}
+    optional_attribs:
+      corehyperfine: T
+      electricfieldgradient: T
+      isomershift: T
+      valencehyperfine: T
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/plotting:
+    attribs: !!set
+      format: null
+      iplot: null
+      polar: null
+    complex: !!set {}
+    name: plotting
+    optional: !!set
+      plot: null
+    optional_attribs:
+      format: '1'
+      iplot: '0'
+      polar: F
+    order:
+    - plot
+    several: !!set
+      plot: null
+    simple: !!set
+      plot: null
+    text: !!set {}
+  /fleurInput/output/plotting/plot:
+    attribs: !!set
+      TwoD: null
+      cartesian: null
+      edgesAllSides: null
+      file: null
+      grid: null
+      onlyMT: null
+      typeMT: null
+      vec1: null
+      vec2: null
+      vec3: null
+      vecField: null
+      zero: null
+    complex: !!set {}
+    name: plot
+    optional: !!set {}
+    optional_attribs:
+      cartesian: F
+      edgesallsides: T
+      file: plot
+      grid: 30 30 30
+      onlymt: F
+      twod: T
+      typemt: '0'
+      vec1: 1.0 0.0 0.0
+      vec2: 0.0 1.0 0.0
+      vec3: 0.0 0.0 1.0
+      vecfield: F
+      zero: 0.0 0.0 0.0
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/rixs:
+    attribs: !!set
+      absorberZ: null
+      edge: null
+      etaLoss: null
+      gammaCore: null
+      incomingPolarizations: null
+      intermediateBandMax: null
+      intermediateBandMin: null
+      l_rixs: null
+      lossMax: null
+      lossMin: null
+      momentumTransfer: null
+      nLoss: null
+      omegaIn: null
+      outgoingPolarizations: null
+      outputPrefix: null
+      stateLigandZ: null
+      valenceBandMax: null
+      valenceBandMin: null
+      writeContributions: null
+      writeStateCharacter: null
+    complex: !!set {}
+    name: rixs
+    optional: !!set {}
+    optional_attribs:
+      absorberz: null
+      edge: null
+      etaloss: null
+      gammacore: null
+      incomingpolarizations: x
+      intermediatebandmax: null
+      intermediatebandmin: null
+      l_rixs: T
+      lossmax: null
+      lossmin: null
+      momentumtransfer: null
+      nloss: null
+      omegain: null
+      outgoingpolarizations: x
+      outputprefix: rixs
+      stateligandz: null
+      valencebandmax: null
+      valencebandmin: null
+      writecontributions: F
+      writestatecharacter: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/specialOutput:
+    attribs: !!set
+      bmt: null
+      eonly: null
+      form66: null
+    complex: !!set {}
+    name: specialOutput
+    optional: !!set {}
+    optional_attribs:
+      bmt: F
+      eonly: F
+      form66: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/unfoldingBand:
+    attribs: !!set
+      supercellX: null
+      supercellY: null
+      supercellZ: null
+      unfoldBand: null
+      useOlap: null
+    complex: !!set
+      transMat: null
+    name: unfoldingBand
+    optional: !!set
+      transMat: null
+    optional_attribs:
+      useolap: T
+    order:
+    - transMat
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/unfoldingBand/transMat:
+    attribs: !!set {}
+    complex: !!set {}
+    name: transMat
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - row-1
+    - row-2
+    - row-3
+    several: !!set {}
+    simple: !!set
+      row-1: null
+      row-2: null
+      row-3: null
+    text: !!set
+      row-1: null
+      row-2: null
+      row-3: null
+  /fleurInput/output/vacuumDOS:
+    attribs: !!set
+      integ: null
+      locx1: null
+      locx2: null
+      locy1: null
+      locy2: null
+      nstars: null
+      nstm: null
+      star: null
+      tworkf: null
+      vacdos: null
+    complex: !!set {}
+    name: vacuumDOS
+    optional: !!set
+      layer: null
+    optional_attribs:
+      integ: F
+      locx1: '0.0'
+      locx2: '1.0'
+      locy1: '0.0'
+      locy2: '1.0'
+      nstars: null
+      nstm: '0'
+      star: F
+      tworkf: '0.0'
+    order:
+    - layer
+    several: !!set
+      layer: null
+    simple: !!set
+      layer: null
+    text: !!set
+      layer: null
+  /fleurInput/output/wannierlib:
+    attribs: !!set
+      wannierize: null
+    complex: !!set
+      export: null
+      interpolation: null
+      operators: null
+    name: wannierlib
+    optional: !!set
+      disentanglement: null
+      export: null
+      interpolation: null
+      operators: null
+      transport: null
+      wannierization: null
+    optional_attribs:
+      wannierize: F
+    order: []
+    several: !!set {}
+    simple: !!set
+      bands: null
+      disentanglement: null
+      transport: null
+      wannierization: null
+    text: !!set {}
+  /fleurInput/output/wannierlib/bands:
+    attribs: !!set
+      maxBand: null
+      minBand: null
+      numBands: null
+    complex: !!set {}
+    name: bands
+    optional: !!set {}
+    optional_attribs:
+      maxband: '0'
+      minband: '0'
+      numbands: '0'
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/disentanglement:
+    attribs: !!set
+      disConvTol: null
+      disConvWindow: null
+      disFrozMax: null
+      disFrozMin: null
+      disFrozProj: null
+      disMixRatio: null
+      disNumIter: null
+      disProjMax: null
+      disProjMin: null
+      disWinMax: null
+      disWinMin: null
+    complex: !!set {}
+    name: disentanglement
+    optional: !!set {}
+    optional_attribs:
+      disconvwindow: null
+      disfrozmin: null
+      disfrozproj: F
+      disprojmax: '0.95'
+      disprojmin: '0.01'
+      diswinmax: null
+      diswinmin: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/export:
+    attribs: !!set
+      bmesh: null
+      irrep: null
+      juwip: null
+      orbitrans: null
+      plotWF: null
+      wannier90: null
+      wannierberri: null
+    complex: !!set {}
+    name: export
+    optional: !!set
+      plotWF: null
+    optional_attribs:
+      bmesh: F
+      irrep: F
+      juwip: F
+      orbitrans: F
+      plotwf: F
+      wannier90: F
+      wannierberri: F
+    order: []
+    several: !!set {}
+    simple: !!set
+      plotWF: null
+    text: !!set {}
+  /fleurInput/output/wannierlib/export/plotWF:
+    attribs: !!set
+      cells: null
+      grid: null
+    complex: !!set {}
+    name: plotWF
+    optional: !!set {}
+    optional_attribs:
+      cells: 1 1 1
+      grid: 40 40 40
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/interpolation:
+    attribs: !!set
+      kptsPath: null
+      useWsDistance: null
+    complex: !!set {}
+    name: interpolation
+    optional: !!set
+      domain: null
+    optional_attribs:
+      kptspath: null
+      usewsdistance: F
+    order:
+    - domain
+    several: !!set
+      domain: null
+    simple: !!set
+      domain: null
+    text: !!set {}
+  /fleurInput/output/wannierlib/interpolation/domain:
+    attribs: !!set
+      listName: null
+      refinementPoints: null
+      suffix: null
+    complex: !!set {}
+    name: domain
+    optional: !!set {}
+    optional_attribs:
+      refinementpoints: null
+      suffix: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/operators:
+    attribs: !!set {}
+    complex: !!set {}
+    name: operators
+    optional: !!set
+      bmn: null
+      cmn: null
+      exchangeField: null
+      exchangeTorque: null
+      fmn: null
+      hamiltonian: null
+      orbital: null
+      position: null
+      positionPw90: null
+      spin: null
+      spinOrbit: null
+      velocity: null
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set
+      bmn: null
+      cmn: null
+      exchangeField: null
+      exchangeTorque: null
+      fmn: null
+      hamiltonian: null
+      orbital: null
+      position: null
+      positionPw90: null
+      spin: null
+      spinOrbit: null
+      velocity: null
+    text: !!set {}
+  /fleurInput/output/wannierlib/operators/bmn:
+    attribs: !!set
+      ks: null
+      rs: null
+    complex: !!set {}
+    name: bmn
+    optional: !!set {}
+    optional_attribs:
+      ks: F
+      rs: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/operators/cmn:
+    attribs: !!set
+      ks: null
+      rs: null
+    complex: !!set {}
+    name: cmn
+    optional: !!set {}
+    optional_attribs:
+      ks: F
+      rs: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/operators/exchangeField:
+    attribs: !!set
+      rs: null
+    complex: !!set {}
+    name: exchangeField
+    optional: !!set {}
+    optional_attribs:
+      rs: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/operators/exchangeTorque:
+    attribs: !!set
+      ki: null
+      ks: null
+      rs: null
+    complex: !!set {}
+    name: exchangeTorque
+    optional: !!set {}
+    optional_attribs:
+      ki: F
+      ks: F
+      rs: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/operators/fmn:
+    attribs: !!set
+      ks: null
+      rs: null
+    complex: !!set {}
+    name: fmn
+    optional: !!set {}
+    optional_attribs:
+      ks: F
+      rs: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/operators/hamiltonian:
+    attribs: !!set
+      ki: null
+      rs: null
+    complex: !!set {}
+    name: hamiltonian
+    optional: !!set {}
+    optional_attribs:
+      ki: F
+      rs: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/operators/orbital:
+    attribs: !!set
+      ki: null
+      ks: null
+      rs: null
+    complex: !!set {}
+    name: orbital
+    optional: !!set {}
+    optional_attribs:
+      ki: F
+      ks: F
+      rs: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/operators/position:
+    attribs: !!set
+      rs: null
+    complex: !!set {}
+    name: position
+    optional: !!set {}
+    optional_attribs:
+      rs: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/operators/positionPw90:
+    attribs: !!set
+      rs: null
+    complex: !!set {}
+    name: positionPw90
+    optional: !!set {}
+    optional_attribs:
+      rs: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/operators/spin:
+    attribs: !!set
+      ki: null
+      ks: null
+      rs: null
+    complex: !!set {}
+    name: spin
+    optional: !!set {}
+    optional_attribs:
+      ki: F
+      ks: F
+      rs: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/operators/spinOrbit:
+    attribs: !!set
+      ki: null
+      ks: null
+      rs: null
+    complex: !!set {}
+    name: spinOrbit
+    optional: !!set {}
+    optional_attribs:
+      ki: F
+      ks: F
+      rs: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/operators/velocity:
+    attribs: !!set
+      ki: null
+    complex: !!set {}
+    name: velocity
+    optional: !!set {}
+    optional_attribs:
+      ki: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/transport:
+    attribs: !!set
+      axis: null
+      distCutoff: null
+      energyMax: null
+      energyMin: null
+      energyStep: null
+      hrCutoff: null
+    complex: !!set {}
+    name: transport
+    optional: !!set {}
+    optional_attribs:
+      distcutoff: null
+      energymax: null
+      energymin: null
+      energystep: null
+      hrcutoff: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/wannierlib/wannierization:
+    attribs: !!set
+      convNoiseAmp: null
+      convNoiseNum: null
+      convTol: null
+      convWindow: null
+      fixedStep: null
+      guidingCentres: null
+      higherOrderN: null
+      kmeshTol: null
+      numCgSteps: null
+      numGuideCycles: null
+      numIter: null
+      numNoGuideIter: null
+      precond: null
+      trialStep: null
+    complex: !!set {}
+    name: wannierization
+    optional: !!set {}
+    optional_attribs:
+      convnoiseamp: null
+      convnoisenum: null
+      convwindow: null
+      fixedstep: null
+      guidingcentres: F
+      higherordern: null
+      kmeshtol: null
+      numcgsteps: null
+      numguidecycles: null
+      numnoguideiter: null
+      precond: F
+      trialstep: null
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/output/xas:
+    attribs: !!set
+      absorberZ: null
+      eMax: null
+      eMin: null
+      edge: null
+      eta: null
+      l_xas: null
+      nEnergy: null
+      outputPrefix: null
+      polarizations: null
+      writeTransitions: null
+    complex: !!set {}
+    name: xas
+    optional: !!set {}
+    optional_attribs:
+      absorberz: null
+      edge: L3
+      emax: null
+      emin: null
+      eta: '0.03'
+      l_xas: T
+      nenergy: '401'
+      outputprefix: xas
+      polarizations: x y z
+      writetransitions: F
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/relaxation:
+    attribs: !!set {}
+    complex: !!set
+      displacements: null
+      relaxation-history: null
+    name: relaxation
+    optional: !!set
+      displacements: null
+      relaxation-history: null
+    optional_attribs: {}
+    order: []
+    several: !!set {}
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/relaxation/displacements:
+    attribs: !!set {}
+    complex: !!set {}
+    name: displacements
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - displace
+    several: !!set
+      displace: null
+    simple: !!set
+      displace: null
+    text: !!set
+      displace: null
+  /fleurInput/relaxation/relaxation-history:
+    attribs: !!set {}
+    complex: !!set
+      step: null
+    name: relaxation-history
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - step
+    several: !!set
+      step: null
+    simple: !!set {}
+    text: !!set {}
+  /fleurInput/relaxation/relaxation-history/step:
+    attribs: !!set
+      energy: null
+    complex: !!set {}
+    name: step
+    optional: !!set {}
+    optional_attribs: {}
+    order:
+    - posforce
+    several: !!set
+      posforce: null
+    simple: !!set
+      posforce: null
+    text: !!set
+      posforce: null
+tag_paths:
+  abspos: /fleurInput/atomGroups/atomGroup/absPos
+  addarg:
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/addArg
+  - /fleurInput/atomSpecies/species/ldaHIA/addArg
+  atomgroup: /fleurInput/atomGroups/atomGroup
+  atomgroups: /fleurInput/atomGroups
+  atomiccutoffs:
+  - /fleurInput/atomGroups/atomGroup/atomicCutoffs
+  - /fleurInput/atomSpecies/species/atomicCutoffs
+  atomspecies: /fleurInput/atomSpecies
+  auxgga: /fleurInput/calculationSetup/xcFunctional/AuxGGA
+  banddos: /fleurInput/output/bandDOS
+  bands: /fleurInput/output/wannierlib/bands
+  bfield: /fleurInput/output/dfpt/bfield
+  bmn: /fleurInput/output/wannierlib/operators/bmn
+  bravaismatrix:
+  - /fleurInput/cell/bulkLattice/bravaisMatrix
+  - /fleurInput/cell/filmLattice/bravaisMatrix
+  bravaismatrixfilm: /fleurInput/cell/filmLattice/bravaisMatrixFilm
+  bulklattice: /fleurInput/cell/bulkLattice
+  bzintegration: /fleurInput/cell/bzIntegration
+  calculationsetup: /fleurInput/calculationSetup
+  cell: /fleurInput/cell
+  cfcoeff:
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/cFCoeff
+  - /fleurInput/atomSpecies/species/ldaHIA/cFCoeff
+  cfcoeffs: /fleurInput/atomGroups/atomGroup/cFCoeffs
+  chargedensityslicing: /fleurInput/output/chargeDensitySlicing
+  checks: /fleurInput/output/checks
+  cmn: /fleurInput/output/wannierlib/operators/cmn
+  comment: /fleurInput/comment
+  constant: /fleurInput/constants/constant
+  constants: /fleurInput/constants
+  contourdos: /fleurInput/calculationSetup/greensFunction/contourDOS
+  contourrectangle: /fleurInput/calculationSetup/greensFunction/contourRectangle
+  contoursemicircle: /fleurInput/calculationSetup/greensFunction/contourSemicircle
+  coreconfig: /fleurInput/atomSpecies/species/electronConfig/coreConfig
+  coreelectrons: /fleurInput/calculationSetup/coreElectrons
+  corespectrum: /fleurInput/output/coreSpectrum
+  cutoffs: /fleurInput/calculationSetup/cutoffs
+  d:
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/matrixElements/d
+  - /fleurInput/atomGroups/atomGroup/torqueCalculation/greensfElements/d
+  - /fleurInput/atomSpecies/species/greensfCalculation/matrixElements/d
+  - /fleurInput/atomSpecies/species/torqueCalculation/greensfElements/d
+  densitymatrix: /fleurInput/output/bandDOS/densityMatrix
+  dfpt: /fleurInput/output/dfpt
+  diagelements:
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/diagElements
+  - /fleurInput/atomSpecies/species/greensfCalculation/diagElements
+  disentanglement: /fleurInput/output/wannierlib/disentanglement
+  displace: /fleurInput/relaxation/displacements/displace
+  displacements: /fleurInput/relaxation/displacements
+  dmi: /fleurInput/forceTheorem/DMI
+  dmi-scf: /fleurInput/forceTheorem/DMI-SCF
+  domain: /fleurInput/output/wannierlib/interpolation/domain
+  edgeindices: /fleurInput/output/coreSpectrum/edgeIndices
+  efield: /fleurInput/output/dfpt/efield
+  electronconfig: /fleurInput/atomSpecies/species/electronConfig
+  energyparameters:
+  - /fleurInput/atomGroups/atomGroup/energyParameters
+  - /fleurInput/atomSpecies/species/energyParameters
+  exc:
+  - /fleurInput/atomGroups/atomGroup/ldaHIA/exc
+  - /fleurInput/atomSpecies/species/ldaHIA/exc
+  exchangefield: /fleurInput/output/wannierlib/operators/exchangeField
+  exchangetorque: /fleurInput/output/wannierlib/operators/exchangeTorque
+  expertmodes: /fleurInput/calculationSetup/expertModes
+  export: /fleurInput/output/wannierlib/export
+  f:
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/matrixElements/f
+  - /fleurInput/atomGroups/atomGroup/torqueCalculation/greensfElements/f
+  - /fleurInput/atomSpecies/species/greensfCalculation/matrixElements/f
+  - /fleurInput/atomSpecies/species/torqueCalculation/greensfElements/f
+  fields: /fleurInput/calculationSetup/fields
+  filmlattice: /fleurInput/cell/filmLattice
+  filmpos: /fleurInput/atomGroups/atomGroup/filmPos
+  fleurinput: /fleurInput
+  fmn: /fleurInput/output/wannierlib/operators/fmn
+  force:
+  - /fleurInput/atomGroups/atomGroup/force
+  - /fleurInput/atomSpecies/species/force
+  forcetheorem: /fleurInput/forceTheorem
+  geometryoptimization: /fleurInput/calculationSetup/geometryOptimization
+  ggaprinting: /fleurInput/calculationSetup/xcFunctional/ggaPrinting
+  greensfcalculation:
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation
+  - /fleurInput/atomSpecies/species/greensfCalculation
+  greensfelements:
+  - /fleurInput/atomGroups/atomGroup/torqueCalculation/greensfElements
+  - /fleurInput/atomSpecies/species/torqueCalculation/greensfElements
+  greensfunction: /fleurInput/calculationSetup/greensFunction
+  hamiltonian: /fleurInput/output/wannierlib/operators/hamiltonian
+  interpolation:
+  - /fleurInput/output/dfpt/interpolation
+  - /fleurInput/output/wannierlib/interpolation
+  jij: /fleurInput/forceTheorem/Jij
+  kpoint: /fleurInput/cell/bzIntegration/kPointLists/kPointList/kPoint
+  kpointlist: /fleurInput/cell/bzIntegration/kPointLists/kPointList
+  kpointlists: /fleurInput/cell/bzIntegration/kPointLists
+  kpointlistselection: /fleurInput/cell/bzIntegration/kPointListSelection
+  layer: /fleurInput/output/vacuumDOS/layer
+  ldahia:
+  - /fleurInput/atomGroups/atomGroup/ldaHIA
+  - /fleurInput/atomSpecies/species/ldaHIA
+  - /fleurInput/calculationSetup/ldaHIA
+  ldaopc: /fleurInput/atomSpecies/species/ldaOPC
+  ldau:
+  - /fleurInput/atomGroups/atomGroup/ldaU
+  - /fleurInput/atomSpecies/species/ldaU
+  - /fleurInput/calculationSetup/ldaU
+  ldav: /fleurInput/ldaV
+  ldavpair: /fleurInput/ldaV/ldaVRegion/ldaVPair
+  ldavregion: /fleurInput/ldaV/ldaVRegion
+  libxcid: /fleurInput/calculationSetup/xcFunctional/LibXCID
+  libxcname: /fleurInput/calculationSetup/xcFunctional/LibXCName
+  lo:
+  - /fleurInput/atomGroups/atomGroup/lo
+  - /fleurInput/atomSpecies/species/lo
+  mae: /fleurInput/forceTheorem/MAE
+  magneticcirculardichroism: /fleurInput/output/magneticCircularDichroism
+  magnetism: /fleurInput/calculationSetup/magnetism
+  matrixelements:
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/matrixElements
+  - /fleurInput/atomSpecies/species/greensfCalculation/matrixElements
+  modinitden:
+  - /fleurInput/atomGroups/atomGroup/modInitDen
+  - /fleurInput/atomSpecies/species/modInitDen
+  moessbauerparams: /fleurInput/output/moessbauerParams
+  mtnocoparams: /fleurInput/calculationSetup/magnetism/mtNocoParams
+  mtsphere:
+  - /fleurInput/atomGroups/atomGroup/mtSphere
+  - /fleurInput/atomSpecies/species/mtSphere
+  nocoparams:
+  - /fleurInput/atomGroups/atomGroup/nocoParams
+  - /fleurInput/atomSpecies/species/nocoParams
+  operators: /fleurInput/output/wannierlib/operators
+  orbcomprot: /fleurInput/atomGroups/atomGroup/orbcomprot
+  orbital: /fleurInput/output/wannierlib/operators/orbital
+  output: /fleurInput/output
+  p:
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/matrixElements/p
+  - /fleurInput/atomGroups/atomGroup/torqueCalculation/greensfElements/p
+  - /fleurInput/atomSpecies/species/greensfCalculation/matrixElements/p
+  - /fleurInput/atomSpecies/species/torqueCalculation/greensfElements/p
+  phonon: /fleurInput/output/dfpt/phonon
+  plot: /fleurInput/output/plotting/plot
+  plotting: /fleurInput/output/plotting
+  plotwf: /fleurInput/output/wannierlib/export/plotWF
+  posforce: /fleurInput/relaxation/relaxation-history/step/posforce
+  position: /fleurInput/output/wannierlib/operators/position
+  positionpw90: /fleurInput/output/wannierlib/operators/positionPw90
+  postprocess: /fleurInput/output/dfpt/postprocess
+  prodbasis:
+  - /fleurInput/atomSpecies/species/prodBasis
+  - /fleurInput/calculationSetup/prodBasis
+  q:
+  - /fleurInput/forceTheorem/DMI/qVectors/q
+  - /fleurInput/forceTheorem/Jij/qVectors/q
+  - /fleurInput/forceTheorem/spinSpiralDispersion/q
+  - /fleurInput/output/dfpt/bfield/qVectors/q
+  - /fleurInput/output/dfpt/phonon/qVectors/q
+  qsc: /fleurInput/calculationSetup/magnetism/qsc
+  qss: /fleurInput/calculationSetup/magnetism/qss
+  qvectors:
+  - /fleurInput/forceTheorem/DMI/qVectors
+  - /fleurInput/forceTheorem/Jij/qVectors
+  - /fleurInput/output/dfpt/bfield/qVectors
+  - /fleurInput/output/dfpt/phonon/qVectors
+  rdmft: /fleurInput/calculationSetup/rdmft
+  realaxis: /fleurInput/calculationSetup/greensFunction/realAxis
+  relaxation: /fleurInput/relaxation
+  relaxation-history: /fleurInput/relaxation/relaxation-history
+  relpos: /fleurInput/atomGroups/atomGroup/relPos
+  rixs: /fleurInput/output/rixs
+  row-1:
+  - /fleurInput/cell/bulkLattice/bravaisMatrix/row-1
+  - /fleurInput/cell/filmLattice/bravaisMatrix/row-1
+  - /fleurInput/cell/filmLattice/bravaisMatrixFilm/row-1
+  - /fleurInput/cell/symmetryOperations/symOp/row-1
+  - /fleurInput/output/unfoldingBand/transMat/row-1
+  row-2:
+  - /fleurInput/cell/bulkLattice/bravaisMatrix/row-2
+  - /fleurInput/cell/filmLattice/bravaisMatrix/row-2
+  - /fleurInput/cell/filmLattice/bravaisMatrixFilm/row-2
+  - /fleurInput/cell/symmetryOperations/symOp/row-2
+  - /fleurInput/output/unfoldingBand/transMat/row-2
+  row-3:
+  - /fleurInput/cell/bulkLattice/bravaisMatrix/row-3
+  - /fleurInput/cell/filmLattice/bravaisMatrix/row-3
+  - /fleurInput/cell/symmetryOperations/symOp/row-3
+  - /fleurInput/output/unfoldingBand/transMat/row-3
+  s:
+  - /fleurInput/atomGroups/atomGroup/greensfCalculation/matrixElements/s
+  - /fleurInput/atomGroups/atomGroup/torqueCalculation/greensfElements/s
+  - /fleurInput/atomSpecies/species/greensfCalculation/matrixElements/s
+  - /fleurInput/atomSpecies/species/torqueCalculation/greensfElements/s
+  scfloop: /fleurInput/calculationSetup/scfLoop
+  shape: /fleurInput/calculationSetup/fields/shape
+  soc: /fleurInput/calculationSetup/soc
+  sourcefreemag: /fleurInput/calculationSetup/magnetism/sourceFreeMag
+  special: /fleurInput/atomSpecies/species/special
+  specialoutput: /fleurInput/output/specialOutput
+  species: /fleurInput/atomSpecies/species
+  spin: /fleurInput/output/wannierlib/operators/spin
+  spinorbit: /fleurInput/output/wannierlib/operators/spinOrbit
+  spinspiraldispersion: /fleurInput/forceTheorem/spinSpiralDispersion
+  spinspiralqpointmesh: /fleurInput/calculationSetup/spinSpiralQPointMesh
+  stateoccupation: /fleurInput/atomSpecies/species/electronConfig/stateOccupation
+  step: /fleurInput/relaxation/relaxation-history/step
+  symmetryoperations: /fleurInput/cell/symmetryOperations
+  symop: /fleurInput/cell/symmetryOperations/symOp
+  torquecalculation:
+  - /fleurInput/atomGroups/atomGroup/torqueCalculation
+  - /fleurInput/atomSpecies/species/torqueCalculation
+  transmat: /fleurInput/output/unfoldingBand/transMat
+  transport: /fleurInput/output/wannierlib/transport
+  unfoldingband: /fleurInput/output/unfoldingBand
+  vacuumdos: /fleurInput/output/vacuumDOS
+  vacuumenergyparameters: /fleurInput/cell/filmLattice/vacuumEnergyParameters
+  valenceconfig: /fleurInput/atomSpecies/species/electronConfig/valenceConfig
+  velocity: /fleurInput/output/wannierlib/operators/velocity
+  wannierization: /fleurInput/output/wannierlib/wannierization
+  wannierlib: /fleurInput/output/wannierlib
+  wannierproj: /fleurInput/atomSpecies/species/wannierproj
+  xas: /fleurInput/output/xas
+  xcfunctional: /fleurInput/calculationSetup/xcFunctional
+  xcparams: /fleurInput/calculationSetup/xcFunctional/xcParams
+text_tags: !!set
+  absPos: null
+  comment: null
+  coreConfig: null
+  d: null
+  displace: null
+  edgeIndices: null
+  f: null
+  filmPos: null
+  kPoint: null
+  layer: null
+  orbcomprot: null
+  p: null
+  posforce: null
+  q: null
+  qsc: null
+  qss: null
+  relPos: null
+  row-1: null
+  row-2: null
+  row-3: null
+  s: null
+  shape: null
+  valenceConfig: null
+text_types:
+  abspos:
+  - base_type: float_expression
+    length: 3
+  comment:
+  - base_type: string
+    length: 1
+  coreconfig:
+  - base_type: string
+    length: unbounded
+  d:
+  - base_type: switch
+    length: 4
+  displace:
+  - base_type: float
+    length: 3
+  edgeindices:
+  - base_type: int
+    length: unbounded
+  f:
+  - base_type: switch
+    length: 4
+  filmpos:
+  - base_type: float_expression
+    length: 3
+  kpoint:
+  - base_type: float_expression
+    length: 3
+  layer:
+  - base_type: string
+    length: 1
+  orbcomprot:
+  - base_type: float
+    length: 3
+  p:
+  - base_type: switch
+    length: 4
+  posforce:
+  - base_type: float_expression
+    length: 6
+  q:
+  - base_type: float_expression
+    length: 3
+  qsc:
+  - base_type: float_expression
+    length: 3
+  qss:
+  - base_type: float_expression
+    length: 3
+  relpos:
+  - base_type: float_expression
+    length: 3
+  row-1:
+  - base_type: float
+    length: 4
+  - base_type: float_expression
+    length: 2
+  - base_type: float_expression
+    length: 3
+  row-2:
+  - base_type: float
+    length: 4
+  - base_type: float_expression
+    length: 2
+  - base_type: float_expression
+    length: 3
+  row-3:
+  - base_type: float
+    length: 4
+  - base_type: float_expression
+    length: 3
+  s:
+  - base_type: switch
+    length: 4
+  shape:
+  - base_type: string
+    length: 1
+  valenceconfig:
+  - base_type: string
+    length: unbounded
+unique_attribs:
+  all_atoms: /fleurInput/output/bandDOS/@all_atoms
+  alpha: /fleurInput/calculationSetup/scfLoop/@alpha
+  alpha_ex: /fleurInput/output/coreSpectrum/@alpha_Ex
+  atomtype: /fleurInput/output/coreSpectrum/@atomType
+  autocomp: /fleurInput/calculationSetup/fields/@autocomp
+  axis: /fleurInput/output/wannierlib/transport/@axis
+  b_field: /fleurInput/calculationSetup/fields/@b_field
+  b_phi: /fleurInput/calculationSetup/fields/@b_phi
+  b_theta: /fleurInput/calculationSetup/fields/@b_theta
+  band: /fleurInput/output/@band
+  bands: /fleurInput/calculationSetup/prodBasis/@bands
+  bandwindow: /fleurInput/output/dfpt/postprocess/@bandWindow
+  beckejohnson: /fleurInput/calculationSetup/xcFunctional/@BeckeJohnson
+  beta: /fleurInput/calculationSetup/ldaHIA/@beta
+  beta_ex: /fleurInput/output/coreSpectrum/@beta_Ex
+  bmesh: /fleurInput/output/wannierlib/export/@bmesh
+  bmt: /fleurInput/output/specialOutput/@bmt
+  cdinf: /fleurInput/output/checks/@cdinf
+  cells: /fleurInput/output/wannierlib/export/plotWF/@cells
+  charge_excited: /fleurInput/cell/bzIntegration/@charge_excited
+  charge_shift: /fleurInput/cell/bzIntegration/@charge_shift
+  chng: /fleurInput/calculationSetup/xcFunctional/xcParams/@chng
+  comment: /fleurInput/comment
+  convnoiseamp: /fleurInput/output/wannierlib/wannierization/@convNoiseAmp
+  convnoisenum: /fleurInput/output/wannierlib/wannierization/@convNoiseNum
+  convtol: /fleurInput/output/wannierlib/wannierization/@convTol
+  convwindow: /fleurInput/output/wannierlib/wannierization/@convWindow
+  corehyperfine: /fleurInput/output/moessbauerParams/@coreHyperfine
+  corespec: /fleurInput/output/@coreSpec
+  coretail_lmax: /fleurInput/calculationSetup/coreElectrons/@coretail_lmax
+  ctail: /fleurInput/calculationSetup/coreElectrons/@ctail
+  dftspinpol: /fleurInput/calculationSetup/ldaHIA/@dftspinpol
+  dirichlet: /fleurInput/calculationSetup/fields/@dirichlet
+  disconvtol: /fleurInput/output/wannierlib/disentanglement/@disConvTol
+  disconvwindow: /fleurInput/output/wannierlib/disentanglement/@disConvWindow
+  disfrozmax: /fleurInput/output/wannierlib/disentanglement/@disFrozMax
+  disfrozmin: /fleurInput/output/wannierlib/disentanglement/@disFrozMin
+  disfrozproj: /fleurInput/output/wannierlib/disentanglement/@disFrozProj
+  dismixratio: /fleurInput/output/wannierlib/disentanglement/@disMixRatio
+  disnumiter: /fleurInput/output/wannierlib/disentanglement/@disNumIter
+  disp: /fleurInput/output/checks/@disp
+  disprojmax: /fleurInput/output/wannierlib/disentanglement/@disProjMax
+  disprojmin: /fleurInput/output/wannierlib/disentanglement/@disProjMin
+  distcutoff: /fleurInput/output/wannierlib/transport/@distCutoff
+  diswinmax: /fleurInput/output/wannierlib/disentanglement/@disWinMax
+  diswinmin: /fleurInput/output/wannierlib/disentanglement/@disWinMin
+  dos: /fleurInput/output/@dos
+  dtilda: /fleurInput/cell/filmLattice/@dTilda
+  dvac: /fleurInput/cell/filmLattice/@dVac
+  edgeindices: /fleurInput/output/coreSpectrum/edgeIndices
+  edgetype: /fleurInput/output/coreSpectrum/@edgeType
+  ediffcut: /fleurInput/output/dfpt/phonon/@eDiffcut
+  ekin: /fleurInput/output/coreSpectrum/@eKin
+  electricfieldgradient: /fleurInput/output/moessbauerParams/@electricFieldGradient
+  ellow: /fleurInput/calculationSetup/greensFunction/realAxis/@ellow
+  elup: /fleurInput/calculationSetup/greensFunction/realAxis/@elup
+  energylo: /fleurInput/output/magneticCircularDichroism/@energyLo
+  energymax: /fleurInput/output/wannierlib/transport/@energyMax
+  energymin: /fleurInput/output/wannierlib/transport/@energyMin
+  energystep: /fleurInput/output/wannierlib/transport/@energyStep
+  energyup: /fleurInput/output/magneticCircularDichroism/@energyUp
+  eonly: /fleurInput/output/specialOutput/@eonly
+  epsdisp: /fleurInput/calculationSetup/geometryOptimization/@epsdisp
+  epsforce: /fleurInput/calculationSetup/geometryOptimization/@epsforce
+  epw_prefix: /fleurInput/output/dfpt/postprocess/@epw_prefix
+  eta: /fleurInput/output/xas/@eta
+  etaloss: /fleurInput/output/rixs/@etaLoss
+  ev: /fleurInput/calculationSetup/fields/@eV
+  ewaldlambda: /fleurInput/calculationSetup/prodBasis/@ewaldlambda
+  f_level: /fleurInput/calculationSetup/geometryOptimization/@f_level
+  fdiffcut: /fleurInput/output/dfpt/phonon/@fDiffcut
+  fermismearingenergy: /fleurInput/cell/bzIntegration/@fermiSmearingEnergy
+  fermismearingtemp: /fleurInput/cell/bzIntegration/@fermiSmearingTemp
+  fftcut: /fleurInput/calculationSetup/prodBasis/@fftcut
+  fixed_moment: /fleurInput/calculationSetup/magnetism/@fixed_moment
+  fixedstep: /fleurInput/output/wannierlib/wannierization/@fixedStep
+  fleurinputversion: /fleurInput/@fleurInputVersion
+  force_converged: /fleurInput/calculationSetup/geometryOptimization/@force_converged
+  forcealpha: /fleurInput/calculationSetup/geometryOptimization/@forcealpha
+  forcemix: /fleurInput/calculationSetup/geometryOptimization/@forcemix
+  form66: /fleurInput/output/specialOutput/@form66
+  format: /fleurInput/output/plotting/@format
+  frcor: /fleurInput/calculationSetup/coreElectrons/@frcor
+  fullmatch: /fleurInput/calculationSetup/ldaHIA/@fullMatch
+  functional: /fleurInput/calculationSetup/rdmft/@functional
+  gammacore: /fleurInput/output/rixs/@gammaCore
+  gcutm: /fleurInput/calculationSetup/prodBasis/@gcutm
+  globalspin: /fleurInput/output/bandDOS/@globalspin
+  gmax: /fleurInput/calculationSetup/cutoffs/@Gmax
+  gmaxxc: /fleurInput/calculationSetup/cutoffs/@GmaxXC
+  gmaxz: /fleurInput/calculationSetup/cutoffs/@Gmaxz
+  gmaxzlocal: /fleurInput/output/dfpt/phonon/@gmaxzLocal
+  grid: /fleurInput/output/wannierlib/export/plotWF/@grid
+  guidingcentres: /fleurInput/output/wannierlib/wannierization/@guidingCentres
+  gw: /fleurInput/calculationSetup/expertModes/@gw
+  higherordern: /fleurInput/output/wannierlib/wannierization/@higherOrderN
+  hrcutoff: /fleurInput/output/wannierlib/transport/@hrCutoff
+  i_initial: /fleurInput/output/coreSpectrum/@I_initial
+  i_integration: /fleurInput/output/dfpt/postprocess/@i_integration
+  idsprs: /fleurInput/calculationSetup/xcFunctional/xcParams/@idsprs
+  idsprs0: /fleurInput/calculationSetup/xcFunctional/ggaPrinting/@idsprs0
+  idsprsi: /fleurInput/calculationSetup/xcFunctional/ggaPrinting/@idsprsi
+  idsprsl: /fleurInput/calculationSetup/xcFunctional/ggaPrinting/@idsprsl
+  idsprsv: /fleurInput/calculationSetup/xcFunctional/ggaPrinting/@idsprsv
+  iggachk: /fleurInput/calculationSetup/xcFunctional/ggaPrinting/@iggachk
+  igrd: /fleurInput/calculationSetup/xcFunctional/xcParams/@igrd
+  imix: /fleurInput/calculationSetup/scfLoop/@imix
+  incomingpolarizations: /fleurInput/output/rixs/@incomingPolarizations
+  integ: /fleurInput/output/vacuumDOS/@integ
+  intermediatebandmax: /fleurInput/output/rixs/@intermediateBandMax
+  intermediatebandmin: /fleurInput/output/rixs/@intermediateBandMin
+  intfullradial: /fleurInput/calculationSetup/greensFunction/@intFullRadial
+  iplot: /fleurInput/output/plotting/@iplot
+  irrep: /fleurInput/output/wannierlib/export/@irrep
+  isec1: /fleurInput/calculationSetup/expertModes/@isec1
+  isomershift: /fleurInput/output/moessbauerParams/@isomerShift
+  itmax: /fleurInput/calculationSetup/scfLoop/@itmax
+  itmaxhubbard1: /fleurInput/calculationSetup/ldaHIA/@itmaxHubbard1
+  jdos: /fleurInput/output/bandDOS/@jDOS
+  jointdos: /fleurInput/output/bandDOS/@jointDOS
+  jspins: /fleurInput/calculationSetup/magnetism/@jspins
+  juwip: /fleurInput/output/wannierlib/export/@juwip
+  kcrel: /fleurInput/calculationSetup/coreElectrons/@kcrel
+  kmax: /fleurInput/calculationSetup/cutoffs/@Kmax
+  kmeshname: /fleurInput/output/dfpt/postprocess/@kMeshName
+  kmeshtol: /fleurInput/output/wannierlib/wannierization/@kmeshTol
+  kptspath: /fleurInput/output/wannierlib/interpolation/@kptsPath
+  l: /fleurInput/output/bandDOS/densityMatrix/@l
+  l_adjenpara: /fleurInput/calculationSetup/ldaU/@l_adjEnpara
+  l_band: /fleurInput/output/dfpt/interpolation/@l_band
+  l_bfield: /fleurInput/output/dfpt/@l_bfield
+  l_bloechl: /fleurInput/cell/bzIntegration/@l_bloechl
+  l_borneffcharge: /fleurInput/output/dfpt/@l_borneffcharge
+  l_bornhuang: /fleurInput/output/dfpt/interpolation/@l_bornhuang
+  l_constrained: /fleurInput/calculationSetup/magnetism/mtNocoParams/@l_constrained
+  l_core_confpot: /fleurInput/calculationSetup/coreElectrons/@l_core_confpot
+  l_correctetot: /fleurInput/calculationSetup/ldaHIA/@l_correctEtot
+  l_dfpt: /fleurInput/output/dfpt/@l_dfpt
+  l_dielten_static: /fleurInput/output/dfpt/postprocess/@l_dielten_static
+  l_dos: /fleurInput/output/dfpt/interpolation/@l_dos
+  l_driftforce: /fleurInput/calculationSetup/geometryOptimization/@l_driftForce
+  l_efield: /fleurInput/output/dfpt/@l_efield
+  l_efield_scr: /fleurInput/output/dfpt/efield/@l_efield_scr
+  l_elph: /fleurInput/output/dfpt/postprocess/@l_elph
+  l_f: /fleurInput/calculationSetup/geometryOptimization/@l_f
+  l_forcehiaiteration: /fleurInput/calculationSetup/ldaHIA/@l_forceHIAiteration
+  l_initialguess: /fleurInput/calculationSetup/ldaU/@l_initialGuess
+  l_interpolate: /fleurInput/output/dfpt/@l_interpolate
+  l_j: /fleurInput/calculationSetup/magnetism/@l_J
+  l_linmix: /fleurInput/calculationSetup/ldaU/@l_linMix
+  l_mtnocopot: /fleurInput/calculationSetup/magnetism/mtNocoParams/@l_mtNocoPot
+  l_noco: /fleurInput/calculationSetup/magnetism/@l_noco
+  l_onlymtstden: /fleurInput/calculationSetup/magnetism/@l_onlyMtStDen
+  l_phonon: /fleurInput/output/dfpt/@l_phonon
+  l_polar: /fleurInput/output/dfpt/interpolation/@l_polar
+  l_postprocess: /fleurInput/output/dfpt/@l_postprocess
+  l_rdmft: /fleurInput/calculationSetup/rdmft/@l_rdmft
+  l_relaxsqa: /fleurInput/calculationSetup/magnetism/mtNocoParams/@l_relaxSQA
+  l_rixs: /fleurInput/output/rixs/@l_rixs
+  l_rm_qhdf: /fleurInput/output/dfpt/@l_rm_qhdf
+  l_scalemag: /fleurInput/calculationSetup/magnetism/sourceFreeMag/@l_scaleMag
+  l_scf: /fleurInput/output/dfpt/@l_scf
+  l_soc: /fleurInput/calculationSetup/soc/@l_soc
+  l_sourcefree: /fleurInput/calculationSetup/magnetism/sourceFreeMag/@l_sourceFree
+  l_spinoffd: /fleurInput/calculationSetup/ldaU/@l_spinoffd
+  l_ss: /fleurInput/calculationSetup/magnetism/@l_ss
+  l_symvaclevel: /fleurInput/output/dfpt/phonon/@l_symVacLevel
+  l_write_epw: /fleurInput/output/dfpt/postprocess/@l_write_epw
+  l_wsinterpol: /fleurInput/output/dfpt/interpolation/@l_WSinterpol
+  l_xas: /fleurInput/output/xas/@l_xas
+  lcross: /fleurInput/output/bandDOS/densityMatrix/@lCross
+  lexp: /fleurInput/calculationSetup/prodBasis/@lexp
+  lflip: /fleurInput/calculationSetup/magnetism/@lflip
+  listname: /fleurInput/cell/bzIntegration/kPointListSelection/@listName
+  lmax: /fleurInput/output/coreSpectrum/@lmax
+  locx1: /fleurInput/output/vacuumDOS/@locx1
+  locx2: /fleurInput/output/vacuumDOS/@locx2
+  locy1: /fleurInput/output/vacuumDOS/@locy1
+  locy2: /fleurInput/output/vacuumDOS/@locy2
+  lossmax: /fleurInput/output/rixs/@lossMax
+  lossmin: /fleurInput/output/rixs/@lossMin
+  lpr: /fleurInput/calculationSetup/expertModes/@lpr
+  lwb: /fleurInput/calculationSetup/xcFunctional/xcParams/@lwb
+  mag_mixing_scheme: /fleurInput/calculationSetup/magnetism/mtNocoParams/@mag_mixing_scheme
+  mag_scale: /fleurInput/calculationSetup/magnetism/sourceFreeMag/@mag_scale
+  maxband: /fleurInput/output/wannierlib/bands/@maxBand
+  maxeigenval: /fleurInput/output/chargeDensitySlicing/@maxEigenval
+  maxenergy: /fleurInput/output/bandDOS/@maxEnergy
+  maxiterbroyd: /fleurInput/calculationSetup/scfLoop/@maxIterBroyd
+  maxtimetostartiter: /fleurInput/calculationSetup/scfLoop/@maxTimeToStartIter
+  mcd: /fleurInput/output/magneticCircularDichroism/@mcd
+  minband: /fleurInput/output/wannierlib/bands/@minBand
+  mincalcdistance: /fleurInput/calculationSetup/greensFunction/@minCalcDistance
+  mindistance: /fleurInput/calculationSetup/scfLoop/@minDistance
+  mineigenval: /fleurInput/output/chargeDensitySlicing/@minEigenval
+  minenergy: /fleurInput/output/bandDOS/@minEnergy
+  minmatdistance: /fleurInput/calculationSetup/ldaHIA/@minmatDistance
+  minoccdistance: /fleurInput/calculationSetup/ldaHIA/@minoccDistance
+  mix_constr: /fleurInput/calculationSetup/magnetism/mtNocoParams/@mix_constr
+  mix_relaxweightoffd: /fleurInput/calculationSetup/magnetism/mtNocoParams/@mix_RelaxWeightOffD
+  mixparam: /fleurInput/calculationSetup/ldaU/@mixParam
+  mode: /fleurInput/cell/bzIntegration/@mode
+  momentumtransfer: /fleurInput/output/rixs/@momentumTransfer
+  n_occpm: /fleurInput/calculationSetup/ldaHIA/@n_occpm
+  name: /fleurInput/calculationSetup/xcFunctional/@name
+  ndvgrd: /fleurInput/calculationSetup/xcFunctional/xcParams/@ndvgrd
+  ne: /fleurInput/calculationSetup/greensFunction/realAxis/@ne
+  nenergy: /fleurInput/output/xas/@nEnergy
+  nloss: /fleurInput/output/rixs/@nLoss
+  nnne: /fleurInput/output/chargeDensitySlicing/@nnne
+  nqphi: /fleurInput/output/coreSpectrum/@nqphi
+  nqr: /fleurInput/output/coreSpectrum/@nqr
+  nstars: /fleurInput/output/vacuumDOS/@nstars
+  nstm: /fleurInput/output/vacuumDOS/@nstm
+  numberpoints: /fleurInput/output/bandDOS/@numberPoints
+  numcgsteps: /fleurInput/output/wannierlib/wannierization/@numCgSteps
+  numguidecycles: /fleurInput/output/wannierlib/wannierization/@numGuideCycles
+  numiter: /fleurInput/output/wannierlib/wannierization/@numIter
+  numkpt: /fleurInput/output/chargeDensitySlicing/@numkpt
+  numnoguideiter: /fleurInput/output/wannierlib/wannierization/@numNoGuideIter
+  numpoints: /fleurInput/output/coreSpectrum/@numPoints
+  occeps: /fleurInput/calculationSetup/rdmft/@occEps
+  'off': /fleurInput/calculationSetup/soc/@off
+  omegain: /fleurInput/output/rixs/@omegaIn
+  orbcomp: /fleurInput/output/bandDOS/@orbcomp
+  orbitrans: /fleurInput/output/wannierlib/export/@orbitrans
+  outgoingpolarizations: /fleurInput/output/rixs/@outgoingPolarizations
+  outputsphavg: /fleurInput/calculationSetup/greensFunction/@outputSphavg
+  pallst: /fleurInput/output/chargeDensitySlicing/@pallst
+  plot_charge: /fleurInput/calculationSetup/fields/@plot_charge
+  plot_rho: /fleurInput/calculationSetup/fields/@plot_rho
+  plotwf: /fleurInput/output/wannierlib/export/@plotWF
+  polar: /fleurInput/output/plotting/@polar
+  polarizations: /fleurInput/output/xas/@polarizations
+  pot8: /fleurInput/calculationSetup/expertModes/@pot8
+  precond: /fleurInput/output/wannierlib/wannierization/@precond
+  precondparam: /fleurInput/calculationSetup/scfLoop/@precondParam
+  qfix: /fleurInput/calculationSetup/geometryOptimization/@qfix
+  qlim: /fleurInput/output/dfpt/efield/@qlim
+  qmeshname: /fleurInput/output/dfpt/postprocess/@qMeshName
+  qsc: /fleurInput/calculationSetup/magnetism/qsc
+  qss: /fleurInput/calculationSetup/magnetism/qss
+  qx: /fleurInput/calculationSetup/spinSpiralQPointMesh/@qx
+  qy: /fleurInput/calculationSetup/spinSpiralQPointMesh/@qy
+  qz: /fleurInput/calculationSetup/spinSpiralQPointMesh/@qz
+  relativisticcorrections: /fleurInput/calculationSetup/xcFunctional/@relativisticCorrections
+  sdnocoir: /fleurInput/calculationSetup/scfLoop/@sdNocoIR
+  secvar: /fleurInput/calculationSetup/expertModes/@secvar
+  sig_b_1: /fleurInput/calculationSetup/fields/@sig_b_1
+  sig_b_2: /fleurInput/calculationSetup/fields/@sig_b_2
+  sigma: /fleurInput/output/bandDOS/@sigma
+  slice: /fleurInput/output/@slice
+  smearingenergy: /fleurInput/calculationSetup/greensFunction/realAxis/@smearingEnergy
+  smearinggauss: /fleurInput/output/dfpt/postprocess/@smearingGauss
+  smearingtemperature: /fleurInput/calculationSetup/greensFunction/realAxis/@smearingTemperature
+  soc66: /fleurInput/calculationSetup/soc/@soc66
+  spav: /fleurInput/calculationSetup/soc/@spav
+  spex: /fleurInput/calculationSetup/expertModes/@spex
+  star: /fleurInput/output/vacuumDOS/@star
+  startq: /fleurInput/output/dfpt/phonon/@startq
+  stateligandz: /fleurInput/output/rixs/@stateLigandZ
+  statesabove: /fleurInput/calculationSetup/rdmft/@statesAbove
+  statesbelow: /fleurInput/calculationSetup/rdmft/@statesBelow
+  stopq: /fleurInput/output/dfpt/phonon/@stopq
+  storeevdata: /fleurInput/output/bandDOS/@storeEVData
+  supercellx: /fleurInput/output/unfoldingBand/@supercellX
+  supercelly: /fleurInput/output/unfoldingBand/@supercellY
+  supercellz: /fleurInput/output/unfoldingBand/@supercellZ
+  swsp: /fleurInput/calculationSetup/magnetism/@swsp
+  symmetrize: /fleurInput/output/bandDOS/densityMatrix/@symmetrize
+  sympsi: /fleurInput/output/checks/@sympsi
+  thetaj: /fleurInput/forceTheorem/Jij/@thetaj
+  tolerance: /fleurInput/calculationSetup/prodBasis/@tolerance
+  trialstep: /fleurInput/output/wannierlib/wannierization/@trialStep
+  tworkf: /fleurInput/output/vacuumDOS/@tworkf
+  unfoldband: /fleurInput/output/unfoldingBand/@unfoldBand
+  useolap: /fleurInput/output/unfoldingBand/@useOlap
+  usewsdistance: /fleurInput/output/wannierlib/interpolation/@useWsDistance
+  vacdos: /fleurInput/output/vacuumDOS/@vacdos
+  valencebandmax: /fleurInput/output/rixs/@valenceBandMax
+  valencebandmin: /fleurInput/output/rixs/@valenceBandMin
+  valenceelectrons: /fleurInput/cell/bzIntegration/@valenceElectrons
+  valencehyperfine: /fleurInput/output/moessbauerParams/@valenceHyperfine
+  vchk: /fleurInput/output/checks/@vchk
+  vdw: /fleurInput/calculationSetup/expertModes/@vdW
+  vdw_tol: /fleurInput/calculationSetup/expertModes/@vdW_tol
+  verbose: /fleurInput/output/coreSpectrum/@verbose
+  wannier90: /fleurInput/output/wannierlib/export/@wannier90
+  wannierberri: /fleurInput/output/wannierlib/export/@wannierberri
+  wannierize: /fleurInput/output/wannierlib/@wannierize
+  warp_factor: /fleurInput/calculationSetup/expertModes/@warp_factor
+  writecontributions: /fleurInput/output/rixs/@writeContributions
+  writestatecharacter: /fleurInput/output/rixs/@writeStateCharacter
+  writetransitions: /fleurInput/output/xas/@writeTransitions
+  zsigma: /fleurInput/calculationSetup/fields/@zsigma
+unique_path_attribs:
+  absorberz:
+  - /fleurInput/output/rixs/@absorberZ
+  - /fleurInput/output/xas/@absorberZ
+  correlation:
+  - /fleurInput/calculationSetup/xcFunctional/AuxGGA/@correlation
+  - /fleurInput/calculationSetup/xcFunctional/LibXCID/@correlation
+  - /fleurInput/calculationSetup/xcFunctional/LibXCName/@correlation
+  edge:
+  - /fleurInput/output/rixs/@edge
+  - /fleurInput/output/xas/@edge
+  ef_shift:
+  - /fleurInput/forceTheorem/DMI-SCF/@ef_shift
+  - /fleurInput/forceTheorem/DMI/@ef_shift
+  eig66:
+  - /fleurInput/calculationSetup/expertModes/@eig66
+  - /fleurInput/output/@eig66
+  emax:
+  - /fleurInput/output/coreSpectrum/@eMax
+  - /fleurInput/output/xas/@eMax
+  emin:
+  - /fleurInput/output/coreSpectrum/@eMin
+  - /fleurInput/output/xas/@eMin
+  etot_correlation:
+  - /fleurInput/calculationSetup/xcFunctional/LibXCID/@etot_correlation
+  - /fleurInput/calculationSetup/xcFunctional/LibXCName/@etot_correlation
+  etot_exchange:
+  - /fleurInput/calculationSetup/xcFunctional/LibXCID/@etot_exchange
+  - /fleurInput/calculationSetup/xcFunctional/LibXCName/@etot_exchange
+  exchange:
+  - /fleurInput/calculationSetup/xcFunctional/AuxGGA/@exchange
+  - /fleurInput/calculationSetup/xcFunctional/LibXCID/@exchange
+  - /fleurInput/calculationSetup/xcFunctional/LibXCName/@exchange
+  ki:
+  - /fleurInput/output/wannierlib/operators/exchangeTorque/@ki
+  - /fleurInput/output/wannierlib/operators/hamiltonian/@ki
+  - /fleurInput/output/wannierlib/operators/orbital/@ki
+  - /fleurInput/output/wannierlib/operators/spin/@ki
+  - /fleurInput/output/wannierlib/operators/spinOrbit/@ki
+  - /fleurInput/output/wannierlib/operators/velocity/@ki
+  ks:
+  - /fleurInput/output/wannierlib/operators/bmn/@ks
+  - /fleurInput/output/wannierlib/operators/cmn/@ks
+  - /fleurInput/output/wannierlib/operators/exchangeTorque/@ks
+  - /fleurInput/output/wannierlib/operators/fmn/@ks
+  - /fleurInput/output/wannierlib/operators/orbital/@ks
+  - /fleurInput/output/wannierlib/operators/spin/@ks
+  - /fleurInput/output/wannierlib/operators/spinOrbit/@ks
+  l_mperp:
+  - /fleurInput/calculationSetup/greensFunction/@l_mperp
+  - /fleurInput/calculationSetup/magnetism/mtNocoParams/@l_mperp
+  l_nonsphdc:
+  - /fleurInput/calculationSetup/ldaHIA/@l_nonsphDC
+  - /fleurInput/calculationSetup/ldaU/@l_nonsphDC
+  l_sumrule:
+  - /fleurInput/output/dfpt/interpolation/@l_sumrule
+  - /fleurInput/output/dfpt/phonon/@l_sumrule
+  numbands:
+  - /fleurInput/calculationSetup/cutoffs/@numbands
+  - /fleurInput/output/wannierlib/bands/@numBands
+  outputprefix:
+  - /fleurInput/output/rixs/@outputPrefix
+  - /fleurInput/output/xas/@outputPrefix
+  phi:
+  - /fleurInput/calculationSetup/soc/@phi
+  - /fleurInput/forceTheorem/DMI-SCF/@phi
+  - /fleurInput/forceTheorem/DMI/@phi
+  - /fleurInput/forceTheorem/MAE/@phi
+  qptslistname:
+  - /fleurInput/output/dfpt/interpolation/@qptsListName
+  - /fleurInput/output/dfpt/phonon/@qptsListName
+  row-1:
+  - /fleurInput/cell/bulkLattice/bravaisMatrix/row-1
+  - /fleurInput/cell/filmLattice/bravaisMatrix/row-1
+  - /fleurInput/cell/filmLattice/bravaisMatrixFilm/row-1
+  - /fleurInput/output/unfoldingBand/transMat/row-1
+  row-2:
+  - /fleurInput/cell/bulkLattice/bravaisMatrix/row-2
+  - /fleurInput/cell/filmLattice/bravaisMatrix/row-2
+  - /fleurInput/cell/filmLattice/bravaisMatrixFilm/row-2
+  - /fleurInput/output/unfoldingBand/transMat/row-2
+  row-3:
+  - /fleurInput/cell/bulkLattice/bravaisMatrix/row-3
+  - /fleurInput/cell/filmLattice/bravaisMatrix/row-3
+  - /fleurInput/output/unfoldingBand/transMat/row-3
+  rs:
+  - /fleurInput/output/wannierlib/operators/bmn/@rs
+  - /fleurInput/output/wannierlib/operators/cmn/@rs
+  - /fleurInput/output/wannierlib/operators/exchangeField/@rs
+  - /fleurInput/output/wannierlib/operators/exchangeTorque/@rs
+  - /fleurInput/output/wannierlib/operators/fmn/@rs
+  - /fleurInput/output/wannierlib/operators/hamiltonian/@rs
+  - /fleurInput/output/wannierlib/operators/orbital/@rs
+  - /fleurInput/output/wannierlib/operators/position/@rs
+  - /fleurInput/output/wannierlib/operators/positionPw90/@rs
+  - /fleurInput/output/wannierlib/operators/spin/@rs
+  - /fleurInput/output/wannierlib/operators/spinOrbit/@rs
+  scale:
+  - /fleurInput/cell/bulkLattice/@scale
+  - /fleurInput/cell/filmLattice/@scale
+  spinf:
+  - /fleurInput/calculationSetup/ldaU/@spinf
+  - /fleurInput/calculationSetup/scfLoop/@spinf
+  theta:
+  - /fleurInput/calculationSetup/soc/@theta
+  - /fleurInput/forceTheorem/DMI-SCF/@theta
+  - /fleurInput/forceTheorem/DMI/@theta
+  - /fleurInput/forceTheorem/MAE/@theta

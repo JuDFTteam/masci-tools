@@ -801,7 +801,7 @@ class OutputSchemaDict(SchemaDict):
                     f"No Input Schema available for version '{inp_version}'; falling back to '{latest_inpversion}'")
 
             inp_version = latest_inpversion
-            inpschema_file_path = PACKAGE_DIRECTORY / version / 'FleurInputSchema.xsd'
+            inpschema_file_path = PACKAGE_DIRECTORY / inp_version / 'FleurInputSchema.xsd'
 
         if inp_version != version and logger is not None:
             logger.info('Creating OutputSchemaDict object for differing versions (out: %s; inp: %s)', version,
