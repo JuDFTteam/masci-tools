@@ -146,6 +146,7 @@ class Test_KkrimpParserFunctions:
                            '      ITERATION 998 average rms-error : v+ + v- =  3.6927D-08\n'
                            '      ITERATION 999 average rms-error : v+ + v- =  3.7808D-08\n'
                            '      ITERATION1000 average rms-error : v+ + v- =  4.0196D-08\n')
+        # pylint: disable-next=protected-access
         niter, nitermax, converged, nmax_reached, mixinfo = KkrimpParserFunctions()._get_scfinfo(os.fspath(out_log))
         assert niter == 1000
         assert nitermax == 1000

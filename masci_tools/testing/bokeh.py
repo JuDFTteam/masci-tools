@@ -238,6 +238,8 @@ def fixture_clean_bokeh_json_v3():
         from bokeh.core.serialization import Buffer, Deserializer, Serializer
         import numpy as np
         import numbers
+        import base64
+        import gzip
 
         def _serialize_base(val, decimals=5):
 
@@ -246,12 +248,19 @@ def fixture_clean_bokeh_json_v3():
             if isinstance(val, dict):
                 return _clean_bokeh_json(val, np_precision=decimals)
             if isinstance(val, Buffer):
-                return val.to_base64()
+                return base64.b64encode(val.to_bytes()).decode()  #Uncompressed, see below
             if isinstance(val, str):
                 return str(val)
             if isinstance(val, numbers.Real) and not isinstance(val, numbers.Integral):
                 return round(float(val), decimals)
             return val
+
+        if data.get('type') == 'bytes' and isinstance(data.get('data'), str):
+            #Newer bokeh versions compress the binary data. The compressed bytes depend on the
+            #bokeh version (and possibly the zlib build), so the uncompressed data is stored instead
+            raw = base64.b64decode(data['data'])
+            if raw[:2] == b'\x1f\x8b':
+                data = {**data, 'data': base64.b64encode(gzip.decompress(raw)).decode()}
 
         if data.get('type') == 'ndarray':
             array = Deserializer().deserialize(data)

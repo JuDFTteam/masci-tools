@@ -40,12 +40,14 @@ extensions = ['myst_nb',
               'sphinx_copybutton',
               'sphinx_click']
 
+#The python docs are pinned to 3.13, since from 3.14 on typing.Union is documented as a class
+#while sphinx-autodoc-typehints references it as data
 intersphinx_mapping = {'numpy': ('https://numpy.org/doc/stable/', None),
-                       'python': ('https://docs.python.org/3', None),
+                       'python': ('https://docs.python.org/3.13', None),
                        'lxml': ('https://lxml.de/apidoc/',None),
                        'h5py': ('https://docs.h5py.org/en/latest/', None),
                        'pandas': ('http://pandas.pydata.org/pandas-docs/dev', None),
-                       'spglib': ('http://spglib.github.io/spglib', None)}
+                       'spglib': ('https://spglib.readthedocs.io/en/stable/', None)}
 
 myst_enable_extensions = ['colon_fence',
                           'fieldlist',
@@ -401,6 +403,9 @@ nitpick_ignore = [
     ('py:obj', 'plum'),
     ('py:class', 'etree._XPathObject'),
     ('py:class', 'h5py._hl.group.Group'),
+    ('py:class', 'h5py._hl.files.File'),
+    ('py:class', 'pandas.core.frame.DataFrame'),
+    ('py:func', 'ase.dft.kpoints.bandpath'),  #ase does not provide an intersphinx inventory
     ('py:class', 'TypeAlias'),
     ('py:class', 'contextlib._GeneratorContextManager'),
     ('py:data', 'masci_tools.io.parsers.fleur.fleur_outxml_parser.F'),

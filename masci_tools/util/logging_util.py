@@ -74,4 +74,5 @@ class OutParserLogAdapter(LoggerAdapter):
     """
 
     def process(self, msg: str, kwargs: Any) -> tuple[str, dict[str, Any]]:
-        return f"[Iteration {self.extra['iteration']}] {msg}", kwargs
+        extra = cast('dict[str, Any]', self.extra)  #Only None if not passed in
+        return f"[Iteration {extra['iteration']}] {msg}", kwargs

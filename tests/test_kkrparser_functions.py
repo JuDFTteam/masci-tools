@@ -289,7 +289,7 @@ def test_get_rms_spin_per_atom():
     path = os.fspath(DIR / Path('files/kkrimp_parser/spinpol_truncated/out_log.000.txt'))
     with open(path, encoding='utf-8') as f:
         last_atom_lines = [line for line in f if 'rms-error for atom' in line]
-    rms_charge, _, rms_charge_atoms, rms_spin_atoms = get_rms(path, path)
+    rms_charge, _, rms_charge_atoms, rms_spin_atoms = get_rms(path, path)  #pylint: disable=unbalanced-tuple-unpacking
     natoms = len(last_atom_lines) // len(rms_charge)
     expected_spin = [float(line.split('=')[2].replace('D', 'E')) for line in last_atom_lines[-natoms:]]
     expected_charge = [float(line.split('=')[1].split()[0].replace('D', 'E')) for line in last_atom_lines[-natoms:]]
@@ -302,6 +302,6 @@ def test_get_rms_spin_per_atom_nspin1():
     """Without spin polarization the per-atom lines have no 'v+ - v-' part: empty spin array, charge still parsed."""
     from masci_tools.io.parsers.kkrparser_functions import get_rms
     path = os.fspath(DIR / Path('files/kkrimp_parser/test1/out_log.000.txt'))
-    _, _, rms_charge_atoms, rms_spin_atoms = get_rms(path, path)
+    _, _, rms_charge_atoms, rms_spin_atoms = get_rms(path, path)  #pylint: disable=unbalanced-tuple-unpacking
     assert len(rms_charge_atoms) > 0
     assert len(rms_spin_atoms) == 0

@@ -22,6 +22,7 @@ repos:
     - id: check-yaml
     - id: check-toml
     - id: check-added-large-files
+      exclude: ^tests/.*/bokeh-[0-9.]+/.*\.yml$  #regression data of the bokeh plots (uncompressed arrays)
     - id: forbid-new-submodules
 
 - repo: https://github.com/google/yapf

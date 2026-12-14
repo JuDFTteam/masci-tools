@@ -161,9 +161,8 @@ class CFCalculation:
         """Gives the lm dependent prefactor for conversion between
         Blm and Alm coefficients
 
-        Args:
-            :param l: int; orbital quantum number
-            :param m: int; magnetic quantum number
+        :param l: int; orbital quantum number
+        :param m: int; magnetic quantum number
 
         :returns: float prefactor for conversion to Steven's Coefficients
         """
@@ -268,14 +267,15 @@ class CFCalculation:
         """Reads in the normed charge density for the CF coefficient calculation
         If hdf files are given also the muffin tin radius is read in
 
-        Parameters:
-            :param file: Expects string filename for the charge density to read in
-                         The function expects either HDF files or txt files with the
-                         format (rmesh,cdn).
-                         The charge density should be given as r^2n(r) and normed to 1
+        :param file: Expects string filename for the charge density to read in
+                     The function expects either HDF files or txt files with the
+                     format (rmesh,cdn).
+                     The charge density should be given as r^2n(r) and normed to 1
+
         kwargs:
-            :param atom_type: int, Defines the atom_type to read in (only for HDF files)
-            :param header: int, Define how many lines to skip in the beginning of txt file
+
+        :param atom_type: int, Defines the atom_type to read in (only for HDF files)
+        :param header: int, Define how many lines to skip in the beginning of txt file
 
         """
         if isinstance(file, (str, Path)):
@@ -503,9 +503,8 @@ class CFCalculation:
         If the data was not already interpolated, the interpolation will
         be performed beforehand
 
-        Parameters:
-            :param convention: str of the convention to use (Stevens or Wybourne)
-            :param table_fmt: str if not None a table with the given format will be printed using tabulate
+        :param convention: str of the convention to use (Stevens or Wybourne)
+        :param table_fmt: str if not None a table with the given format will be printed using tabulate
 
         :returns: list of CFCoefficient objects (namedtuple), with all the necessary information
         """
@@ -590,8 +589,7 @@ class CFCalculation:
         If the data was not already interpolated, the interpolation will
         be performed beforehand
 
-        Parameters:
-            :param convert: bool, converts to Steven's coefficients (if True)
+        :param convert: bool, converts to Steven's coefficients (if True)
 
         :returns: list of CFCoefficient objects (namedtuple), with all the necessary information
 

@@ -741,7 +741,8 @@ def multiply_by_attribute(dataset, attribute_value, transpose=False):
     :param attribute_value: value to multiply by (attribute value passed in from `_transform_dataset`)
 
     Only relevant for matrix multiplication:
-        :param transpose: bool if True the Matrix order is transposed before multiplying
+
+    :param transpose: bool if True the Matrix order is transposed before multiplying
 
     :returns: dataset multiplied with the given attribute_value
     """

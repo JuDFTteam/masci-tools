@@ -129,7 +129,7 @@ def test_basis_refuses_blocks_outside_lmax(basis):
 
 def test_basis_equality_is_identity(basis):
     again = G0Basis.from_arrays(*basis.to_arrays())
-    assert basis == basis and again != basis  # no array-truth ValueError
+    assert basis == basis and again != basis  # no array-truth ValueError #pylint: disable=comparison-with-itself
 
 
 def test_layout_size(basis):

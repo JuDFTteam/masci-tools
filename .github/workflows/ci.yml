@@ -110,22 +110,26 @@ jobs:
 
     strategy:
       matrix:
-        python-version: ['3.11','3.10']
+        python-version: ['3.12','3.10']
         experimental: [false]
         extra-dependencies: ['testing,bokeh-plots,cmdline-extras']
         pytest-cmdline: [""]
         bokeh-version: ['bokeh==3.0.3']
-        mpl-version: ['matplotlib==3.6.3']
-        #The pinned bokeh/matplotlib versions do not work with numpy 2
+        #matplotlib 3.10 is the newest version supporting python 3.10 (the baseline images are created with it)
+        mpl-version: ['matplotlib==3.10.9']
+        #The pinned bokeh version does not work with numpy 2
         constraints: ['"numpy<2"']
         add-name: ['']
         include:
-          - python-version: '3.10'
+          - python-version: '3.12'  #bokeh 3.10 requires python>=3.12
             experimental: true
             extra-dependencies: 'testing,bokeh-plots,cmdline-extras'
             bokeh-version: 'bokeh'
             mpl-version: 'matplotlib'
             constraints: ''
+            #The baseline images are created with an older matplotlib version (text rendering differs),
+            #so the plots are only created, not compared (no --mpl)
+            pytest-cmdline: '-o addopts="--cov=masci_tools --cov=tests --cov-report xml"'
             add-name: '-latest-bokeh-mpl'
 
       fail-fast: false

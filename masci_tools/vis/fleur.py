@@ -324,17 +324,19 @@ def plot_fleur_dos(dosdata,
     :param backend: specify which plotting library to use ('matplotlib' or 'bokeh')
 
     Arguments for selecting the DOS components to plot:
-        :param plot_keys: optional str list of str, defines the labels you want to plot
-        :param show_total: bool, if True (default) the total DOS is shown
-        :param show_interstitial: bool, if True (default) the interstitial DOS is shown
-        :param show_atoms: either 'all', None, or int or list of ints, defines, which total atom projections to show
-        :param show_atoms: either 'all', None, or int or list of ints, defines, which total atom projections to show
-        :param key_mask: list of bools of the same length as the number of datasets, alternative way
-                         to specify, which entries to plot
+
+    :param plot_keys: optional str list of str, defines the labels you want to plot
+    :param show_total: bool, if True (default) the total DOS is shown
+    :param show_interstitial: bool, if True (default) the interstitial DOS is shown
+    :param show_atoms: either 'all', None, or int or list of ints, defines, which total atom projections to show
+    :param show_atoms: either 'all', None, or int or list of ints, defines, which total atom projections to show
+    :param key_mask: list of bools of the same length as the number of datasets, alternative way
+                     to specify, which entries to plot
 
     All other Kwargs are passed on to the underlying plot routines
-        - Matplotlib: :py:func:`~masci_tools.vis.plot_methods.plot_dos()`, :py:func:`~masci_tools.vis.plot_methods.plot_spinpol_dos()`
-        - Bokeh: :py:func:`~masci_tools.vis.bokeh_plots.bokeh_dos()`, :py:func:`~masci_tools.vis.bokeh_plots.bokeh_spinpol_dos()`
+
+    - Matplotlib: :py:func:`~masci_tools.vis.plot_methods.plot_dos()`, :py:func:`~masci_tools.vis.plot_methods.plot_spinpol_dos()`
+    - Bokeh: :py:func:`~masci_tools.vis.bokeh_plots.bokeh_dos()`, :py:func:`~masci_tools.vis.bokeh_plots.bokeh_spinpol_dos()`
     """
     from .common import dos, spinpol_dos, PlotBackend
     import numpy as np
