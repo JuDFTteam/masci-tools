@@ -3,6 +3,11 @@ ci:
     autofix_prs: true
     skip: [pylint-errors, pylint-warnings,mypy]
 
+#pre-commit.ci uses python3.14 by default; the pinned hook versions need python<3.12
+#(python3.10 is not available on pre-commit.ci)
+default_language_version:
+    python: python3.11
+
 repos:
 -   repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v4.4.0
@@ -36,6 +41,7 @@ repos:
   rev: '0.78'
   hooks:
   -   id: flynt
+      language_version: python3.11  #the hook itself requests python3, which overrides default_language_version
       args: [
           '--line-length=120',
           '--fail-on-change',
