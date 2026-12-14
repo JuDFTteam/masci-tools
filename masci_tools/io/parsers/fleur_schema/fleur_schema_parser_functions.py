@@ -392,7 +392,7 @@ def _get_length(xmlschema_evaluator: etree.XPathDocumentEvaluator,
 
     if type_tag == 'simpleType':
 
-        children = list(type_elem)
+        children = [child for child in type_elem if _normalized_name(child.tag) != 'annotation']
         if len(children) != 1:
             return 1
         child = children[0]
