@@ -8,6 +8,10 @@ import pytest
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 HDFTEST_DIR = os.path.join(CURRENT_DIR, 'files/hdf5_reader')
 
+#The kpath of the band structure recipes is calculated with matrix operations, whose last digits
+#depend on the CPU (OpenBLAS kernel). Rounding makes the comparison independent of the machine
+KPATH_ROUND_DIGITS = 8
+
 
 def test_hdf5_reader_bands(data_regression, test_file):
     """
@@ -19,7 +23,8 @@ def test_hdf5_reader_bands(data_regression, test_file):
     with HDF5Reader(test_file('hdf5_reader/banddos_bands.hdf')) as reader:
         data, attrs = reader.read(recipe=FleurBands)
 
-    data_regression.check({'datasets': convert_to_pystd(data), 'attributes': convert_to_pystd(attrs)})
+    result = {'datasets': convert_to_pystd(data), 'attributes': convert_to_pystd(attrs)}
+    data_regression.check(result, round_digits=KPATH_ROUND_DIGITS)
 
 
 def test_hdf5_reader_spinpol_bands(data_regression, test_file):
@@ -32,7 +37,8 @@ def test_hdf5_reader_spinpol_bands(data_regression, test_file):
     with HDF5Reader(test_file('hdf5_reader/banddos_spinpol_bands.hdf')) as reader:
         data, attrs = reader.read(recipe=FleurBands)
 
-    data_regression.check({'datasets': convert_to_pystd(data), 'attributes': convert_to_pystd(attrs)})
+    result = {'datasets': convert_to_pystd(data), 'attributes': convert_to_pystd(attrs)}
+    data_regression.check(result, round_digits=KPATH_ROUND_DIGITS)
 
 
 def test_hdf5_reader_dos(data_regression, test_file):
@@ -85,7 +91,8 @@ def test_hdf5_reader_bands_specific_weight(data_regression, test_file):
     with HDF5Reader(test_file('hdf5_reader/banddos_bands.hdf')) as reader:
         data, attrs = reader.read(recipe=get_fleur_bands_specific_weights('MT:1d'))
 
-    data_regression.check({'datasets': convert_to_pystd(data), 'attributes': convert_to_pystd(attrs)})
+    result = {'datasets': convert_to_pystd(data), 'attributes': convert_to_pystd(attrs)}
+    data_regression.check(result, round_digits=KPATH_ROUND_DIGITS)
 
 
 def test_hdf5_reader_fileobjects(test_file):
